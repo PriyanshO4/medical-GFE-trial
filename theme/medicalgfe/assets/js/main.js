@@ -1,7 +1,7 @@
 /**
  * MedicalGFE homepage interactions.
  * Progressive enhancement: everything is readable without JavaScript.
- *  - Product tour tabs   [data-mg-tabs]
+ *  - Product demo        [data-mg-try] (portal form → patient phone → signed record)
  *  - Pricing calculator  [data-mg-calc]
  *  - FAQ accordion       .mg-faq (Elementor containers)
  *  - Demo request form   [data-mg-form]
@@ -224,10 +224,133 @@
 		}
 	}
 
+	/* ---------- Product demo: try it yourself ----------
+	   What the visitor types flows through all three steps. Nothing leaves the browser.
+	   The sample questions are examples only; the clinical team should confirm the wording. */
+	var TRY_TREATMENTS = {
+		inj: { label: 'Botox / Dysport', short: 'Botox', q: ['Do you have a neuromuscular condition, like myasthenia gravis?', 'Are you pregnant or breastfeeding?', 'Any infection or rash in the treatment area?'], r: ['Neuromuscular conditions', 'Pregnancy or breastfeeding', 'Skin at the treatment area'] },
+		filler: { label: 'Dermal filler', short: 'filler', q: ['Do you take blood thinners, like aspirin or warfarin?', 'Ever had a reaction to filler?', 'Are you pregnant or breastfeeding?'], r: ['Blood thinners', 'Previous filler reactions', 'Pregnancy or breastfeeding'] },
+		iv: { label: 'IV therapy', short: 'IV therapy', q: ['Any heart or kidney conditions?', 'Do you have high blood pressure?', 'Allergic to any vitamins or medications?'], r: ['Heart and kidney history', 'Blood pressure', 'Allergies to vitamins or medications'] },
+		glp: { label: 'GLP-1 weight loss', short: 'GLP-1', q: ['Personal or family history of thyroid cancer?', 'Have you ever had pancreatitis?', 'Pregnant, breastfeeding or planning to be?'], r: ['Thyroid cancer history', 'Pancreatitis history', 'Pregnancy plans'] },
+		laser: { label: 'Laser hair removal', short: 'laser', q: ['Taking Accutane or medicine that makes skin sun-sensitive?', 'Tanned or had a lot of sun in the last 2 weeks?', 'Do you scar easily or get keloids?'], r: ['Photosensitizing medications', 'Recent sun exposure', 'Scarring and keloid history'] }
+	};
+
+	function initTry(root) {
+		var $ = function (sel) { return root.querySelector(sel); };
+		var $$ = function (sel) { return Array.prototype.slice.call(root.querySelectorAll(sel)); };
+		var form = $('.mg-try__portal');
+		var nameIn = form.querySelector('[name="demo_name"]');
+		var treatIn = form.querySelector('[name="demo_treatment"]');
+		var locIn = form.querySelector('[name="demo_location"]');
+		var qsBox = $('[data-questions]');
+		var consent = $('[data-consent]');
+		var submit = $('[data-submit-intake]');
+		var bar = $('[data-progress]');
+		var answers = {}, timer = null, step = 1;
+
+		function data() {
+			var name = (nameIn.value || '').trim() || 'Maya Lopez';
+			var t = TRY_TREATMENTS[treatIn.value] || TRY_TREATMENTS.inj;
+			return { name: name, first: name.split(/\s+/)[0], treat: t.label, short: t.short, loc: locIn.value, t: t };
+		}
+		function bind() {
+			var d = data();
+			$$('[data-bind]').forEach(function (el) { el.textContent = d[el.getAttribute('data-bind')]; });
+		}
+		function progress() {
+			var n = Object.keys(answers).length + (consent.checked ? 1 : 0);
+			bar.style.width = Math.round(n / 4 * 100) + '%';
+			var all = n >= 4;
+			submit.disabled = !all;
+			submit.textContent = all ? 'Submit intake →' : 'Answer all and consent to continue';
+		}
+		function buildQuestions() {
+			answers = {};
+			consent.checked = false;
+			qsBox.innerHTML = '';
+			data().t.q.forEach(function (text, i) {
+				var q = document.createElement('div');
+				q.className = 'mg-try__q';
+				q.setAttribute('role', 'group');
+				var label = document.createElement('span');
+				label.textContent = text;
+				label.id = 'mg-try-q' + i;
+				q.setAttribute('aria-labelledby', label.id);
+				var row = document.createElement('div');
+				['No', 'Yes'].forEach(function (opt) {
+					var b = document.createElement('button');
+					b.type = 'button';
+					b.textContent = opt;
+					b.setAttribute('aria-pressed', 'false');
+					if (opt === 'Yes') { b.className = 'is-yes'; }
+					b.addEventListener('click', function () {
+						answers[i] = opt;
+						Array.prototype.forEach.call(row.children, function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+						progress();
+					});
+					row.appendChild(b);
+				});
+				q.appendChild(label);
+				q.appendChild(row);
+				qsBox.appendChild(q);
+			});
+			progress();
+		}
+		function go(n, scroll) {
+			step = n;
+			clearTimeout(timer);
+			bind();
+			$$('[data-step]').forEach(function (el) { el.hidden = +el.getAttribute('data-step') !== n; });
+			$$('.mg-try__step').forEach(function (b) {
+				var k = +b.getAttribute('data-go');
+				b.setAttribute('aria-selected', k === n ? 'true' : 'false');
+				b.classList.toggle('is-done', k < n);
+				b.querySelector('.mg-try__num').textContent = k < n ? '✓' : String(k);
+			});
+			if (n === 2) {
+				$('[data-phase="sms"]').hidden = false;
+				$('[data-phase="form"]').hidden = true;
+				buildQuestions();
+			}
+			if (n === 3) {
+				var list = $('[data-reviewed]');
+				list.innerHTML = '';
+				data().t.r.forEach(function (r) { var li = document.createElement('li'); li.textContent = r; list.appendChild(li); });
+				$('[data-reviewing]').hidden = false;
+				$$('[data-signed]').forEach(function (el) { el.hidden = true; });
+				timer = setTimeout(function () {
+					$('[data-reviewing]').hidden = true;
+					$$('[data-signed]').forEach(function (el) { el.hidden = false; });
+				}, 1800);
+			}
+			// On phones the interactive part sits below the text: bring it into view.
+			if (scroll && window.matchMedia('(max-width: 767px)').matches) {
+				$('.mg-try__stage').scrollIntoView({ behavior: 'smooth', block: 'start' });
+			}
+		}
+
+		$$('.mg-try__step').forEach(function (b) { b.addEventListener('click', function () { go(+b.getAttribute('data-go')); }); });
+		$$('.mg-try__seg button').forEach(function (b) {
+			b.addEventListener('click', function () { $$('.mg-try__seg button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); });
+		});
+		form.addEventListener('submit', function (e) { e.preventDefault(); go(2, true); });
+		$('[data-open-intake]').addEventListener('click', function () {
+			$('[data-phase="sms"]').hidden = true;
+			$('[data-phase="form"]').hidden = false;
+			var first = qsBox.querySelector('button');
+			if (first) { first.focus({ preventScroll: true }); }
+		});
+		consent.addEventListener('change', progress);
+		submit.addEventListener('click', function () { if (!submit.disabled) { go(3, true); } });
+		$('[data-restart]').addEventListener('click', function () { nameIn.value = ''; go(1); nameIn.focus({ preventScroll: true }); });
+		go(1);
+	}
+
 	ready(function () {
 		initFlips();
 		initCardLinks();
 		Array.prototype.forEach.call(document.querySelectorAll('[data-mg-tabs]'), initTabs);
+		Array.prototype.forEach.call(document.querySelectorAll('[data-mg-try]'), initTry);
 		Array.prototype.forEach.call(document.querySelectorAll('[data-mg-calc]'), initCalc);
 		Array.prototype.forEach.call(document.querySelectorAll('[data-mg-form]'), initForm);
 		initFaq();

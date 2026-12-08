@@ -205,26 +205,86 @@ how = section(
     con("mg-grid mg-flips", *[flip_card(*x) for x in FLIP_STEPS]),
 )
 
-TOUR = """<div class="mg-tour" data-mg-tabs>
-<div class="mg-tour__tabs" role="tablist" aria-label="Product views">
-<button type="button" role="tab" id="mg-tab-portal" aria-controls="mg-panel-portal" aria-selected="true" class="mg-tour__tab">Clinic portal</button>
-<button type="button" role="tab" id="mg-tab-intake" aria-controls="mg-panel-intake" aria-selected="false" class="mg-tour__tab">Patient intake</button>
-<button type="button" role="tab" id="mg-tab-record" aria-controls="mg-panel-record" aria-selected="false" class="mg-tour__tab">Signed GFE record</button>
+TOUR = """<div class="mg-try" data-mg-try>
+<div class="mg-try__top">
+<div class="mg-try__steps" role="tablist" aria-label="Product demo steps">
+<button type="button" role="tab" class="mg-try__step" data-go="1" aria-selected="true"><span class="mg-try__num">1</span>Clinic portal</button><span class="mg-try__arrow" aria-hidden="true">→</span>
+<button type="button" role="tab" class="mg-try__step" data-go="2" aria-selected="false"><span class="mg-try__num">2</span>Patient intake</button><span class="mg-try__arrow" aria-hidden="true">→</span>
+<button type="button" role="tab" class="mg-try__step" data-go="3" aria-selected="false"><span class="mg-try__num">3</span>Signed GFE record</button>
 </div>
-<div class="mg-tour__panel" role="tabpanel" id="mg-panel-portal" aria-labelledby="mg-tab-portal">
-<div class="mg-tour__copy"><h3>Request a GFE in seconds</h3><p>Your staff picks the patient and treatment, and the rest is handled.</p>
-<div class="mg-checks"><ul><li>Live status for every request</li><li>Filter by location, treatment or status</li><li>Signed records stored with each patient</li></ul></div></div>
-<div class="mg-tour__visual"><div class="mg-mock-form" aria-hidden="true"><strong>New GFE request</strong><div class="mg-mock-field">Patient: search or add</div><div class="mg-mock-field">Treatment: Botox / Dysport</div><div class="mg-mock-field">Location: Main clinic</div><div class="mg-mock-btn">Send intake link</div></div></div>
+<span class="mg-try__badge"><i aria-hidden="true"></i>Try it yourself · demo only, nothing is sent</span>
 </div>
-<div class="mg-tour__panel" role="tabpanel" id="mg-panel-intake" aria-labelledby="mg-tab-intake" hidden>
-<div class="mg-tour__copy"><h3>A mobile intake patients actually finish</h3><p>Patients receive a secure link and complete their history from their phone.</p>
-<div class="mg-checks"><ul><li>No app download required</li><li>Encrypted from start to finish</li><li>Telehealth visit scheduled from the intake</li></ul></div></div>
-<div class="mg-tour__visual"><div class="mg-phone" aria-hidden="true"><small>Step 2 of 4</small><div class="mg-phone__bar"><i></i></div><strong>Medical history</strong><span>Are you currently taking any medications?</span><div class="mg-phone__opt is-on">Yes</div><div class="mg-phone__opt">No</div><div class="mg-mock-btn">Continue</div></div></div>
+<div class="mg-try__panel" role="tabpanel" aria-live="polite">
+<div class="mg-try__copy">
+<div data-step="1">
+<h3>Request a GFE in seconds</h3>
+<p>Go ahead, type a patient name and pick a treatment. This is the same form your front desk uses.</p>
+<ul class="mg-try__checks"><li>Live status for every request</li><li>Filter by location, treatment or status</li><li>Signed records stored with each patient</li></ul>
 </div>
-<div class="mg-tour__panel" role="tabpanel" id="mg-panel-record" aria-labelledby="mg-tab-record" hidden>
-<div class="mg-tour__copy"><h3>Documentation you can hand to an auditor</h3><p>Each exam produces a signed, patient-specific record in your portal.</p>
-<div class="mg-checks"><ul><li>Clinician name, credential and signature</li><li>Treatment-specific determination</li><li>Downloadable PDF for your files</li></ul></div></div>
-<div class="mg-tour__visual"><div class="mg-doc" aria-hidden="true"><header>Good Faith Examination <b>SIGNED</b></header><hr><span>Patient: Patient A</span><span>Requested treatment: Neurotoxin</span><span>Clinical assessment: [summary]</span><span>Determination: [cleared / not cleared]</span><hr><span>Clinician: [Name, credential, CA license #]</span><span>Date &amp; signature: [timestamp]</span></div></div>
+<div data-step="2" hidden>
+<h3>Your patient gets a text, not an app</h3>
+<p>Now you’re <b data-bind="first">Maya</b>. Answer the sample questions for <b data-bind="treat">Botox / Dysport</b> on the phone. They change with the treatment you picked.</p>
+<ul class="mg-try__checks"><li>Mobile-friendly, no download or login</li><li>Questions matched to the treatment</li><li>Telehealth exam with a CA-licensed clinician</li></ul>
+</div>
+<div data-step="3" hidden>
+<h3>A signed record, ready for any audit</h3>
+<p>A California-licensed clinician reviews the intake and signs the GFE. It’s saved to <b data-bind="first">Maya</b>’s profile in your portal as a PDF.</p>
+<ul class="mg-try__checks"><li>Clinical review within 24–48 hours of intake</li><li>Treatment, clinician and date on every record</li><li>$25 per completed exam, nothing monthly</li></ul>
+<p class="mg-try__cta"><a class="mg-try__go" href="#get-started">Get started, $0 monthly</a><button type="button" class="mg-try__again" data-restart>↻ Try another patient</button></p>
+</div>
+</div>
+
+<div class="mg-try__stage">
+<form class="mg-try__portal" data-step="1" novalidate>
+<div class="mg-try__chrome" aria-hidden="true"><span><i></i><i></i><i></i></span><span>MedicalGFE · Clinic portal</span><b>Your Med Spa</b></div>
+<div class="mg-try__fields">
+<strong class="mg-try__full">New GFE request</strong>
+<label class="mg-try__full">Patient name<input type="text" name="demo_name" placeholder="Type any name, e.g. Maya Lopez" autocomplete="off"></label>
+<label>Treatment<select name="demo_treatment"><option value="inj">Botox / Dysport</option><option value="filler">Dermal filler</option><option value="iv">IV therapy</option><option value="glp">GLP-1 weight loss</option><option value="laser">Laser hair removal</option></select></label>
+<label>Location<select name="demo_location"><option>Main clinic</option><option>Downtown</option><option>Walnut Creek</option></select></label>
+<div class="mg-try__full"><span class="mg-try__label" id="mg-try-by">Send intake by</span><div class="mg-try__seg" role="group" aria-labelledby="mg-try-by"><button type="button" data-channel="Text" aria-pressed="true">Text</button><button type="button" data-channel="Email" aria-pressed="false">Email</button></div></div>
+<button type="submit" class="mg-try__primary mg-try__full">Send intake link →</button>
+</div>
+<div class="mg-try__table" aria-hidden="true">
+<div class="mg-try__tr mg-try__th"><span>Patient</span><span>Treatment</span><span>Status</span></div>
+<div class="mg-try__tr"><b>Patient B</b><span>GLP-1</span><span><em class="mg-pill mg-pill--review">In review</em></span></div>
+<div class="mg-try__tr"><b>Patient A</b><span>Botox</span><span><em class="mg-pill mg-pill--signed">Cleared</em></span></div>
+</div>
+</form>
+
+<div class="mg-try__phone" data-step="2" hidden>
+<div class="mg-try__screen">
+<div class="mg-try__status" aria-hidden="true"><span>9:41</span><i></i><span>●●●</span></div>
+<div class="mg-try__sms" data-phase="sms">
+<div class="mg-try__smshead"><b>MedicalGFE</b><small>Text message · now</small></div>
+<div class="mg-try__thread"><p class="mg-try__bubble">Hi <span data-bind="first">Maya</span>, Your Med Spa asked you to complete a quick health intake before your <span data-bind="short">Botox</span> appointment. It takes about 3 minutes: <u>gfe.link/k3x9</u></p></div>
+<button type="button" class="mg-try__primary" data-open-intake>Tap the link →</button>
+</div>
+<div class="mg-try__intake" data-phase="form" hidden>
+<div class="mg-try__ihead"><svg viewBox="0 0 100 117" width="16" height="19" aria-hidden="true"><path d="M14 0H86Q100 0 100 14V55C100 85 78 105 50 117C22 105 0 85 0 55V14Q0 0 14 0Z" fill="#18223F"/><path d="M39 13H61V34H80.5V53H61V74H39V53H19.5V34H39Z" fill="#fff"/></svg>Health intake</div>
+<small class="mg-try__isub">Your Med Spa · <span data-bind="treat">Botox / Dysport</span> · <em>sample questions</em></small>
+<div class="mg-try__bar"><i data-progress></i></div>
+<div class="mg-try__qs" data-questions></div>
+<label class="mg-try__consent"><input type="checkbox" data-consent> I consent to a telehealth exam with a California-licensed clinician.</label>
+<button type="button" class="mg-try__primary" data-submit-intake disabled>Answer all and consent to continue</button>
+</div>
+</div>
+</div>
+
+<div class="mg-try__record" data-step="3" hidden>
+<div class="mg-try__rhead"><strong>Good Faith Examination</strong><span>GFE-0219 · demo</span></div>
+<div class="mg-try__row"><span>Patient</span><b data-bind="name">Maya Lopez</b></div>
+<div class="mg-try__row"><span>Treatment</span><b data-bind="treat">Botox / Dysport</b></div>
+<div class="mg-try__row"><span>Clinic</span><b>Your Med Spa · <span data-bind="loc">Main clinic</span></b></div>
+<div class="mg-try__row"><span>Clinician</span><b><span class="mg-try__reviewing" data-reviewing><i></i>Reviewing intake…</span><span data-signed hidden>CA-licensed NP · signed</span></b></div>
+<div class="mg-try__label">Clinician reviewed</div>
+<ul class="mg-try__reviewed" data-reviewed></ul>
+<div class="mg-try__sigwrap"><span data-signed hidden><svg class="mg-try__sig" viewBox="0 0 190 46" width="170" height="40" aria-hidden="true"><path d="M4 34C14 10 22 8 24 22S20 42 30 30 44 6 50 18 46 40 58 30 70 14 78 22 82 36 94 26 108 12 116 20 118 34 132 28 150 18 186 22"/></svg></span></div>
+<div class="mg-try__signline">Signed · PDF saved to patient profile</div>
+<div class="mg-try__stamp" data-signed hidden><span>✓</span>CLEARED</div>
+<p class="mg-try__note">Demo outcome. Real decisions are made by the reviewing clinician.</p>
+</div>
+</div>
 </div>
 </div>"""
 

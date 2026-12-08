@@ -36,9 +36,9 @@ Open this link. It starts a temporary WordPress site in your browser, installs E
 
 ## How it's built
 
-- **Editable:** every heading, paragraph, button and card is a normal Elementor widget inside Elementor containers. Only the interactive parts (live certificate, product tour, pricing calculator, contact form) are HTML widgets.
+- **Editable:** every heading, paragraph, button and card is a normal Elementor widget inside Elementor containers. Only the interactive parts (live certificate, try-it-yourself product demo, pricing calculator, contact form) are HTML widgets.
 - **One design system:** colors, type, spacing and buttons come from `theme/medicalgfe/assets/css/main.css` through CSS classes (Elementor → Advanced → CSS Classes). Change a color once and it updates everywhere.
-- **Interactive:** accessible product tabs (keyboard arrows), pricing calculator, FAQ accordion and demo form, in `assets/js/main.js`. The page still reads correctly without JavaScript.
+- **Interactive:** a try-it-yourself product demo (type a patient → answer the sample intake on a phone → see the signed record; nothing is sent, and the sample questions in `main.js` need clinical sign-off), pricing calculator, FAQ accordion and demo form, in `assets/js/main.js`. The page still reads correctly without JavaScript.
 - **SEO:** keyword-focused title and H1, meta description, Open Graph tags and JSON-LD schema (Organization, Service with the $25 offer, FAQPage). Each treatment page has its own title, description and Service, FAQ and breadcrumb schema (stored in the `_mgfe_seo` page field). It steps aside automatically if Yoast or Rank Math is installed.
 - **Talk to a GFE expert:** a floating button (desktop) and a Call / Text / Talk bar (phones) on every page, printed by `functions.php`, not Elementor. It opens a small panel (book a call, call, text, email) and hides while the contact section is on screen. Turn off texting with `'sms' => false` in `mgfe_facts()`, or the whole widget with `add_filter( 'mgfe_show_expert', '__return_false' );`.
 - **Contact form:** the "Talk to a GFE expert" section asks only about the business (name, clinic, email, phone, treatments offered, GFEs per month). To receive submissions, set the form's `action` to a form plugin or CRM endpoint; until then it only shows the thank-you message.
