@@ -316,6 +316,9 @@ body {
 .mg .e-con.mg-card--link:hover { transform: translateY(-4px) scale(1.03); border-color: var(--mg-accent); box-shadow: 0 18px 40px rgba(24, 34, 63, .12); }
 .mg .e-con.mg-card--link:focus-within { border-color: var(--mg-accent); }
 .mg .mg-stretch { position: static; }
+/* Elementor makes widget wrappers position:relative; flatten them so the link can cover the whole card. */
+.mg .e-con.mg-card--link .elementor-element,
+.mg .e-con.mg-card--link .elementor-widget-container { position: static; }
 .mg .mg-stretch::after { content: ""; position: absolute; inset: 0; border-radius: inherit; z-index: 1; }
 .mg .mg-stretch:focus-visible { outline: none; }
 .mg .e-con.mg-card--link:has(.mg-stretch:focus-visible) { outline: 3px solid #8fb2ff; outline-offset: 3px; }
@@ -673,8 +676,22 @@ body {
 		});
 	}
 
+	/* ---------- Treatment cards: the whole card opens its page ---------- */
+	function initCardLinks() {
+		Array.prototype.forEach.call(document.querySelectorAll('.mg-card--link'), function (card) {
+			var link = card.querySelector('a.mg-stretch');
+			if (!link) { return; }
+			card.addEventListener('click', function (e) {
+				if (e.target.closest('a')) { return; }
+				if (window.getSelection && String(window.getSelection())) { return; }
+				if (e.metaKey || e.ctrlKey) { window.open(link.href, '_blank'); } else { window.location.href = link.href; }
+			});
+		});
+	}
+
 	ready(function () {
 		initFlips();
+		initCardLinks();
 		Array.prototype.forEach.call(document.querySelectorAll('[data-mg-tabs]'), initTabs);
 		Array.prototype.forEach.call(document.querySelectorAll('[data-mg-calc]'), initCalc);
 		Array.prototype.forEach.call(document.querySelectorAll('[data-mg-form]'), initForm);

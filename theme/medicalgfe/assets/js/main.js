@@ -129,8 +129,22 @@
 		});
 	}
 
+	/* ---------- Treatment cards: the whole card opens its page ---------- */
+	function initCardLinks() {
+		Array.prototype.forEach.call(document.querySelectorAll('.mg-card--link'), function (card) {
+			var link = card.querySelector('a.mg-stretch');
+			if (!link) { return; }
+			card.addEventListener('click', function (e) {
+				if (e.target.closest('a')) { return; }
+				if (window.getSelection && String(window.getSelection())) { return; }
+				if (e.metaKey || e.ctrlKey) { window.open(link.href, '_blank'); } else { window.location.href = link.href; }
+			});
+		});
+	}
+
 	ready(function () {
 		initFlips();
+		initCardLinks();
 		Array.prototype.forEach.call(document.querySelectorAll('[data-mg-tabs]'), initTabs);
 		Array.prototype.forEach.call(document.querySelectorAll('[data-mg-calc]'), initCalc);
 		Array.prototype.forEach.call(document.querySelectorAll('[data-mg-form]'), initForm);
