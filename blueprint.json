@@ -26,26 +26,6 @@
 			}
 		},
 		{
-			"step": "installPlugin",
-			"pluginData": {
-				"resource": "wordpress.org/plugins",
-				"slug": "elementor"
-			},
-			"options": {
-				"activate": true
-			}
-		},
-		{
-			"step": "installTheme",
-			"themeData": {
-				"resource": "url",
-				"url": "https://raw.githubusercontent.com/PriyanshO4/medical-GFE-trial/main/dist/medicalgfe.zip"
-			},
-			"options": {
-				"activate": true
-			}
-		},
-		{
 			"step": "writeFile",
 			"path": "/wordpress/wp-content/mgfe-homepage.json",
 			"data": {
@@ -66,7 +46,27 @@
 		},
 		{
 			"step": "runPHP",
-			"code": "<?php\nrequire_once '/wordpress/wp-load.php';\ntry {\n\t$tpl = json_decode(file_get_contents('/wordpress/wp-content/mgfe-homepage.json'), true);\n\tif (!is_array($tpl) || empty($tpl['content'])) { throw new Exception('Template JSON missing or invalid'); }\n\t$id = wp_insert_post(array('post_title' => 'Home', 'post_type' => 'page', 'post_status' => 'publish', 'post_content' => ''), true);\n\tif (is_wp_error($id)) { throw new Exception($id->get_error_message()); }\n\tupdate_post_meta($id, '_wp_page_template', 'elementor_canvas');\n\tupdate_post_meta($id, '_elementor_edit_mode', 'builder');\n\tupdate_post_meta($id, '_elementor_template_type', 'wp-page');\n\tupdate_post_meta($id, '_elementor_version', defined('ELEMENTOR_VERSION') ? ELEMENTOR_VERSION : '3.0.0');\n\tupdate_post_meta($id, '_elementor_data', wp_slash(wp_json_encode($tpl['content'])));\n\tupdate_option('show_on_front', 'page');\n\tupdate_option('page_on_front', $id);\n\techo 'Homepage created: ' . $id;\n} catch (Throwable $e) {\n\techo 'MGFE ERROR: ' . $e->getMessage() . ' in ' . $e->getFile() . ':' . $e->getLine();\n}\n"
+			"code": "<?php\nrequire_once '/wordpress/wp-load.php';\ntry {\n\t$tpl = json_decode(file_get_contents('/wordpress/wp-content/mgfe-homepage.json'), true);\n\tif (!is_array($tpl) || empty($tpl['content'])) { throw new Exception('Template JSON missing or invalid'); }\n\t$id = wp_insert_post(array('post_title' => 'Home', 'post_type' => 'page', 'post_status' => 'publish', 'post_content' => ''), true);\n\tif (is_wp_error($id)) { throw new Exception($id->get_error_message()); }\n\tupdate_post_meta($id, '_wp_page_template', 'elementor_canvas');\n\tupdate_post_meta($id, '_elementor_edit_mode', 'builder');\n\tupdate_post_meta($id, '_elementor_template_type', 'wp-page');\n\tupdate_post_meta($id, '_elementor_version', '3.30.0');\n\tupdate_post_meta($id, '_elementor_data', wp_slash(wp_json_encode($tpl['content'])));\n\tupdate_option('show_on_front', 'page');\n\tupdate_option('page_on_front', $id);\n\techo 'Homepage created: ' . $id;\n} catch (Throwable $e) {\n\techo 'MGFE ERROR: ' . $e->getMessage() . ' in ' . $e->getFile() . ':' . $e->getLine();\n}\n"
+		},
+		{
+			"step": "installTheme",
+			"themeData": {
+				"resource": "url",
+				"url": "https://raw.githubusercontent.com/PriyanshO4/medical-GFE-trial/main/dist/medicalgfe.zip"
+			},
+			"options": {
+				"activate": true
+			}
+		},
+		{
+			"step": "installPlugin",
+			"pluginData": {
+				"resource": "wordpress.org/plugins",
+				"slug": "elementor"
+			},
+			"options": {
+				"activate": true
+			}
 		}
 	]
 }
