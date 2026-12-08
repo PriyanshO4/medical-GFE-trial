@@ -152,6 +152,12 @@ body {
 .mg-topbar a { color: #fff; text-decoration: underline; }
 
 .e-con.mg-header { background: #fff; border-bottom: 1px solid var(--mg-line); position: sticky; top: 0; z-index: 50; }
+/* Logged-in users: sit below the WordPress admin toolbar (32px desktop, 46px tablet). */
+.admin-bar .e-con.mg-header { top: 32px; }
+.admin-bar .mg [id] { scroll-margin-top: 122px; }
+@media (max-width: 782px) { .admin-bar .e-con.mg-header { top: 46px; } }
+/* Below 600px WordPress stops fixing the toolbar, so the header can stick to the top again. */
+@media (max-width: 600px) { .admin-bar .e-con.mg-header { top: 0; } }
 .mg-header .e-con.mg-wrap { padding: 14px 24px; flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
 .mg-header .e-con.mg-wrap > .elementor-widget { width: auto; }
 .mg .mg-logo .elementor-heading-title { font-size: 20px; font-weight: 700; letter-spacing: -0.4px; display: flex; align-items: center; gap: 10px; }
