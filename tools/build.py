@@ -28,7 +28,8 @@ def _id():
 def con(cls, *children, inner=True):
     return {
         "id": _id(), "elType": "container", "isInner": inner,
-        "settings": {"content_width": "full", "_css_classes": cls},
+        # Containers use "css_classes"; widgets use "_css_classes".
+        "settings": {"content_width": "full", "css_classes": cls},
         "elements": list(children),
     }
 

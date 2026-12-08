@@ -12,7 +12,7 @@
    "isInner": false,
    "settings": {
     "content_width": "full",
-    "_css_classes": "mg mg-topbar"
+    "css_classes": "mg mg-topbar"
    },
    "elements": [
     {
@@ -21,7 +21,7 @@
      "isInner": true,
      "settings": {
       "content_width": "full",
-      "_css_classes": "mg-wrap"
+      "css_classes": "mg-wrap"
      },
      "elements": [
       {
@@ -44,7 +44,7 @@
    "isInner": false,
    "settings": {
     "content_width": "full",
-    "_css_classes": "mg mg-header"
+    "css_classes": "mg mg-header"
    },
    "elements": [
     {
@@ -53,7 +53,7 @@
      "isInner": true,
      "settings": {
       "content_width": "full",
-      "_css_classes": "mg-wrap"
+      "css_classes": "mg-wrap"
      },
      "elements": [
       {
@@ -91,7 +91,7 @@
        "isInner": true,
        "settings": {
         "content_width": "full",
-        "_css_classes": "mg-actions"
+        "css_classes": "mg-actions"
        },
        "elements": [
         {
@@ -160,7 +160,7 @@
    "isInner": false,
    "settings": {
     "content_width": "full",
-    "_css_classes": "mg mg-hero"
+    "css_classes": "mg mg-hero"
    },
    "elements": [
     {
@@ -169,7 +169,7 @@
      "isInner": true,
      "settings": {
       "content_width": "full",
-      "_css_classes": "mg-wrap"
+      "css_classes": "mg-wrap"
      },
      "elements": [
       {
@@ -178,7 +178,7 @@
        "isInner": true,
        "settings": {
         "content_width": "full",
-        "_css_classes": "mg-row"
+        "css_classes": "mg-row"
        },
        "elements": [
         {
@@ -187,7 +187,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-col"
+          "css_classes": "mg-col"
          },
          "elements": [
           {
@@ -229,7 +229,7 @@
            "isInner": true,
            "settings": {
             "content_width": "full",
-            "_css_classes": "mg-actions"
+            "css_classes": "mg-actions"
            },
            "elements": [
             {
@@ -289,7 +289,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-col mg-col--wide"
+          "css_classes": "mg-col mg-col--wide"
          },
          "elements": [
           {
@@ -316,7 +316,7 @@
    "isInner": false,
    "settings": {
     "content_width": "full",
-    "_css_classes": "mg mg-facts"
+    "css_classes": "mg mg-facts"
    },
    "elements": [
     {
@@ -325,7 +325,7 @@
      "isInner": true,
      "settings": {
       "content_width": "full",
-      "_css_classes": "mg-wrap"
+      "css_classes": "mg-wrap"
      },
      "elements": [
       {
@@ -334,7 +334,7 @@
        "isInner": true,
        "settings": {
         "content_width": "full",
-        "_css_classes": "mg-grid"
+        "css_classes": "mg-grid"
        },
        "elements": [
         {
@@ -343,7 +343,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-fact"
+          "css_classes": "mg-fact"
          },
          "elements": [
           {
@@ -376,7 +376,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-fact"
+          "css_classes": "mg-fact"
          },
          "elements": [
           {
@@ -409,7 +409,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-fact"
+          "css_classes": "mg-fact"
          },
          "elements": [
           {
@@ -442,7 +442,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-fact"
+          "css_classes": "mg-fact"
          },
          "elements": [
           {
@@ -481,7 +481,7 @@
    "isInner": false,
    "settings": {
     "content_width": "full",
-    "_css_classes": "mg mg-why"
+    "css_classes": "mg mg-why"
    },
    "elements": [
     {
@@ -490,7 +490,7 @@
      "isInner": true,
      "settings": {
       "content_width": "full",
-      "_css_classes": "mg-wrap"
+      "css_classes": "mg-wrap"
      },
      "elements": [
       {
@@ -499,7 +499,7 @@
        "isInner": true,
        "settings": {
         "content_width": "full",
-        "_css_classes": "mg-intro"
+        "css_classes": "mg-intro"
        },
        "elements": [
         {
@@ -542,7 +542,7 @@
        "isInner": true,
        "settings": {
         "content_width": "full",
-        "_css_classes": "mg-grid mg-grid--3"
+        "css_classes": "mg-grid mg-grid--3"
        },
        "elements": [
         {
@@ -551,7 +551,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-card"
+          "css_classes": "mg-card"
          },
          "elements": [
           {
@@ -594,7 +594,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-card"
+          "css_classes": "mg-card"
          },
          "elements": [
           {
@@ -637,7 +637,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-card"
+          "css_classes": "mg-card"
          },
          "elements": [
           {
@@ -686,7 +686,7 @@
    "isInner": false,
    "settings": {
     "content_width": "full",
-    "_css_classes": "mg mg-how mg-bg-soft"
+    "css_classes": "mg mg-how mg-bg-soft"
    },
    "elements": [
     {
@@ -695,7 +695,7 @@
      "isInner": true,
      "settings": {
       "content_width": "full",
-      "_css_classes": "mg-wrap",
+      "css_classes": "mg-wrap",
       "_element_id": "how"
      },
      "elements": [
@@ -705,7 +705,7 @@
        "isInner": true,
        "settings": {
         "content_width": "full",
-        "_css_classes": "mg-intro mg-intro--center"
+        "css_classes": "mg-intro mg-intro--center"
        },
        "elements": [
         {
@@ -738,7 +738,7 @@
        "isInner": true,
        "settings": {
         "content_width": "full",
-        "_css_classes": "mg-grid"
+        "css_classes": "mg-grid"
        },
        "elements": [
         {
@@ -747,7 +747,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-card"
+          "css_classes": "mg-card"
          },
          "elements": [
           {
@@ -790,7 +790,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-card"
+          "css_classes": "mg-card"
          },
          "elements": [
           {
@@ -833,7 +833,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-card"
+          "css_classes": "mg-card"
          },
          "elements": [
           {
@@ -876,7 +876,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-card"
+          "css_classes": "mg-card"
          },
          "elements": [
           {
@@ -925,7 +925,7 @@
    "isInner": false,
    "settings": {
     "content_width": "full",
-    "_css_classes": "mg mg-product"
+    "css_classes": "mg mg-product"
    },
    "elements": [
     {
@@ -934,7 +934,7 @@
      "isInner": true,
      "settings": {
       "content_width": "full",
-      "_css_classes": "mg-wrap",
+      "css_classes": "mg-wrap",
       "_element_id": "product"
      },
      "elements": [
@@ -944,7 +944,7 @@
        "isInner": true,
        "settings": {
         "content_width": "full",
-        "_css_classes": "mg-intro"
+        "css_classes": "mg-intro"
        },
        "elements": [
         {
@@ -991,7 +991,7 @@
    "isInner": false,
    "settings": {
     "content_width": "full",
-    "_css_classes": "mg mg-treatments mg-bg-soft"
+    "css_classes": "mg mg-treatments mg-bg-soft"
    },
    "elements": [
     {
@@ -1000,7 +1000,7 @@
      "isInner": true,
      "settings": {
       "content_width": "full",
-      "_css_classes": "mg-wrap",
+      "css_classes": "mg-wrap",
       "_element_id": "treatments"
      },
      "elements": [
@@ -1021,7 +1021,7 @@
        "isInner": true,
        "settings": {
         "content_width": "full",
-        "_css_classes": "mg-grid"
+        "css_classes": "mg-grid"
        },
        "elements": [
         {
@@ -1030,7 +1030,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-card"
+          "css_classes": "mg-card"
          },
          "elements": [
           {
@@ -1073,7 +1073,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-card"
+          "css_classes": "mg-card"
          },
          "elements": [
           {
@@ -1116,7 +1116,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-card"
+          "css_classes": "mg-card"
          },
          "elements": [
           {
@@ -1159,7 +1159,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-card"
+          "css_classes": "mg-card"
          },
          "elements": [
           {
@@ -1208,7 +1208,7 @@
    "isInner": false,
    "settings": {
     "content_width": "full",
-    "_css_classes": "mg mg-pricing"
+    "css_classes": "mg mg-pricing"
    },
    "elements": [
     {
@@ -1217,7 +1217,7 @@
      "isInner": true,
      "settings": {
       "content_width": "full",
-      "_css_classes": "mg-wrap",
+      "css_classes": "mg-wrap",
       "_element_id": "pricing"
      },
      "elements": [
@@ -1227,7 +1227,7 @@
        "isInner": true,
        "settings": {
         "content_width": "full",
-        "_css_classes": "mg-intro mg-intro--center"
+        "css_classes": "mg-intro mg-intro--center"
        },
        "elements": [
         {
@@ -1270,7 +1270,7 @@
        "isInner": true,
        "settings": {
         "content_width": "full",
-        "_css_classes": "mg-row"
+        "css_classes": "mg-row"
        },
        "elements": [
         {
@@ -1279,7 +1279,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-col mg-pricecard"
+          "css_classes": "mg-col mg-pricecard"
          },
          "elements": [
           {
@@ -1351,7 +1351,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-col mg-col--wide"
+          "css_classes": "mg-col mg-col--wide"
          },
          "elements": [
           {
@@ -1378,7 +1378,7 @@
    "isInner": false,
    "settings": {
     "content_width": "full",
-    "_css_classes": "mg mg-compliance mg-bg-dark"
+    "css_classes": "mg mg-compliance mg-bg-dark"
    },
    "elements": [
     {
@@ -1387,7 +1387,7 @@
      "isInner": true,
      "settings": {
       "content_width": "full",
-      "_css_classes": "mg-wrap",
+      "css_classes": "mg-wrap",
       "_element_id": "compliance"
      },
      "elements": [
@@ -1397,7 +1397,7 @@
        "isInner": true,
        "settings": {
         "content_width": "full",
-        "_css_classes": "mg-row"
+        "css_classes": "mg-row"
        },
        "elements": [
         {
@@ -1406,7 +1406,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-col"
+          "css_classes": "mg-col"
          },
          "elements": [
           {
@@ -1459,7 +1459,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-col mg-col--wide mg-grid mg-grid--2"
+          "css_classes": "mg-col mg-col--wide mg-grid mg-grid--2"
          },
          "elements": [
           {
@@ -1468,7 +1468,7 @@
            "isInner": true,
            "settings": {
             "content_width": "full",
-            "_css_classes": "mg-card mg-card--tight"
+            "css_classes": "mg-card mg-card--tight"
            },
            "elements": [
             {
@@ -1500,7 +1500,7 @@
            "isInner": true,
            "settings": {
             "content_width": "full",
-            "_css_classes": "mg-card mg-card--tight"
+            "css_classes": "mg-card mg-card--tight"
            },
            "elements": [
             {
@@ -1532,7 +1532,7 @@
            "isInner": true,
            "settings": {
             "content_width": "full",
-            "_css_classes": "mg-card mg-card--tight"
+            "css_classes": "mg-card mg-card--tight"
            },
            "elements": [
             {
@@ -1564,7 +1564,7 @@
            "isInner": true,
            "settings": {
             "content_width": "full",
-            "_css_classes": "mg-card mg-card--tight"
+            "css_classes": "mg-card mg-card--tight"
            },
            "elements": [
             {
@@ -1604,7 +1604,7 @@
    "isInner": false,
    "settings": {
     "content_width": "full",
-    "_css_classes": "mg mg-groups"
+    "css_classes": "mg mg-groups"
    },
    "elements": [
     {
@@ -1613,7 +1613,7 @@
      "isInner": true,
      "settings": {
       "content_width": "full",
-      "_css_classes": "mg-wrap"
+      "css_classes": "mg-wrap"
      },
      "elements": [
       {
@@ -1622,7 +1622,7 @@
        "isInner": true,
        "settings": {
         "content_width": "full",
-        "_css_classes": "mg-row"
+        "css_classes": "mg-row"
        },
        "elements": [
         {
@@ -1631,7 +1631,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-col"
+          "css_classes": "mg-col"
          },
          "elements": [
           {
@@ -1684,7 +1684,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-col mg-col--wide mg-grid mg-grid--2"
+          "css_classes": "mg-col mg-col--wide mg-grid mg-grid--2"
          },
          "elements": [
           {
@@ -1693,7 +1693,7 @@
            "isInner": true,
            "settings": {
             "content_width": "full",
-            "_css_classes": "mg-card mg-card--tight"
+            "css_classes": "mg-card mg-card--tight"
            },
            "elements": [
             {
@@ -1725,7 +1725,7 @@
            "isInner": true,
            "settings": {
             "content_width": "full",
-            "_css_classes": "mg-card mg-card--tight"
+            "css_classes": "mg-card mg-card--tight"
            },
            "elements": [
             {
@@ -1757,7 +1757,7 @@
            "isInner": true,
            "settings": {
             "content_width": "full",
-            "_css_classes": "mg-card mg-card--tight"
+            "css_classes": "mg-card mg-card--tight"
            },
            "elements": [
             {
@@ -1789,7 +1789,7 @@
            "isInner": true,
            "settings": {
             "content_width": "full",
-            "_css_classes": "mg-card mg-card--tight"
+            "css_classes": "mg-card mg-card--tight"
            },
            "elements": [
             {
@@ -1829,7 +1829,7 @@
    "isInner": false,
    "settings": {
     "content_width": "full",
-    "_css_classes": "mg mg-faqs mg-bg-soft"
+    "css_classes": "mg mg-faqs mg-bg-soft"
    },
    "elements": [
     {
@@ -1838,7 +1838,7 @@
      "isInner": true,
      "settings": {
       "content_width": "full",
-      "_css_classes": "mg-wrap",
+      "css_classes": "mg-wrap",
       "_element_id": "faq"
      },
      "elements": [
@@ -1848,7 +1848,7 @@
        "isInner": true,
        "settings": {
         "content_width": "full",
-        "_css_classes": "mg-row"
+        "css_classes": "mg-row"
        },
        "elements": [
         {
@@ -1857,7 +1857,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-col"
+          "css_classes": "mg-col"
          },
          "elements": [
           {
@@ -1889,7 +1889,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-col mg-col--wide mg-faqlist"
+          "css_classes": "mg-col mg-col--wide mg-faqlist"
          },
          "elements": [
           {
@@ -1898,7 +1898,7 @@
            "isInner": true,
            "settings": {
             "content_width": "full",
-            "_css_classes": "mg-faq"
+            "css_classes": "mg-faq"
            },
            "elements": [
             {
@@ -1932,7 +1932,7 @@
            "isInner": true,
            "settings": {
             "content_width": "full",
-            "_css_classes": "mg-faq"
+            "css_classes": "mg-faq"
            },
            "elements": [
             {
@@ -1966,7 +1966,7 @@
            "isInner": true,
            "settings": {
             "content_width": "full",
-            "_css_classes": "mg-faq"
+            "css_classes": "mg-faq"
            },
            "elements": [
             {
@@ -2000,7 +2000,7 @@
            "isInner": true,
            "settings": {
             "content_width": "full",
-            "_css_classes": "mg-faq"
+            "css_classes": "mg-faq"
            },
            "elements": [
             {
@@ -2034,7 +2034,7 @@
            "isInner": true,
            "settings": {
             "content_width": "full",
-            "_css_classes": "mg-faq"
+            "css_classes": "mg-faq"
            },
            "elements": [
             {
@@ -2068,7 +2068,7 @@
            "isInner": true,
            "settings": {
             "content_width": "full",
-            "_css_classes": "mg-faq"
+            "css_classes": "mg-faq"
            },
            "elements": [
             {
@@ -2110,7 +2110,7 @@
    "isInner": false,
    "settings": {
     "content_width": "full",
-    "_css_classes": "mg mg-demo"
+    "css_classes": "mg mg-demo"
    },
    "elements": [
     {
@@ -2119,7 +2119,7 @@
      "isInner": true,
      "settings": {
       "content_width": "full",
-      "_css_classes": "mg-wrap",
+      "css_classes": "mg-wrap",
       "_element_id": "demo"
      },
      "elements": [
@@ -2129,7 +2129,7 @@
        "isInner": true,
        "settings": {
         "content_width": "full",
-        "_css_classes": "mg-row mg-cta"
+        "css_classes": "mg-row mg-cta"
        },
        "elements": [
         {
@@ -2138,7 +2138,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-col"
+          "css_classes": "mg-col"
          },
          "elements": [
           {
@@ -2170,7 +2170,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-col mg-col--wide"
+          "css_classes": "mg-col mg-col--wide"
          },
          "elements": [
           {
@@ -2197,7 +2197,7 @@
    "isInner": false,
    "settings": {
     "content_width": "full",
-    "_css_classes": "mg mg-footer"
+    "css_classes": "mg mg-footer"
    },
    "elements": [
     {
@@ -2206,7 +2206,7 @@
      "isInner": true,
      "settings": {
       "content_width": "full",
-      "_css_classes": "mg-wrap"
+      "css_classes": "mg-wrap"
      },
      "elements": [
       {
@@ -2215,7 +2215,7 @@
        "isInner": true,
        "settings": {
         "content_width": "full",
-        "_css_classes": "mg-grid"
+        "css_classes": "mg-grid"
        },
        "elements": [
         {
@@ -2224,7 +2224,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-fcol"
+          "css_classes": "mg-fcol"
          },
          "elements": [
           {
@@ -2257,7 +2257,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-fcol"
+          "css_classes": "mg-fcol"
          },
          "elements": [
           {
@@ -2290,7 +2290,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-fcol"
+          "css_classes": "mg-fcol"
          },
          "elements": [
           {
@@ -2323,7 +2323,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-fcol"
+          "css_classes": "mg-fcol"
          },
          "elements": [
           {
@@ -2356,7 +2356,7 @@
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "_css_classes": "mg-fcol"
+          "css_classes": "mg-fcol"
          },
          "elements": [
           {

@@ -22,7 +22,7 @@ body{margin:0}
 
 def attrs(el, base):
     s = el["settings"]
-    cls = f'{base} {s.get("_css_classes", "")}'.strip()
+    cls = f'{base} {s.get("css_classes", s.get("_css_classes", ""))}'.strip()
     eid = f' id="{s["_element_id"]}"' if s.get("_element_id") else ""
     return f'class="{cls}"{eid}'
 
