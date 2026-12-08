@@ -94,8 +94,10 @@
 			if (!form.reportValidity()) { return; }
 			var endpoint = form.getAttribute('action');
 			var done = form.querySelector('.mg-form__done');
+			var fields = form.querySelector('.mg-form__fields');
 			function finish() {
-				if (done) { done.hidden = false; done.focus(); }
+				if (fields) { fields.hidden = true; }
+				if (done) { done.hidden = false; done.focus({ preventScroll: true }); form.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
 				form.querySelector('button[type="submit"]').disabled = true;
 			}
 			// Real endpoint (e.g. Fluent Forms / CRM webhook) can be set in the form's action.
@@ -180,6 +182,48 @@
 		}
 	}
 
+	/* "Talk to a GFE expert" floating button + panel (printed by functions.php).
+	   Esc or a click outside closes it. It tucks away while the contact section is
+	   on screen, and "Book a 15-min call" scrolls there when it is on this page. */
+	function initExpert(root) {
+		var panel = root.querySelector('.mg-expert__panel');
+		var toggles = root.querySelectorAll('[data-mg-expert-toggle]');
+		var fab = root.querySelector('.mg-expert__fab');
+		function set(open) {
+			panel.hidden = !open;
+			root.classList.toggle('is-open', open);
+			Array.prototype.forEach.call(toggles, function (b) { if (b.hasAttribute('aria-expanded')) { b.setAttribute('aria-expanded', open ? 'true' : 'false'); } });
+			if (open) { var first = panel.querySelector('a'); if (first) { first.focus({ preventScroll: true }); } }
+		}
+		Array.prototype.forEach.call(toggles, function (b) {
+			b.addEventListener('click', function () {
+				var open = panel.hidden;
+				set(open);
+				if (!open && fab && getComputedStyle(fab).display !== 'none') { fab.focus(); }
+			});
+		});
+		document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) { set(false); if (fab) { fab.focus(); } } });
+		document.addEventListener('click', function (e) { if (!panel.hidden && !root.contains(e.target)) { set(false); } });
+		root.addEventListener('click', function (e) { if (e.target === root) { set(false); } });
+
+		var talk = document.getElementById('demo');
+		var book = root.querySelector('[data-mg-expert-book]');
+		if (talk && book) {
+			book.addEventListener('click', function (e) {
+				e.preventDefault();
+				set(false);
+				talk.scrollIntoView({ behavior: 'smooth', block: 'start' });
+				var input = talk.querySelector('input');
+				if (input) { setTimeout(function () { input.focus({ preventScroll: true }); }, 600); }
+			});
+		}
+		if (talk && 'IntersectionObserver' in window) {
+			new IntersectionObserver(function (entries) {
+				root.classList.toggle('is-tucked', entries[0].isIntersecting);
+			}, { threshold: 0.25 }).observe(talk);
+		}
+	}
+
 	ready(function () {
 		initFlips();
 		initCardLinks();
@@ -188,5 +232,6 @@
 		Array.prototype.forEach.call(document.querySelectorAll('[data-mg-form]'), initForm);
 		initFaq();
 		Array.prototype.forEach.call(document.querySelectorAll('[data-mg-live]'), initLive);
+		Array.prototype.forEach.call(document.querySelectorAll('[data-mg-expert]'), initExpert);
 	});
 })();

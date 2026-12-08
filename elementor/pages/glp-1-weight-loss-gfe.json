@@ -7,7 +7,7 @@
  },
  "content": [
   {
-   "id": "1147634",
+   "id": "a0e6f99",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -16,7 +16,7 @@
    },
    "elements": [
     {
-     "id": "9654cc1",
+     "id": "f8101e0",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -25,7 +25,7 @@
      },
      "elements": [
       {
-       "id": "7fe0eae",
+       "id": "40751c2",
        "elType": "widget",
        "widgetType": "text-editor",
        "isInner": false,
@@ -39,7 +39,7 @@
    ]
   },
   {
-   "id": "1a63d13",
+   "id": "dacbbca",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -48,7 +48,7 @@
    },
    "elements": [
     {
-     "id": "08ba244",
+     "id": "a3a802c",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -57,7 +57,7 @@
      },
      "elements": [
       {
-       "id": "6b7298e",
+       "id": "14c05ac",
        "elType": "widget",
        "widgetType": "html",
        "isInner": false,
@@ -68,7 +68,7 @@
        "elements": []
       },
       {
-       "id": "8986c0c",
+       "id": "7bab358",
        "elType": "widget",
        "widgetType": "text-editor",
        "isInner": false,
@@ -79,7 +79,7 @@
        "elements": []
       },
       {
-       "id": "dda9f66",
+       "id": "aa574a6",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -88,7 +88,7 @@
        },
        "elements": [
         {
-         "id": "bd0427e",
+         "id": "9813bf0",
          "elType": "widget",
          "widgetType": "button",
          "isInner": false,
@@ -106,7 +106,7 @@
          "elements": []
         },
         {
-         "id": "a0e6f99",
+         "id": "22b1ef8",
          "elType": "widget",
          "widgetType": "button",
          "isInner": false,
@@ -124,7 +124,7 @@
          "elements": []
         },
         {
-         "id": "f8101e0",
+         "id": "8dd852b",
          "elType": "widget",
          "widgetType": "button",
          "isInner": false,
@@ -148,7 +148,7 @@
    ]
   },
   {
-   "id": "3500a6c",
+   "id": "c95c51d",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -157,7 +157,7 @@
    },
    "elements": [
     {
-     "id": "d53c5b5",
+     "id": "0536670",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -166,7 +166,7 @@
      },
      "elements": [
       {
-       "id": "5028a8c",
+       "id": "f3b9fcf",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -175,7 +175,7 @@
        },
        "elements": [
         {
-         "id": "2ca3804",
+         "id": "178764b",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -184,7 +184,7 @@
          },
          "elements": [
           {
-           "id": "805f073",
+           "id": "092a4f0",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -195,7 +195,7 @@
            "elements": []
           },
           {
-           "id": "29692ab",
+           "id": "2581312",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -206,7 +206,7 @@
            "elements": []
           },
           {
-           "id": "d2096f4",
+           "id": "54e472a",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -217,7 +217,7 @@
            "elements": []
           },
           {
-           "id": "1d97cbe",
+           "id": "dc37d31",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -228,7 +228,7 @@
            "elements": []
           },
           {
-           "id": "8b4b9f8",
+           "id": "3500a6c",
            "elType": "container",
            "isInner": true,
            "settings": {
@@ -237,7 +237,7 @@
            },
            "elements": [
             {
-             "id": "8113021",
+             "id": "5028a8c",
              "elType": "widget",
              "widgetType": "button",
              "isInner": false,
@@ -255,7 +255,7 @@
              "elements": []
             },
             {
-             "id": "4417bd5",
+             "id": "d53c5b5",
              "elType": "widget",
              "widgetType": "button",
              "isInner": false,
@@ -275,7 +275,7 @@
            ]
           },
           {
-           "id": "fd067f0",
+           "id": "2fa1f81",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -288,7 +288,7 @@
          ]
         },
         {
-         "id": "dc37d31",
+         "id": "603f69b",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -297,7 +297,7 @@
          },
          "elements": [
           {
-           "id": "092a4f0",
+           "id": "5e546fc",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -308,7 +308,7 @@
            "elements": []
           },
           {
-           "id": "2581312",
+           "id": "e015b8f",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -319,7 +319,7 @@
            "elements": []
           },
           {
-           "id": "54e472a",
+           "id": "409c165",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -338,7 +338,7 @@
    ]
   },
   {
-   "id": "ef1a45f",
+   "id": "c5d4494",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -347,7 +347,7 @@
    },
    "elements": [
     {
-     "id": "73eee60",
+     "id": "a4583a9",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -356,7 +356,7 @@
      },
      "elements": [
       {
-       "id": "3ec1ca0",
+       "id": "48825c3",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -364,105 +364,6 @@
         "css_classes": "mg-grid"
        },
        "elements": [
-        {
-         "id": "5e546fc",
-         "elType": "container",
-         "isInner": true,
-         "settings": {
-          "content_width": "full",
-          "css_classes": "mg-fact"
-         },
-         "elements": [
-          {
-           "id": "2fa1f81",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "$25",
-            "header_size": "div",
-            "_css_classes": "mg-fact-big"
-           },
-           "elements": []
-          },
-          {
-           "id": "178764b",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>per completed exam</p>"
-           },
-           "elements": []
-          }
-         ]
-        },
-        {
-         "id": "603f69b",
-         "elType": "container",
-         "isInner": true,
-         "settings": {
-          "content_width": "full",
-          "css_classes": "mg-fact"
-         },
-         "elements": [
-          {
-           "id": "e015b8f",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "$0",
-            "header_size": "div",
-            "_css_classes": "mg-fact-big"
-           },
-           "elements": []
-          },
-          {
-           "id": "409c165",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>monthly subscription</p>"
-           },
-           "elements": []
-          }
-         ]
-        },
-        {
-         "id": "c95c51d",
-         "elType": "container",
-         "isInner": true,
-         "settings": {
-          "content_width": "full",
-          "css_classes": "mg-fact"
-         },
-         "elements": [
-          {
-           "id": "f3b9fcf",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "24–48 hrs",
-            "header_size": "div",
-            "_css_classes": "mg-fact-big"
-           },
-           "elements": []
-          },
-          {
-           "id": "0536670",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>clinical review after intake</p>"
-           },
-           "elements": []
-          }
-         ]
-        },
         {
          "id": "d415ebb",
          "elType": "container",
@@ -478,7 +379,7 @@
            "widgetType": "heading",
            "isInner": false,
            "settings": {
-            "title": "MD · NP · PA",
+            "title": "$25",
             "header_size": "div",
             "_css_classes": "mg-fact-big"
            },
@@ -486,6 +387,105 @@
           },
           {
            "id": "b32e89d",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>per completed exam</p>"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "ef1a45f",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "mg-fact"
+         },
+         "elements": [
+          {
+           "id": "3ec1ca0",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "$0",
+            "header_size": "div",
+            "_css_classes": "mg-fact-big"
+           },
+           "elements": []
+          },
+          {
+           "id": "73eee60",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>monthly subscription</p>"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "3844b28",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "mg-fact"
+         },
+         "elements": [
+          {
+           "id": "555df2a",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "24–48 hrs",
+            "header_size": "div",
+            "_css_classes": "mg-fact-big"
+           },
+           "elements": []
+          },
+          {
+           "id": "333380f",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>clinical review after intake</p>"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "1d35149",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "mg-fact"
+         },
+         "elements": [
+          {
+           "id": "8b8910f",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "MD · NP · PA",
+            "header_size": "div",
+            "_css_classes": "mg-fact-big"
+           },
+           "elements": []
+          },
+          {
+           "id": "762edbb",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -503,7 +503,7 @@
    ]
   },
   {
-   "id": "d9a85b4",
+   "id": "7262bff",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -512,7 +512,7 @@
    },
    "elements": [
     {
-     "id": "cc7db9a",
+     "id": "86f4450",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -521,7 +521,7 @@
      },
      "elements": [
       {
-       "id": "c5d4494",
+       "id": "bcc1096",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -530,7 +530,7 @@
        },
        "elements": [
         {
-         "id": "8b8910f",
+         "id": "98bca65",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -539,7 +539,7 @@
          },
          "elements": [
           {
-           "id": "555df2a",
+           "id": "cc7db9a",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -550,7 +550,7 @@
            "elements": []
           },
           {
-           "id": "333380f",
+           "id": "d9a85b4",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -561,7 +561,7 @@
            "elements": []
           },
           {
-           "id": "3844b28",
+           "id": "885bfe3",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -573,7 +573,7 @@
          ]
         },
         {
-         "id": "a4583a9",
+         "id": "13836e1",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -582,7 +582,7 @@
          },
          "elements": [
           {
-           "id": "762edbb",
+           "id": "c931764",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -593,7 +593,7 @@
            "elements": []
           },
           {
-           "id": "1d35149",
+           "id": "5768a64",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -604,7 +604,7 @@
            "elements": []
           },
           {
-           "id": "48825c3",
+           "id": "58ea549",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -623,7 +623,7 @@
    ]
   },
   {
-   "id": "a5091ff",
+   "id": "e1a4409",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -632,7 +632,7 @@
    },
    "elements": [
     {
-     "id": "0c807d5",
+     "id": "ae43b8c",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -641,7 +641,7 @@
      },
      "elements": [
       {
-       "id": "c931764",
+       "id": "e71e8af",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -650,7 +650,7 @@
        },
        "elements": [
         {
-         "id": "885bfe3",
+         "id": "bd3334c",
          "elType": "widget",
          "widgetType": "text-editor",
          "isInner": false,
@@ -661,7 +661,7 @@
          "elements": []
         },
         {
-         "id": "98bca65",
+         "id": "af1a4ee",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -674,7 +674,7 @@
        ]
       },
       {
-       "id": "a38185b",
+       "id": "f92da92",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -683,7 +683,7 @@
        },
        "elements": [
         {
-         "id": "cf1235f",
+         "id": "71dc0a5",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -692,7 +692,7 @@
          },
          "elements": [
           {
-           "id": "9183a89",
+           "id": "b3457e5",
            "elType": "container",
            "isInner": true,
            "settings": {
@@ -701,7 +701,7 @@
            },
            "elements": [
             {
-             "id": "86f4450",
+             "id": "4d20196",
              "elType": "container",
              "isInner": true,
              "settings": {
@@ -710,7 +710,7 @@
              },
              "elements": [
               {
-               "id": "5768a64",
+               "id": "9183a89",
                "elType": "widget",
                "widgetType": "text-editor",
                "isInner": false,
@@ -721,7 +721,7 @@
                "elements": []
               },
               {
-               "id": "58ea549",
+               "id": "cf1235f",
                "elType": "widget",
                "widgetType": "heading",
                "isInner": false,
@@ -732,7 +732,7 @@
                "elements": []
               },
               {
-               "id": "13836e1",
+               "id": "662b101",
                "elType": "widget",
                "widgetType": "text-editor",
                "isInner": false,
@@ -742,7 +742,7 @@
                "elements": []
               },
               {
-               "id": "bcc1096",
+               "id": "29b4156",
                "elType": "widget",
                "widgetType": "text-editor",
                "isInner": false,
@@ -755,7 +755,7 @@
              ]
             },
             {
-             "id": "e71e8af",
+             "id": "e2b5a3e",
              "elType": "container",
              "isInner": true,
              "settings": {
@@ -764,7 +764,7 @@
              },
              "elements": [
               {
-               "id": "7262bff",
+               "id": "f64ffa2",
                "elType": "widget",
                "widgetType": "text-editor",
                "isInner": false,
@@ -775,7 +775,7 @@
                "elements": []
               },
               {
-               "id": "bd3334c",
+               "id": "c4b6b3f",
                "elType": "widget",
                "widgetType": "heading",
                "isInner": false,
@@ -786,7 +786,7 @@
                "elements": []
               },
               {
-               "id": "af1a4ee",
+               "id": "4b50cf8",
                "elType": "widget",
                "widgetType": "text-editor",
                "isInner": false,
@@ -802,7 +802,7 @@
          ]
         },
         {
-         "id": "b37a793",
+         "id": "65935c4",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -811,7 +811,7 @@
          },
          "elements": [
           {
-           "id": "2292ca4",
+           "id": "52be52c",
            "elType": "container",
            "isInner": true,
            "settings": {
@@ -820,7 +820,7 @@
            },
            "elements": [
             {
-             "id": "c4b6b3f",
+             "id": "f2416ef",
              "elType": "container",
              "isInner": true,
              "settings": {
@@ -829,7 +829,7 @@
              },
              "elements": [
               {
-               "id": "662b101",
+               "id": "2292ca4",
                "elType": "widget",
                "widgetType": "text-editor",
                "isInner": false,
@@ -840,7 +840,7 @@
                "elements": []
               },
               {
-               "id": "29b4156",
+               "id": "b37a793",
                "elType": "widget",
                "widgetType": "heading",
                "isInner": false,
@@ -851,7 +851,7 @@
                "elements": []
               },
               {
-               "id": "4d20196",
+               "id": "65e2176",
                "elType": "widget",
                "widgetType": "text-editor",
                "isInner": false,
@@ -861,7 +861,7 @@
                "elements": []
               },
               {
-               "id": "f64ffa2",
+               "id": "a217874",
                "elType": "widget",
                "widgetType": "text-editor",
                "isInner": false,
@@ -874,7 +874,7 @@
              ]
             },
             {
-             "id": "71dc0a5",
+             "id": "3346cd9",
              "elType": "container",
              "isInner": true,
              "settings": {
@@ -883,7 +883,7 @@
              },
              "elements": [
               {
-               "id": "4b50cf8",
+               "id": "cb55b05",
                "elType": "widget",
                "widgetType": "text-editor",
                "isInner": false,
@@ -894,7 +894,7 @@
                "elements": []
               },
               {
-               "id": "e2b5a3e",
+               "id": "f593bbc",
                "elType": "widget",
                "widgetType": "heading",
                "isInner": false,
@@ -905,7 +905,7 @@
                "elements": []
               },
               {
-               "id": "b3457e5",
+               "id": "7cf7c63",
                "elType": "widget",
                "widgetType": "text-editor",
                "isInner": false,
@@ -921,7 +921,7 @@
          ]
         },
         {
-         "id": "9557f74",
+         "id": "96fd779",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -930,7 +930,7 @@
          },
          "elements": [
           {
-           "id": "82a96aa",
+           "id": "b02bd8a",
            "elType": "container",
            "isInner": true,
            "settings": {
@@ -939,7 +939,7 @@
            },
            "elements": [
             {
-             "id": "f593bbc",
+             "id": "00587c7",
              "elType": "container",
              "isInner": true,
              "settings": {
@@ -948,7 +948,7 @@
              },
              "elements": [
               {
-               "id": "65e2176",
+               "id": "82a96aa",
                "elType": "widget",
                "widgetType": "text-editor",
                "isInner": false,
@@ -959,7 +959,7 @@
                "elements": []
               },
               {
-               "id": "a217874",
+               "id": "9557f74",
                "elType": "widget",
                "widgetType": "heading",
                "isInner": false,
@@ -970,7 +970,7 @@
                "elements": []
               },
               {
-               "id": "f2416ef",
+               "id": "98f3860",
                "elType": "widget",
                "widgetType": "text-editor",
                "isInner": false,
@@ -980,7 +980,7 @@
                "elements": []
               },
               {
-               "id": "cb55b05",
+               "id": "050b7fb",
                "elType": "widget",
                "widgetType": "text-editor",
                "isInner": false,
@@ -993,7 +993,7 @@
              ]
             },
             {
-             "id": "65935c4",
+             "id": "95a3026",
              "elType": "container",
              "isInner": true,
              "settings": {
@@ -1002,7 +1002,7 @@
              },
              "elements": [
               {
-               "id": "7cf7c63",
+               "id": "78c1ff0",
                "elType": "widget",
                "widgetType": "text-editor",
                "isInner": false,
@@ -1013,7 +1013,7 @@
                "elements": []
               },
               {
-               "id": "3346cd9",
+               "id": "cfa948c",
                "elType": "widget",
                "widgetType": "heading",
                "isInner": false,
@@ -1024,7 +1024,7 @@
                "elements": []
               },
               {
-               "id": "52be52c",
+               "id": "4e3adec",
                "elType": "widget",
                "widgetType": "text-editor",
                "isInner": false,
@@ -1040,7 +1040,7 @@
          ]
         },
         {
-         "id": "ecbb420",
+         "id": "91d306e",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1049,7 +1049,7 @@
          },
          "elements": [
           {
-           "id": "2b5fb8f",
+           "id": "36e1cef",
            "elType": "container",
            "isInner": true,
            "settings": {
@@ -1058,7 +1058,7 @@
            },
            "elements": [
             {
-             "id": "cfa948c",
+             "id": "a5091ff",
              "elType": "container",
              "isInner": true,
              "settings": {
@@ -1067,7 +1067,7 @@
              },
              "elements": [
               {
-               "id": "98f3860",
+               "id": "2b5fb8f",
                "elType": "widget",
                "widgetType": "text-editor",
                "isInner": false,
@@ -1078,7 +1078,7 @@
                "elements": []
               },
               {
-               "id": "050b7fb",
+               "id": "ecbb420",
                "elType": "widget",
                "widgetType": "heading",
                "isInner": false,
@@ -1089,7 +1089,7 @@
                "elements": []
               },
               {
-               "id": "00587c7",
+               "id": "a38185b",
                "elType": "widget",
                "widgetType": "text-editor",
                "isInner": false,
@@ -1099,7 +1099,7 @@
                "elements": []
               },
               {
-               "id": "78c1ff0",
+               "id": "0c807d5",
                "elType": "widget",
                "widgetType": "text-editor",
                "isInner": false,
@@ -1112,7 +1112,7 @@
              ]
             },
             {
-             "id": "96fd779",
+             "id": "e626e22",
              "elType": "container",
              "isInner": true,
              "settings": {
@@ -1121,7 +1121,7 @@
              },
              "elements": [
               {
-               "id": "4e3adec",
+               "id": "06b0ff6",
                "elType": "widget",
                "widgetType": "text-editor",
                "isInner": false,
@@ -1132,7 +1132,7 @@
                "elements": []
               },
               {
-               "id": "95a3026",
+               "id": "d08257c",
                "elType": "widget",
                "widgetType": "heading",
                "isInner": false,
@@ -1143,7 +1143,7 @@
                "elements": []
               },
               {
-               "id": "b02bd8a",
+               "id": "1a90667",
                "elType": "widget",
                "widgetType": "text-editor",
                "isInner": false,
@@ -1165,7 +1165,7 @@
    ]
   },
   {
-   "id": "cc5c8ea",
+   "id": "7c3bd06",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -1174,7 +1174,7 @@
    },
    "elements": [
     {
-     "id": "f95bbb8",
+     "id": "788e8c2",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1184,7 +1184,7 @@
      },
      "elements": [
       {
-       "id": "ea95731",
+       "id": "fecf896",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1193,7 +1193,7 @@
        },
        "elements": [
         {
-         "id": "1a90667",
+         "id": "31bac23",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1202,7 +1202,7 @@
          },
          "elements": [
           {
-           "id": "06b0ff6",
+           "id": "9eb6c32",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1213,7 +1213,7 @@
            "elements": []
           },
           {
-           "id": "d08257c",
+           "id": "5ecb3b5",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1225,7 +1225,7 @@
          ]
         },
         {
-         "id": "19f3625",
+         "id": "84ff2b0",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1233,108 +1233,6 @@
           "css_classes": "mg-col mg-col--wide mg-faqlist"
          },
          "elements": [
-          {
-           "id": "91d306e",
-           "elType": "container",
-           "isInner": true,
-           "settings": {
-            "content_width": "full",
-            "css_classes": "mg-faq"
-           },
-           "elements": [
-            {
-             "id": "e626e22",
-             "elType": "widget",
-             "widgetType": "heading",
-             "isInner": false,
-             "settings": {
-              "title": "Does the GFE include a prescription?",
-              "header_size": "h3",
-              "_css_classes": "mg-faq-q"
-             },
-             "elements": []
-            },
-            {
-             "id": "36e1cef",
-             "elType": "widget",
-             "widgetType": "text-editor",
-             "isInner": false,
-             "settings": {
-              "editor": "<p>No. The GFE documents the clinician’s evaluation. Prescribing and dosing follow your medical director’s protocols.</p>",
-              "_css_classes": "mg-faq-a"
-             },
-             "elements": []
-            }
-           ]
-          },
-          {
-           "id": "e1a4409",
-           "elType": "container",
-           "isInner": true,
-           "settings": {
-            "content_width": "full",
-            "css_classes": "mg-faq"
-           },
-           "elements": [
-            {
-             "id": "f92da92",
-             "elType": "widget",
-             "widgetType": "heading",
-             "isInner": false,
-             "settings": {
-              "title": "How often should GLP-1 patients be re-evaluated?",
-              "header_size": "h3",
-              "_css_classes": "mg-faq-q"
-             },
-             "elements": []
-            },
-            {
-             "id": "ae43b8c",
-             "elType": "widget",
-             "widgetType": "text-editor",
-             "isInner": false,
-             "settings": {
-              "editor": "<p>Your medical director’s protocols set the schedule, and patients should be re-evaluated when their health or medications change.</p>",
-              "_css_classes": "mg-faq-a"
-             },
-             "elements": []
-            }
-           ]
-          },
-          {
-           "id": "31bac23",
-           "elType": "container",
-           "isInner": true,
-           "settings": {
-            "content_width": "full",
-            "css_classes": "mg-faq"
-           },
-           "elements": [
-            {
-             "id": "9eb6c32",
-             "elType": "widget",
-             "widgetType": "heading",
-             "isInner": false,
-             "settings": {
-              "title": "Who performs the exam?",
-              "header_size": "h3",
-              "_css_classes": "mg-faq-q"
-             },
-             "elements": []
-            },
-            {
-             "id": "5ecb3b5",
-             "elType": "widget",
-             "widgetType": "text-editor",
-             "isInner": false,
-             "settings": {
-              "editor": "<p>An independent California-licensed MD, NP or PA, by secure telehealth.</p>",
-              "_css_classes": "mg-faq-a"
-             },
-             "elements": []
-            }
-           ]
-          },
           {
            "id": "822be11",
            "elType": "container",
@@ -1350,7 +1248,7 @@
              "widgetType": "heading",
              "isInner": false,
              "settings": {
-              "title": "What does it cost?",
+              "title": "Does the GFE include a prescription?",
               "header_size": "h3",
               "_css_classes": "mg-faq-q"
              },
@@ -1358,6 +1256,108 @@
             },
             {
              "id": "f9d6a29",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "isInner": false,
+             "settings": {
+              "editor": "<p>No. The GFE documents the clinician’s evaluation. Prescribing and dosing follow your medical director’s protocols.</p>",
+              "_css_classes": "mg-faq-a"
+             },
+             "elements": []
+            }
+           ]
+          },
+          {
+           "id": "f95bbb8",
+           "elType": "container",
+           "isInner": true,
+           "settings": {
+            "content_width": "full",
+            "css_classes": "mg-faq"
+           },
+           "elements": [
+            {
+             "id": "19f3625",
+             "elType": "widget",
+             "widgetType": "heading",
+             "isInner": false,
+             "settings": {
+              "title": "How often should GLP-1 patients be re-evaluated?",
+              "header_size": "h3",
+              "_css_classes": "mg-faq-q"
+             },
+             "elements": []
+            },
+            {
+             "id": "ea95731",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "isInner": false,
+             "settings": {
+              "editor": "<p>Your medical director’s protocols set the schedule, and patients should be re-evaluated when their health or medications change.</p>",
+              "_css_classes": "mg-faq-a"
+             },
+             "elements": []
+            }
+           ]
+          },
+          {
+           "id": "0648544",
+           "elType": "container",
+           "isInner": true,
+           "settings": {
+            "content_width": "full",
+            "css_classes": "mg-faq"
+           },
+           "elements": [
+            {
+             "id": "cc5c8ea",
+             "elType": "widget",
+             "widgetType": "heading",
+             "isInner": false,
+             "settings": {
+              "title": "Who performs the exam?",
+              "header_size": "h3",
+              "_css_classes": "mg-faq-q"
+             },
+             "elements": []
+            },
+            {
+             "id": "faa0f90",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "isInner": false,
+             "settings": {
+              "editor": "<p>An independent California-licensed MD, NP or PA, by secure telehealth.</p>",
+              "_css_classes": "mg-faq-a"
+             },
+             "elements": []
+            }
+           ]
+          },
+          {
+           "id": "d290da8",
+           "elType": "container",
+           "isInner": true,
+           "settings": {
+            "content_width": "full",
+            "css_classes": "mg-faq"
+           },
+           "elements": [
+            {
+             "id": "a2664df",
+             "elType": "widget",
+             "widgetType": "heading",
+             "isInner": false,
+             "settings": {
+              "title": "What does it cost?",
+              "header_size": "h3",
+              "_css_classes": "mg-faq-q"
+             },
+             "elements": []
+            },
+            {
+             "id": "9f1ae91",
              "elType": "widget",
              "widgetType": "text-editor",
              "isInner": false,
@@ -1378,7 +1378,7 @@
    ]
   },
   {
-   "id": "f299356",
+   "id": "bd0427e",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -1387,7 +1387,7 @@
    },
    "elements": [
     {
-     "id": "dd7a32c",
+     "id": "dda9f66",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1396,7 +1396,7 @@
      },
      "elements": [
       {
-       "id": "a2664df",
+       "id": "9ee5cdb",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1405,7 +1405,7 @@
        },
        "elements": [
         {
-         "id": "faa0f90",
+         "id": "c64671a",
          "elType": "widget",
          "widgetType": "text-editor",
          "isInner": false,
@@ -1416,7 +1416,7 @@
          "elements": []
         },
         {
-         "id": "0648544",
+         "id": "f76074e",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1429,7 +1429,7 @@
        ]
       },
       {
-       "id": "770d51d",
+       "id": "8986c0c",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1438,7 +1438,7 @@
        },
        "elements": [
         {
-         "id": "fecf896",
+         "id": "770d51d",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1447,7 +1447,7 @@
          },
          "elements": [
           {
-           "id": "9f1ae91",
+           "id": "82a380e",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1458,7 +1458,7 @@
            "elements": []
           },
           {
-           "id": "d290da8",
+           "id": "db35f78",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1468,7 +1468,7 @@
            "elements": []
           },
           {
-           "id": "84ff2b0",
+           "id": "d6154b7",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1481,7 +1481,7 @@
          ]
         },
         {
-         "id": "f76074e",
+         "id": "9654cc1",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1490,7 +1490,7 @@
          },
          "elements": [
           {
-           "id": "788e8c2",
+           "id": "dd7a32c",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1501,7 +1501,7 @@
            "elements": []
           },
           {
-           "id": "7c3bd06",
+           "id": "f299356",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1511,7 +1511,7 @@
            "elements": []
           },
           {
-           "id": "c64671a",
+           "id": "1147634",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1524,7 +1524,7 @@
          ]
         },
         {
-         "id": "d6154b7",
+         "id": "6b7298e",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1533,7 +1533,7 @@
          },
          "elements": [
           {
-           "id": "9ee5cdb",
+           "id": "7fe0eae",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1544,7 +1544,7 @@
            "elements": []
           },
           {
-           "id": "82a380e",
+           "id": "1a63d13",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1554,7 +1554,7 @@
            "elements": []
           },
           {
-           "id": "db35f78",
+           "id": "08ba244",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1573,7 +1573,7 @@
    ]
   },
   {
-   "id": "40751c2",
+   "id": "535eafb",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -1582,7 +1582,7 @@
    },
    "elements": [
     {
-     "id": "dacbbca",
+     "id": "67ee76d",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1592,16 +1592,16 @@
      },
      "elements": [
       {
-       "id": "a3a802c",
+       "id": "673621c",
        "elType": "container",
        "isInner": true,
        "settings": {
         "content_width": "full",
-        "css_classes": "mg-row mg-cta"
+        "css_classes": "mg-row mg-cta mg-talk"
        },
        "elements": [
         {
-         "id": "14c05ac",
+         "id": "5cefd38",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1610,41 +1610,74 @@
          },
          "elements": [
           {
-           "id": "7bab358",
+           "id": "022e62e",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>Talk to a GFE expert</p>",
+            "_css_classes": "mg-chip mg-chip--talk"
+           },
+           "elements": []
+          },
+          {
+           "id": "18a15c6",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
            "settings": {
-            "title": "See MedicalGFE in 15 minutes",
+            "title": "Questions about GFEs? Talk to someone who does them every day.",
             "header_size": "h2"
            },
            "elements": []
           },
           {
-           "id": "aa574a6",
+           "id": "65d8be1",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
            "settings": {
-            "editor": "<p>We’ll show you the clinic portal, the patient intake, and a sample signed GFE.</p>"
+            "editor": "<p>Whether you’re opening a new spa, adding IV or GLP-1, or tired of chasing a provider for exams, tell us a little about your clinic and we’ll set up a 15-minute call.</p>"
            },
            "elements": []
           },
           {
-           "id": "9813bf0",
+           "id": "038de70",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
            "settings": {
-            "editor": "<p><a class=\"mg-ic mg-ic--mail\" href=\"mailto:info@medicalgfe.com\">info@medicalgfe.com</a><a class=\"mg-ic mg-ic--phone\" href=\"tel:+15104225558\">+1 (510) 422-5558</a></p>",
-            "_css_classes": "mg-contact"
+            "editor": "<ol><li>We reach out to book a 15-minute call.</li><li>We show you the portal, the patient intake and a sample signed GFE.</li><li>Sign the BAA and start. $0 monthly, $25 per completed exam.</li></ol>",
+            "_css_classes": "mg-talk-steps"
+           },
+           "elements": []
+          },
+          {
+           "id": "61f26e1",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p><a class=\"mg-ic mg-ic--phone\" href=\"tel:+15104225558\">+1 (510) 422-5558</a><a class=\"mg-ic mg-ic--mail\" href=\"mailto:info@medicalgfe.com\">info@medicalgfe.com</a></p>",
+            "_css_classes": "mg-contact mg-contact--pills"
+           },
+           "elements": []
+          },
+          {
+           "id": "11a5165",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p><span><b>Already a client?</b>Need help with your account or a GFE request?</span><a href=\"#log-in\">Log in to your portal →</a></p>",
+            "_css_classes": "mg-client-box"
            },
            "elements": []
           }
          ]
         },
         {
-         "id": "22b1ef8",
+         "id": "492118c",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1653,12 +1686,12 @@
          },
          "elements": [
           {
-           "id": "8dd852b",
+           "id": "ebe705a",
            "elType": "widget",
            "widgetType": "html",
            "isInner": false,
            "settings": {
-            "html": "<form class=\"mg-form\" data-mg-form action=\"#\" method=\"post\" novalidate>\n<label>Full name<input type=\"text\" name=\"name\" autocomplete=\"name\" required></label>\n<label>Work email<input type=\"email\" name=\"email\" autocomplete=\"email\" required></label>\n<label>Clinic name<input type=\"text\" name=\"clinic\" autocomplete=\"organization\" required></label>\n<label>GFEs per month<select name=\"volume\"><option>Under 25</option><option>25–100</option><option>100+</option></select></label>\n<button type=\"submit\">Request demo</button>\n<p class=\"mg-form__done\" tabindex=\"-1\" hidden>Thanks! We’ll be in touch within one business day to schedule your demo.</p>\n</form>"
+            "html": "<form class=\"mg-form mg-form--talk\" data-mg-form action=\"#\" method=\"post\">\n<div class=\"mg-form__fields\">\n<div class=\"mg-form__head\"><strong>Speak to a GFE expert</strong><span>Takes about a minute.</span></div>\n<label>First name<input type=\"text\" name=\"first_name\" autocomplete=\"given-name\" required></label>\n<label>Last name<input type=\"text\" name=\"last_name\" autocomplete=\"family-name\" required></label>\n<label class=\"mg-form__full\">Clinic or business name<input type=\"text\" name=\"clinic\" autocomplete=\"organization\" required></label>\n<label>Work email<input type=\"email\" name=\"email\" autocomplete=\"email\" required></label>\n<label>Phone<input type=\"tel\" name=\"phone\" autocomplete=\"tel\"></label>\n<fieldset class=\"mg-form__full mg-form__chips\"><legend>Treatments you offer</legend>\n<label><input type=\"checkbox\" name=\"treatments[]\" value=\"Injectables\"><span>Injectables</span></label>\n<label><input type=\"checkbox\" name=\"treatments[]\" value=\"IV therapy\"><span>IV therapy</span></label>\n<label><input type=\"checkbox\" name=\"treatments[]\" value=\"GLP-1\"><span>GLP-1</span></label>\n<label><input type=\"checkbox\" name=\"treatments[]\" value=\"Laser\"><span>Laser</span></label>\n<label><input type=\"checkbox\" name=\"treatments[]\" value=\"Other\"><span>Other</span></label>\n</fieldset>\n<label class=\"mg-form__full\">GFEs per month<select name=\"volume\"><option value=\"\">Choose one</option><option>Under 20</option><option>20 to 50</option><option>50 to 150</option><option>More than 150</option></select></label>\n<label class=\"mg-form__full\"><span>Anything else we should know? <small>(optional)</small></span><textarea name=\"message\" rows=\"3\"></textarea></label>\n<button type=\"submit\" class=\"mg-form__submit\"><span class=\"mg-chat-ic\" aria-hidden=\"true\"></span>Talk to a GFE expert</button>\n<p class=\"mg-form__note mg-form__full\">We only ask about your business. Please don’t include patient information here.</p>\n</div>\n<div class=\"mg-form__done\" tabindex=\"-1\" hidden>\n<span class=\"mg-form__seal\" aria-hidden=\"true\">✓</span>\n<strong>Thanks, we’ve got it.</strong>\n<p>A GFE specialist will reach out to book your 15-minute call. Need us sooner? Call <a href=\"tel:+15104225558\">+1 (510) 422-5558</a>.</p>\n</div>\n</form>"
            },
            "elements": []
           }
@@ -1671,7 +1704,7 @@
    ]
   },
   {
-   "id": "535eafb",
+   "id": "a1d0e1c",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -1680,7 +1713,7 @@
    },
    "elements": [
     {
-     "id": "67ee76d",
+     "id": "a24b1b1",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1689,7 +1722,7 @@
      },
      "elements": [
       {
-       "id": "673621c",
+       "id": "94bc159",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1698,7 +1731,7 @@
        },
        "elements": [
         {
-         "id": "5cefd38",
+         "id": "0ecca26",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1707,7 +1740,7 @@
          },
          "elements": [
           {
-           "id": "022e62e",
+           "id": "3d0ee01",
            "elType": "widget",
            "widgetType": "html",
            "isInner": false,
@@ -1718,7 +1751,7 @@
            "elements": []
           },
           {
-           "id": "18a15c6",
+           "id": "9fa0226",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1728,7 +1761,7 @@
            "elements": []
           },
           {
-           "id": "65d8be1",
+           "id": "94c8398",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1741,7 +1774,7 @@
          ]
         },
         {
-         "id": "038de70",
+         "id": "6659599",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1750,7 +1783,7 @@
          },
          "elements": [
           {
-           "id": "61f26e1",
+           "id": "c7e7f1f",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1761,7 +1794,7 @@
            "elements": []
           },
           {
-           "id": "11a5165",
+           "id": "67cfebe",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1774,7 +1807,7 @@
          ]
         },
         {
-         "id": "492118c",
+         "id": "0895b51",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1783,7 +1816,7 @@
          },
          "elements": [
           {
-           "id": "ebe705a",
+           "id": "7637a4c",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1794,7 +1827,7 @@
            "elements": []
           },
           {
-           "id": "a1d0e1c",
+           "id": "487767d",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1807,7 +1840,7 @@
          ]
         },
         {
-         "id": "a24b1b1",
+         "id": "f80240f",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1816,7 +1849,7 @@
          },
          "elements": [
           {
-           "id": "94bc159",
+           "id": "b4eff17",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1827,7 +1860,7 @@
            "elements": []
           },
           {
-           "id": "0ecca26",
+           "id": "4754759",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1840,7 +1873,7 @@
          ]
         },
         {
-         "id": "3d0ee01",
+         "id": "2d8b76f",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1849,7 +1882,7 @@
          },
          "elements": [
           {
-           "id": "9fa0226",
+           "id": "e5f2f7c",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1860,7 +1893,7 @@
            "elements": []
           },
           {
-           "id": "94c8398",
+           "id": "fdfcbcd",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1875,7 +1908,7 @@
        ]
       },
       {
-       "id": "6659599",
+       "id": "578f36b",
        "elType": "widget",
        "widgetType": "text-editor",
        "isInner": false,

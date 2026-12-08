@@ -343,23 +343,50 @@ faq = section(
 )
 faq["elements"][0]["settings"]["_element_id"] = "faq"
 
-FORM = """<form class="mg-form" data-mg-form action="#" method="post" novalidate>
-<label>Full name<input type="text" name="name" autocomplete="name" required></label>
+FORM = """<form class="mg-form mg-form--talk" data-mg-form action="#" method="post">
+<div class="mg-form__fields">
+<div class="mg-form__head"><strong>Speak to a GFE expert</strong><span>Takes about a minute.</span></div>
+<label>First name<input type="text" name="first_name" autocomplete="given-name" required></label>
+<label>Last name<input type="text" name="last_name" autocomplete="family-name" required></label>
+<label class="mg-form__full">Clinic or business name<input type="text" name="clinic" autocomplete="organization" required></label>
 <label>Work email<input type="email" name="email" autocomplete="email" required></label>
-<label>Clinic name<input type="text" name="clinic" autocomplete="organization" required></label>
-<label>GFEs per month<select name="volume"><option>Under 25</option><option>25–100</option><option>100+</option></select></label>
-<button type="submit">Request demo</button>
-<p class="mg-form__done" tabindex="-1" hidden>Thanks! We’ll be in touch within one business day to schedule your demo.</p>
+<label>Phone<input type="tel" name="phone" autocomplete="tel"></label>
+<fieldset class="mg-form__full mg-form__chips"><legend>Treatments you offer</legend>
+<label><input type="checkbox" name="treatments[]" value="Injectables"><span>Injectables</span></label>
+<label><input type="checkbox" name="treatments[]" value="IV therapy"><span>IV therapy</span></label>
+<label><input type="checkbox" name="treatments[]" value="GLP-1"><span>GLP-1</span></label>
+<label><input type="checkbox" name="treatments[]" value="Laser"><span>Laser</span></label>
+<label><input type="checkbox" name="treatments[]" value="Other"><span>Other</span></label>
+</fieldset>
+<label class="mg-form__full">GFEs per month<select name="volume"><option value="">Choose one</option><option>Under 20</option><option>20 to 50</option><option>50 to 150</option><option>More than 150</option></select></label>
+<label class="mg-form__full"><span>Anything else we should know? <small>(optional)</small></span><textarea name="message" rows="3"></textarea></label>
+<button type="submit" class="mg-form__submit"><span class="mg-chat-ic" aria-hidden="true"></span>Talk to a GFE expert</button>
+<p class="mg-form__note mg-form__full">We only ask about your business. Please don’t include patient information here.</p>
+</div>
+<div class="mg-form__done" tabindex="-1" hidden>
+<span class="mg-form__seal" aria-hidden="true">✓</span>
+<strong>Thanks, we’ve got it.</strong>
+<p>A GFE specialist will reach out to book your 15-minute call. Need us sooner? Call <a href="tel:+15104225558">+1 (510) 422-5558</a>.</p>
+</div>
 </form>"""
+
+TALK_STEPS = ("<ol><li>We reach out to book a 15-minute call.</li>"
+              "<li>We show you the portal, the patient intake and a sample signed GFE.</li>"
+              "<li>Sign the BAA and start. $0 monthly, $25 per completed exam.</li></ol>")
 
 demo = section(
     "mg-demo",
-    con("mg-row mg-cta",
+    con("mg-row mg-cta mg-talk",
         con("mg-col",
-            h("See MedicalGFE in 15 minutes"),
-            t("<p>We’ll show you the clinic portal, the patient intake, and a sample signed GFE.</p>"),
-            t(f'<p><a class="mg-ic mg-ic--mail" href="mailto:{EMAIL}">{EMAIL}</a>'
-              f'<a class="mg-ic mg-ic--phone" href="tel:{PHONE_TEL}">{PHONE}</a></p>', "mg-contact")),
+            t("<p>Talk to a GFE expert</p>", "mg-chip mg-chip--talk"),
+            h("Questions about GFEs? Talk to someone who does them every day."),
+            t("<p>Whether you’re opening a new spa, adding IV or GLP-1, or tired of chasing a provider for exams, "
+              "tell us a little about your clinic and we’ll set up a 15-minute call.</p>"),
+            t(TALK_STEPS, "mg-talk-steps"),
+            t(f'<p><a class="mg-ic mg-ic--phone" href="tel:{PHONE_TEL}">{PHONE}</a>'
+              f'<a class="mg-ic mg-ic--mail" href="mailto:{EMAIL}">{EMAIL}</a></p>', "mg-contact mg-contact--pills"),
+            t(f'<p><span><b>Already a client?</b>Need help with your account or a GFE request?</span>'
+              f'<a href="{LOGIN}">Log in to your portal →</a></p>', "mg-client-box")),
         con("mg-col mg-col--wide", raw(FORM))),
 )
 demo["elements"][0]["settings"]["_element_id"] = "demo"

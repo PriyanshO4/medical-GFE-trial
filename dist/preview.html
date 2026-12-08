@@ -460,13 +460,111 @@ body {
 .mg-cta .elementor-widget-text-editor { color: #c9d2e6; }
 .mg-cta .mg-contact a { color: #fff; }
 .mg-cta .mg-contact a:hover { color: var(--mg-cyan); }
-.mg-form { background: #fff; color: var(--mg-ink); border-radius: 16px; padding: 24px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-.mg-form label { display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; }
-.mg-form input, .mg-form select { font: 400 15px var(--mg-font); padding: 11px 12px; border: 1px solid var(--mg-line-strong); border-radius: 8px; background: #fff; color: var(--mg-ink); width: 100%; box-sizing: border-box; }
-.mg-form input:focus, .mg-form select:focus { outline: 2px solid var(--mg-accent); border-color: var(--mg-accent); }
-.mg-form button { grid-column: 1 / -1; font: 600 15px var(--mg-font); background: var(--mg-accent); color: #fff; border: 0; border-radius: 8px; padding: 14px; cursor: pointer; }
-.mg-form button:hover { background: var(--mg-accent-dark); }
-.mg-form__done { grid-column: 1 / -1; margin: 0; color: var(--mg-green); font-weight: 600; }
+/* Talk to a GFE expert: left column extras */
+:root { --mg-ic-chat: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12Z'/%3E%3Cpath d='M8.5 12h.01M12 12h.01M15.5 12h.01'/%3E%3C/svg%3E"); --mg-ic-sms: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z'/%3E%3C/svg%3E"); }
+.mg-talk .e-con.mg-col { gap: 20px; }
+.mg-cta .mg-chip--talk p { background: rgba(11, 182, 214, .14); color: #7fe3f3; border: 1px solid rgba(11, 182, 214, .35); }
+.mg-cta .mg-chip--talk p::before { content: ""; display: inline-block; width: 14px; height: 14px; margin-right: 8px; vertical-align: -2px; background: currentColor; -webkit-mask: var(--mg-ic-chat) center / contain no-repeat; mask: var(--mg-ic-chat) center / contain no-repeat; }
+.mg .mg-talk-steps ol { margin: 0; padding: 0; list-style: none; counter-reset: talk; display: flex; flex-direction: column; gap: 12px; }
+.mg .mg-talk-steps li { counter-increment: talk; display: flex; gap: 12px; align-items: flex-start; margin: 0; color: #dfe6f3; }
+.mg .mg-talk-steps li::before { content: counter(talk); flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--mg-cyan); color: var(--mg-ink); font-weight: 800; font-size: 13px; display: inline-flex; align-items: center; justify-content: center; }
+.mg .mg-contact--pills p { gap: 10px; }
+.mg-cta .mg-contact--pills a { font-size: 14px; font-weight: 600; padding: 10px 14px; border-radius: 10px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14); text-decoration: none; }
+.mg-cta .mg-contact--pills a:hover { border-color: rgba(255,255,255,.4); color: #fff; }
+.mg .mg-client-box p { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; justify-content: space-between; margin: 0; padding: 18px 20px; border-radius: 14px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); font-size: 14px; }
+.mg .mg-client-box span { display: flex; flex-direction: column; }
+.mg .mg-client-box b { font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: #7fe3f3; }
+.mg .mg-client-box a { color: #fff; font-weight: 600; text-decoration: none; padding: 9px 14px; border-radius: 8px; border: 1px solid rgba(255,255,255,.35); white-space: nowrap; }
+.mg .mg-client-box a:hover { border-color: #fff; color: #fff; }
+
+/* Form card */
+.mg-form { background: #fff; color: var(--mg-ink); border-radius: 18px; padding: 32px; box-shadow: 0 30px 80px rgba(3, 8, 24, .4); }
+.mg-form__fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 14px; }
+.mg-form__fields[hidden] { display: none; }
+.mg-form__done a { white-space: nowrap; }
+#demo { scroll-margin-top: 96px; }
+.mg .e-con.mg-talk { align-items: flex-start; }
+.mg-form__full, .mg-form__head { grid-column: 1 / -1; }
+.mg-form__head strong { display: block; font-family: var(--mg-display); font-weight: 800; font-size: 22px; letter-spacing: -.4px; }
+.mg-form__head span { font-size: 14px; color: var(--mg-muted); }
+.mg-form label { display: flex; flex-direction: column; gap: 6px; margin: 0; font-size: 13px; font-weight: 600; color: #33405c; }
+.mg-form label small { font-weight: 400; color: #8f9bb5; font-size: 13px; }
+.mg-form input:not([type="checkbox"]), .mg-form select, .mg-form textarea { font: 400 15px var(--mg-font); padding: 12px 14px; border: 1px solid var(--mg-line-strong); border-radius: 10px; background: #fff; color: var(--mg-ink); width: 100%; box-sizing: border-box; min-height: 0; }
+.mg-form textarea { resize: vertical; }
+.mg-form input:focus, .mg-form select:focus, .mg-form textarea:focus { outline: 2px solid var(--mg-accent); outline-offset: 1px; border-color: var(--mg-accent); }
+.mg-form__chips { margin: 0; padding: 0; border: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.mg-form__chips legend { width: 100%; padding: 0 0 8px; font-size: 13px; font-weight: 600; color: #33405c; }
+.mg-form .mg-form__chips label { position: relative; display: inline-flex; }
+.mg-form__chips input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.mg-form__chips span { font-size: 14px; font-weight: 600; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--mg-line-strong); color: #33405c; background: #fff; cursor: pointer; transition: all .15s; }
+.mg-form__chips input:checked + span { border-color: var(--mg-accent); background: var(--mg-accent-tint); color: var(--mg-accent-dark); }
+.mg-form__chips input:checked + span::before { content: "✓ "; }
+.mg-form__chips input:focus-visible + span { outline: 2px solid var(--mg-accent); outline-offset: 2px; }
+.mg .mg-form__submit { grid-column: 1 / -1; display: inline-flex; align-items: center; justify-content: center; gap: 10px; font: 600 16px var(--mg-font); background: var(--mg-accent); color: #fff; border: 0; border-radius: 10px; padding: 15px 20px; cursor: pointer; }
+.mg .mg-form__submit:hover, .mg .mg-form__submit:focus { background: var(--mg-accent-dark); color: #fff; }
+.mg-chat-ic { width: 20px; height: 20px; background: currentColor; -webkit-mask: var(--mg-ic-chat) center / contain no-repeat; mask: var(--mg-ic-chat) center / contain no-repeat; }
+.mg-form__note { margin: 0; font-size: 12.5px; color: var(--mg-muted); }
+.mg-form__done { min-height: 420px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; }
+.mg-form__done[hidden] { display: none; }
+.mg-form__done strong { font-family: var(--mg-display); font-weight: 800; font-size: 24px; }
+.mg-form__done p { margin: 0; max-width: 340px; color: #4a5875; }
+.mg-form__seal { width: 64px; height: 75px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 26px; font-weight: 800; background: var(--mg-cyan); clip-path: path("M9 0H55Q64 0 64 9V35C64 53 50 66 32 75C14 66 0 53 0 35V9Q0 0 9 0Z"); }
+
+/* ---------- Talk to a GFE expert: floating button (desktop) + bottom bar (phones) ----------
+   Printed by functions.php on every page (wp_footer), so it is not part of the Elementor layout. */
+.mg-expert { --mg-ic-phone: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z'/%3E%3C/svg%3E"); --mg-ic-mail: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='2' y='4' width='20' height='16' rx='2'/%3E%3Cpath d='m22 7-10 6L2 7'/%3E%3C/svg%3E");
+	position: fixed; right: 28px; bottom: 28px; z-index: 9990; display: flex; flex-direction: column; align-items: flex-end; gap: 14px; font-family: var(--mg-font); line-height: 1.5; transition: opacity .25s, transform .25s; }
+.mg-expert.is-tucked:not(.is-open) { opacity: 0; transform: translateY(16px); pointer-events: none; }
+.mg-expert__ic { flex: none; width: 20px; height: 20px; background: currentColor; -webkit-mask: var(--i) center / contain no-repeat; mask: var(--i) center / contain no-repeat; }
+.mg-expert__ic--chat { --i: var(--mg-ic-chat); }
+.mg-expert__ic--phone { --i: var(--mg-ic-phone); }
+.mg-expert__ic--mail { --i: var(--mg-ic-mail); }
+.mg-expert__ic--sms { --i: var(--mg-ic-sms); }
+.mg-expert__fab { display: inline-flex; align-items: center; gap: 10px; font: 600 15px var(--mg-font); letter-spacing: .2px; color: #fff; background: var(--mg-accent); border: 2px solid #fff; border-radius: 999px; padding: 14px 22px; cursor: pointer; box-shadow: 0 14px 34px rgba(37, 99, 235, .45); animation: mgNudge 6s ease 3s infinite; }
+.mg-expert__fab:hover, .mg-expert__fab:focus { background: var(--mg-accent-dark); color: #fff; }
+.mg-expert__fab:focus-visible { outline: 3px solid #8fb2ff; outline-offset: 2px; }
+.mg-expert.is-open .mg-expert__fab { animation: none; }
+.mg-expert__close { display: none; }
+.mg-expert.is-open .mg-expert__open { display: none; }
+.mg-expert.is-open .mg-expert__close { display: inline; }
+.mg-expert__panel { width: 340px; background: #fff; color: var(--mg-ink); border: 1px solid var(--mg-line); border-radius: 16px; box-shadow: 0 24px 70px rgba(3, 8, 24, .35); overflow: hidden; animation: mgPop .22s ease both; }
+.mg-expert__panel[hidden] { display: none; }
+.mg-expert__top { position: relative; overflow: hidden; padding: 18px 20px; background: var(--mg-ink); color: #fff; }
+.mg-expert__top::after { content: ""; position: absolute; right: 0; bottom: 0; width: 120px; height: 60px; background: var(--mg-cyan); clip-path: polygon(100% 0, 100% 100%, 0 100%); }
+.mg-expert__top strong { position: relative; z-index: 1; display: block; font-family: var(--mg-display); font-weight: 800; font-size: 18px; }
+.mg-expert__top span { position: relative; z-index: 1; display: block; font-size: 13px; color: #c9d2e6; max-width: 250px; }
+.mg-expert__list { display: flex; flex-direction: column; gap: 8px; padding: 14px; }
+.mg-expert__item { display: flex; gap: 12px; align-items: center; padding: 12px 14px; border: 1px solid var(--mg-line); border-radius: 12px; color: var(--mg-ink); text-decoration: none; transition: border-color .15s, background .15s; }
+.mg-expert__item:hover, .mg-expert__item:focus { border-color: var(--mg-accent); background: #f7faff; color: var(--mg-ink); }
+.mg-expert__badge { width: 36px; height: 36px; flex: none; border-radius: 10px; display: flex; align-items: center; justify-content: center; background: var(--mg-accent-tint); color: var(--mg-accent); }
+.mg-expert__badge--cyan { background: #e1f6fa; color: #0a8fa8; }
+.mg-expert__badge--grey { background: #f1f4f9; color: #33405c; }
+.mg-expert__item b { display: block; font-size: 14px; }
+.mg-expert__item small { display: block; font-size: 12.5px; color: var(--mg-muted); }
+.mg-expert__client { padding: 2px 0 4px; text-align: center; font-size: 13px; color: var(--mg-muted); }
+.mg-expert__client a { color: var(--mg-accent); font-weight: 600; text-decoration: none; }
+.mg-expert__bar { display: none; }
+@keyframes mgNudge { 0%, 86%, 100% { transform: none; } 90% { transform: translateY(-4px); } 94% { transform: none; } 97% { transform: translateY(-2px); } }
+@keyframes mgPop { from { opacity: 0; transform: translateY(12px) scale(.97); } to { opacity: 1; transform: none; } }
+
+@media (max-width: 767px) {
+	body.mg-has-expert { padding-bottom: 78px; }
+	.mg-expert { left: 0; right: 0; bottom: 0; gap: 0; align-items: stretch; }
+	.mg-expert__fab { display: none; }
+	.mg-expert__bar { display: flex; gap: 8px; padding: 10px 12px calc(14px + env(safe-area-inset-bottom)); background: #fff; border-top: 1px solid var(--mg-line); box-shadow: 0 -8px 24px rgba(24, 34, 63, .08); }
+	.mg-expert__sq { flex: 0 0 52px; height: 48px; border: 1px solid var(--mg-line-strong); border-radius: 12px; color: var(--mg-ink); display: flex; align-items: center; justify-content: center; }
+	.mg-expert__talk { flex: 1; height: 48px; display: flex; align-items: center; justify-content: center; gap: 8px; font: 600 15px var(--mg-font); color: #fff; background: var(--mg-accent); border: 0; border-radius: 12px; cursor: pointer; }
+	.mg-expert__talk:hover, .mg-expert__talk:focus { background: var(--mg-accent-dark); color: #fff; }
+	.mg-expert__panel { width: auto; border-radius: 20px 20px 0 0; border: 0; box-shadow: 0 -10px 40px rgba(0, 0, 0, .25); }
+	.mg-expert.is-open::before { content: ""; position: fixed; inset: 0; z-index: -1; background: rgba(17, 26, 49, .5); }
+	.mg-expert.is-open .mg-expert__bar { display: none; }
+	.mg-expert__panel .mg-expert__mclose { display: block; }
+	.mg-expert.is-tucked:not(.is-open) { opacity: 1; transform: none; pointer-events: auto; }
+}
+.mg-expert__mclose:hover, .mg-expert__mclose:focus { background: #f7faff; color: var(--mg-ink); }
+.mg-expert__mclose { display: none; width: 100%; padding: 12px; font: 600 14px var(--mg-font); color: var(--mg-muted); background: none; border: 0; border-top: 1px solid var(--mg-line); cursor: pointer; }
+@media (prefers-reduced-motion: reduce) { .mg-expert__fab, .mg-expert__panel { animation: none; } }
+@media print { .mg-expert { display: none; } }
 
 /* ---------- Footer ---------- */
 .e-con.mg-footer { background: var(--mg-ink-3); color: #a3aec4; font-size: 14px; border-top: 4px solid var(--mg-cyan); }
@@ -521,7 +619,8 @@ body {
 	.mg .e-con.mg-grid--2 { grid-template-columns: 1fr; }
 	.mg-tour__panel, .mg-calc, .mg .e-con.mg-pricecard { padding: 24px; }
 	.mg .e-con.mg-cta { padding: 28px 20px; }
-	.mg-form { grid-template-columns: 1fr; }
+	.mg-form { padding: 22px 18px; }
+	.mg-form__fields { grid-template-columns: 1fr; }
 	.mg-calc__meta { text-align: left; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -586,13 +685,31 @@ body {
 <div class="mg-calc__meta"><span data-mg-count>50 GFEs × $25</span><br>Subscription: $0 · Setup: $0</div>
 </div>
 <span class="mg-calc__note">Billed per completed exam. Estimate only.</span>
-</div></div></div></div></div></div><div class="e-con e-con-full mg mg-compliance mg-bg-dark"><div class="e-con e-con-full mg-wrap" id="compliance"><div class="e-con e-con-full mg-row"><div class="e-con e-con-full mg-col"><div class="elementor-element elementor-widget elementor-widget-text-editor mg-eyebrow"><p>Compliance &amp; security</p></div><div class="elementor-element elementor-widget elementor-widget-heading"><h2 class="elementor-heading-title elementor-size-default">Designed around California telehealth rules</h2></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p>Every exam is performed by an independent California-licensed clinician and documented in a signed, patient-specific record.</p></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p><a href="https://www.mbc.ca.gov/" target="_blank" rel="noopener">Medical Board of California →</a></p></div></div><div class="e-con e-con-full mg-col mg-col--wide mg-grid mg-grid--2"><div class="e-con e-con-full mg-card mg-card--tight"><div class="elementor-element elementor-widget elementor-widget-heading"><h3 class="elementor-heading-title elementor-size-default">BAA at onboarding</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p>A Business Associate Agreement is signed before your first exam.</p></div></div><div class="e-con e-con-full mg-card mg-card--tight"><div class="elementor-element elementor-widget elementor-widget-heading"><h3 class="elementor-heading-title elementor-size-default">HIPAA-aligned workflows</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p>Encrypted intake, records and messaging.</p></div></div><div class="e-con e-con-full mg-card mg-card--tight"><div class="elementor-element elementor-widget elementor-widget-heading"><h3 class="elementor-heading-title elementor-size-default">Licensed clinicians</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p>Independent California-licensed MDs, NPs and PAs.</p></div></div><div class="e-con e-con-full mg-card mg-card--tight"><div class="elementor-element elementor-widget elementor-widget-heading"><h3 class="elementor-heading-title elementor-size-default">Telehealth requirements</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p>Aligned with Cal. Bus. &amp; Prof. Code §§ 2242 and 2290.5.</p></div></div></div></div></div></div><div class="e-con e-con-full mg mg-groups"><div class="e-con e-con-full mg-wrap"><div class="e-con e-con-full mg-row"><div class="e-con e-con-full mg-col"><div class="elementor-element elementor-widget elementor-widget-text-editor mg-eyebrow"><p>Multi-location groups</p></div><div class="elementor-element elementor-widget elementor-widget-heading"><h2 class="elementor-heading-title elementor-size-default">Run every location from one account</h2></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p>Role-based access, standardized protocols, and centralized billing and reporting across all your clinics.</p></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p><a href="#demo">Talk to us about groups →</a></p></div></div><div class="e-con e-con-full mg-col mg-col--wide mg-grid mg-grid--2"><div class="e-con e-con-full mg-card mg-card--tight"><div class="elementor-element elementor-widget elementor-widget-heading"><h3 class="elementor-heading-title elementor-size-default">Role-based access</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p>Front desk, managers and owners</p></div></div><div class="e-con e-con-full mg-card mg-card--tight"><div class="elementor-element elementor-widget elementor-widget-heading"><h3 class="elementor-heading-title elementor-size-default">Standard protocols</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p>Same process at every clinic</p></div></div><div class="e-con e-con-full mg-card mg-card--tight"><div class="elementor-element elementor-widget elementor-widget-heading"><h3 class="elementor-heading-title elementor-size-default">Centralized billing</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p>One invoice for all locations</p></div></div><div class="e-con e-con-full mg-card mg-card--tight"><div class="elementor-element elementor-widget elementor-widget-heading"><h3 class="elementor-heading-title elementor-size-default">Reporting</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p>Exams by clinic and status</p></div></div></div></div></div></div><div class="e-con e-con-full mg mg-faqs mg-bg-soft"><div class="e-con e-con-full mg-wrap" id="faq"><div class="e-con e-con-full mg-row"><div class="e-con e-con-full mg-col"><div class="elementor-element elementor-widget elementor-widget-heading"><h2 class="elementor-heading-title elementor-size-default">Frequently asked questions</h2></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p>Can’t find an answer? <a href="#demo">Talk to our team</a>.</p></div></div><div class="e-con e-con-full mg-col mg-col--wide mg-faqlist"><div class="e-con e-con-full mg-faq"><div class="elementor-element elementor-widget elementor-widget-heading mg-faq-q"><h3 class="elementor-heading-title elementor-size-default">What is a Good Faith Exam?</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor mg-faq-a"><p>A medical evaluation by a licensed clinician before a patient receives certain aesthetic, injectable or wellness treatments.</p></div></div><div class="e-con e-con-full mg-faq"><div class="elementor-element elementor-widget elementor-widget-heading mg-faq-q"><h3 class="elementor-heading-title elementor-size-default">Who performs the exams?</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor mg-faq-a"><p>Independent California-licensed MDs, NPs and PAs, via secure telehealth.</p></div></div><div class="e-con e-con-full mg-faq"><div class="elementor-element elementor-widget elementor-widget-heading mg-faq-q"><h3 class="elementor-heading-title elementor-size-default">How quickly is the GFE signed?</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor mg-faq-a"><p>Clinical review is typically completed within 24–48 hours after the patient finishes intake.</p></div></div><div class="e-con e-con-full mg-faq"><div class="elementor-element elementor-widget elementor-widget-heading mg-faq-q"><h3 class="elementor-heading-title elementor-size-default">What does it cost?</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor mg-faq-a"><p>$25 per completed exam. No monthly subscription, no setup fee and no medical director retainer.</p></div></div><div class="e-con e-con-full mg-faq"><div class="elementor-element elementor-widget elementor-widget-heading mg-faq-q"><h3 class="elementor-heading-title elementor-size-default">Do you sign a BAA?</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor mg-faq-a"><p>Yes. A Business Associate Agreement is signed at onboarding.</p></div></div><div class="e-con e-con-full mg-faq"><div class="elementor-element elementor-widget elementor-widget-heading mg-faq-q"><h3 class="elementor-heading-title elementor-size-default">Which states do you serve?</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor mg-faq-a"><p>California. Practices in other states should review their own state’s requirements.</p></div></div></div></div></div></div><div class="e-con e-con-full mg mg-demo"><div class="e-con e-con-full mg-wrap" id="demo"><div class="e-con e-con-full mg-row mg-cta"><div class="e-con e-con-full mg-col"><div class="elementor-element elementor-widget elementor-widget-heading"><h2 class="elementor-heading-title elementor-size-default">See MedicalGFE in 15 minutes</h2></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p>We’ll show you the clinic portal, the patient intake, and a sample signed GFE.</p></div><div class="elementor-element elementor-widget elementor-widget-text-editor mg-contact"><p><a class="mg-ic mg-ic--mail" href="mailto:info@medicalgfe.com">info@medicalgfe.com</a><a class="mg-ic mg-ic--phone" href="tel:+15104225558">+1 (510) 422-5558</a></p></div></div><div class="e-con e-con-full mg-col mg-col--wide"><div class="elementor-element elementor-widget elementor-widget-html"><form class="mg-form" data-mg-form action="#" method="post" novalidate>
-<label>Full name<input type="text" name="name" autocomplete="name" required></label>
+</div></div></div></div></div></div><div class="e-con e-con-full mg mg-compliance mg-bg-dark"><div class="e-con e-con-full mg-wrap" id="compliance"><div class="e-con e-con-full mg-row"><div class="e-con e-con-full mg-col"><div class="elementor-element elementor-widget elementor-widget-text-editor mg-eyebrow"><p>Compliance &amp; security</p></div><div class="elementor-element elementor-widget elementor-widget-heading"><h2 class="elementor-heading-title elementor-size-default">Designed around California telehealth rules</h2></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p>Every exam is performed by an independent California-licensed clinician and documented in a signed, patient-specific record.</p></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p><a href="https://www.mbc.ca.gov/" target="_blank" rel="noopener">Medical Board of California →</a></p></div></div><div class="e-con e-con-full mg-col mg-col--wide mg-grid mg-grid--2"><div class="e-con e-con-full mg-card mg-card--tight"><div class="elementor-element elementor-widget elementor-widget-heading"><h3 class="elementor-heading-title elementor-size-default">BAA at onboarding</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p>A Business Associate Agreement is signed before your first exam.</p></div></div><div class="e-con e-con-full mg-card mg-card--tight"><div class="elementor-element elementor-widget elementor-widget-heading"><h3 class="elementor-heading-title elementor-size-default">HIPAA-aligned workflows</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p>Encrypted intake, records and messaging.</p></div></div><div class="e-con e-con-full mg-card mg-card--tight"><div class="elementor-element elementor-widget elementor-widget-heading"><h3 class="elementor-heading-title elementor-size-default">Licensed clinicians</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p>Independent California-licensed MDs, NPs and PAs.</p></div></div><div class="e-con e-con-full mg-card mg-card--tight"><div class="elementor-element elementor-widget elementor-widget-heading"><h3 class="elementor-heading-title elementor-size-default">Telehealth requirements</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p>Aligned with Cal. Bus. &amp; Prof. Code §§ 2242 and 2290.5.</p></div></div></div></div></div></div><div class="e-con e-con-full mg mg-groups"><div class="e-con e-con-full mg-wrap"><div class="e-con e-con-full mg-row"><div class="e-con e-con-full mg-col"><div class="elementor-element elementor-widget elementor-widget-text-editor mg-eyebrow"><p>Multi-location groups</p></div><div class="elementor-element elementor-widget elementor-widget-heading"><h2 class="elementor-heading-title elementor-size-default">Run every location from one account</h2></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p>Role-based access, standardized protocols, and centralized billing and reporting across all your clinics.</p></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p><a href="#demo">Talk to us about groups →</a></p></div></div><div class="e-con e-con-full mg-col mg-col--wide mg-grid mg-grid--2"><div class="e-con e-con-full mg-card mg-card--tight"><div class="elementor-element elementor-widget elementor-widget-heading"><h3 class="elementor-heading-title elementor-size-default">Role-based access</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p>Front desk, managers and owners</p></div></div><div class="e-con e-con-full mg-card mg-card--tight"><div class="elementor-element elementor-widget elementor-widget-heading"><h3 class="elementor-heading-title elementor-size-default">Standard protocols</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p>Same process at every clinic</p></div></div><div class="e-con e-con-full mg-card mg-card--tight"><div class="elementor-element elementor-widget elementor-widget-heading"><h3 class="elementor-heading-title elementor-size-default">Centralized billing</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p>One invoice for all locations</p></div></div><div class="e-con e-con-full mg-card mg-card--tight"><div class="elementor-element elementor-widget elementor-widget-heading"><h3 class="elementor-heading-title elementor-size-default">Reporting</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p>Exams by clinic and status</p></div></div></div></div></div></div><div class="e-con e-con-full mg mg-faqs mg-bg-soft"><div class="e-con e-con-full mg-wrap" id="faq"><div class="e-con e-con-full mg-row"><div class="e-con e-con-full mg-col"><div class="elementor-element elementor-widget elementor-widget-heading"><h2 class="elementor-heading-title elementor-size-default">Frequently asked questions</h2></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p>Can’t find an answer? <a href="#demo">Talk to our team</a>.</p></div></div><div class="e-con e-con-full mg-col mg-col--wide mg-faqlist"><div class="e-con e-con-full mg-faq"><div class="elementor-element elementor-widget elementor-widget-heading mg-faq-q"><h3 class="elementor-heading-title elementor-size-default">What is a Good Faith Exam?</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor mg-faq-a"><p>A medical evaluation by a licensed clinician before a patient receives certain aesthetic, injectable or wellness treatments.</p></div></div><div class="e-con e-con-full mg-faq"><div class="elementor-element elementor-widget elementor-widget-heading mg-faq-q"><h3 class="elementor-heading-title elementor-size-default">Who performs the exams?</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor mg-faq-a"><p>Independent California-licensed MDs, NPs and PAs, via secure telehealth.</p></div></div><div class="e-con e-con-full mg-faq"><div class="elementor-element elementor-widget elementor-widget-heading mg-faq-q"><h3 class="elementor-heading-title elementor-size-default">How quickly is the GFE signed?</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor mg-faq-a"><p>Clinical review is typically completed within 24–48 hours after the patient finishes intake.</p></div></div><div class="e-con e-con-full mg-faq"><div class="elementor-element elementor-widget elementor-widget-heading mg-faq-q"><h3 class="elementor-heading-title elementor-size-default">What does it cost?</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor mg-faq-a"><p>$25 per completed exam. No monthly subscription, no setup fee and no medical director retainer.</p></div></div><div class="e-con e-con-full mg-faq"><div class="elementor-element elementor-widget elementor-widget-heading mg-faq-q"><h3 class="elementor-heading-title elementor-size-default">Do you sign a BAA?</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor mg-faq-a"><p>Yes. A Business Associate Agreement is signed at onboarding.</p></div></div><div class="e-con e-con-full mg-faq"><div class="elementor-element elementor-widget elementor-widget-heading mg-faq-q"><h3 class="elementor-heading-title elementor-size-default">Which states do you serve?</h3></div><div class="elementor-element elementor-widget elementor-widget-text-editor mg-faq-a"><p>California. Practices in other states should review their own state’s requirements.</p></div></div></div></div></div></div><div class="e-con e-con-full mg mg-demo"><div class="e-con e-con-full mg-wrap" id="demo"><div class="e-con e-con-full mg-row mg-cta mg-talk"><div class="e-con e-con-full mg-col"><div class="elementor-element elementor-widget elementor-widget-text-editor mg-chip mg-chip--talk"><p>Talk to a GFE expert</p></div><div class="elementor-element elementor-widget elementor-widget-heading"><h2 class="elementor-heading-title elementor-size-default">Questions about GFEs? Talk to someone who does them every day.</h2></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p>Whether you’re opening a new spa, adding IV or GLP-1, or tired of chasing a provider for exams, tell us a little about your clinic and we’ll set up a 15-minute call.</p></div><div class="elementor-element elementor-widget elementor-widget-text-editor mg-talk-steps"><ol><li>We reach out to book a 15-minute call.</li><li>We show you the portal, the patient intake and a sample signed GFE.</li><li>Sign the BAA and start. $0 monthly, $25 per completed exam.</li></ol></div><div class="elementor-element elementor-widget elementor-widget-text-editor mg-contact mg-contact--pills"><p><a class="mg-ic mg-ic--phone" href="tel:+15104225558">+1 (510) 422-5558</a><a class="mg-ic mg-ic--mail" href="mailto:info@medicalgfe.com">info@medicalgfe.com</a></p></div><div class="elementor-element elementor-widget elementor-widget-text-editor mg-client-box"><p><span><b>Already a client?</b>Need help with your account or a GFE request?</span><a href="#log-in">Log in to your portal →</a></p></div></div><div class="e-con e-con-full mg-col mg-col--wide"><div class="elementor-element elementor-widget elementor-widget-html"><form class="mg-form mg-form--talk" data-mg-form action="#" method="post">
+<div class="mg-form__fields">
+<div class="mg-form__head"><strong>Speak to a GFE expert</strong><span>Takes about a minute.</span></div>
+<label>First name<input type="text" name="first_name" autocomplete="given-name" required></label>
+<label>Last name<input type="text" name="last_name" autocomplete="family-name" required></label>
+<label class="mg-form__full">Clinic or business name<input type="text" name="clinic" autocomplete="organization" required></label>
 <label>Work email<input type="email" name="email" autocomplete="email" required></label>
-<label>Clinic name<input type="text" name="clinic" autocomplete="organization" required></label>
-<label>GFEs per month<select name="volume"><option>Under 25</option><option>25–100</option><option>100+</option></select></label>
-<button type="submit">Request demo</button>
-<p class="mg-form__done" tabindex="-1" hidden>Thanks! We’ll be in touch within one business day to schedule your demo.</p>
+<label>Phone<input type="tel" name="phone" autocomplete="tel"></label>
+<fieldset class="mg-form__full mg-form__chips"><legend>Treatments you offer</legend>
+<label><input type="checkbox" name="treatments[]" value="Injectables"><span>Injectables</span></label>
+<label><input type="checkbox" name="treatments[]" value="IV therapy"><span>IV therapy</span></label>
+<label><input type="checkbox" name="treatments[]" value="GLP-1"><span>GLP-1</span></label>
+<label><input type="checkbox" name="treatments[]" value="Laser"><span>Laser</span></label>
+<label><input type="checkbox" name="treatments[]" value="Other"><span>Other</span></label>
+</fieldset>
+<label class="mg-form__full">GFEs per month<select name="volume"><option value="">Choose one</option><option>Under 20</option><option>20 to 50</option><option>50 to 150</option><option>More than 150</option></select></label>
+<label class="mg-form__full"><span>Anything else we should know? <small>(optional)</small></span><textarea name="message" rows="3"></textarea></label>
+<button type="submit" class="mg-form__submit"><span class="mg-chat-ic" aria-hidden="true"></span>Talk to a GFE expert</button>
+<p class="mg-form__note mg-form__full">We only ask about your business. Please don’t include patient information here.</p>
+</div>
+<div class="mg-form__done" tabindex="-1" hidden>
+<span class="mg-form__seal" aria-hidden="true">✓</span>
+<strong>Thanks, we’ve got it.</strong>
+<p>A GFE specialist will reach out to book your 15-minute call. Need us sooner? Call <a href="tel:+15104225558">+1 (510) 422-5558</a>.</p>
+</div>
 </form></div></div></div></div></div><div class="e-con e-con-full mg mg-footer"><div class="e-con e-con-full mg-wrap"><div class="e-con e-con-full mg-grid"><div class="e-con e-con-full mg-fcol mg-fcol--brand"><div class="elementor-element elementor-widget elementor-widget-html mg-logo-w"><a class="mg-brand mg-brand--light" href="/" aria-label="MedicalGFE home"><svg class="mg-mark" viewBox="0 0 100 117" aria-hidden="true" focusable="false"><path d="M14 0H86Q100 0 100 14V55C100 85 78 105 50 117C22 105 0 85 0 55V14Q0 0 14 0Z" fill="#18223F"/><clipPath id="mg-shield-clip"><path d="M14 0H86Q100 0 100 14V55C100 85 78 105 50 117C22 105 0 85 0 55V14Q0 0 14 0Z"/></clipPath><path d="M0 85L100 93V117H0Z" fill="#0BB6D6" clip-path="url(#mg-shield-clip)"/><path d="M39 13H61V34H80.5V53H61V74H39V53H19.5V34H39Z" fill="#fff"/></svg><span class="mg-wordmark">Medical<b>GFE</b></span></a></div><div class="elementor-element elementor-widget elementor-widget-text-editor"><p>Good Faith Exams, cleared. Virtual GFEs for California med spas and wellness clinics.</p></div><div class="elementor-element elementor-widget elementor-widget-text-editor mg-contact mg-contact--stack"><p><a class="mg-ic mg-ic--mail" href="mailto:info@medicalgfe.com">info@medicalgfe.com</a></p><p><a class="mg-ic mg-ic--phone" href="tel:+15104225558">+1 (510) 422-5558</a></p></div></div><div class="e-con e-con-full mg-fcol"><div class="elementor-element elementor-widget elementor-widget-heading"><h4 class="elementor-heading-title elementor-size-default">Product</h4></div><div class="elementor-element elementor-widget elementor-widget-text-editor mg-links"><ul><li><a href="/#how">How it works</a></li><li><a href="/#pricing">Pricing</a></li><li><a href="/#product">Clinic portal</a></li><li><a href="#demo">For groups</a></li></ul></div></div><div class="e-con e-con-full mg-fcol"><div class="elementor-element elementor-widget elementor-widget-heading"><h4 class="elementor-heading-title elementor-size-default">Treatments</h4></div><div class="elementor-element elementor-widget elementor-widget-text-editor mg-links"><ul><li><a href="/injectables-gfe/">Injectables</a></li><li><a href="/iv-therapy-gfe/">IV therapy</a></li><li><a href="/glp-1-weight-loss-gfe/">GLP-1</a></li><li><a href="/laser-med-spa-gfe/">Laser &amp; med spa</a></li></ul></div></div><div class="e-con e-con-full mg-fcol"><div class="elementor-element elementor-widget elementor-widget-heading"><h4 class="elementor-heading-title elementor-size-default">Company</h4></div><div class="elementor-element elementor-widget elementor-widget-text-editor mg-links"><ul><li><a href="#">About us</a></li><li><a href="#">Clinical team</a></li><li><a href="#demo">Contact</a></li><li><a href="#log-in">Log in</a></li></ul></div></div><div class="e-con e-con-full mg-fcol"><div class="elementor-element elementor-widget elementor-widget-heading"><h4 class="elementor-heading-title elementor-size-default">Legal</h4></div><div class="elementor-element elementor-widget elementor-widget-text-editor mg-links"><ul><li><a href="#">Privacy policy</a></li><li><a href="#">Terms of service</a></li><li><a href="#">HIPAA notice</a></li><li><a href="#">BAA</a></li></ul></div></div></div><div class="elementor-element elementor-widget elementor-widget-text-editor mg-legal"><p>MedicalGFE is a scheduling platform that connects clinics with independent licensed clinicians. MedicalGFE does not practice medicine or provide legal advice. © 2026 MedicalGFE. All rights reserved.</p></div></div></div><script>/**
  * MedicalGFE homepage interactions.
  * Progressive enhancement: everything is readable without JavaScript.
@@ -689,8 +806,10 @@ body {
 			if (!form.reportValidity()) { return; }
 			var endpoint = form.getAttribute('action');
 			var done = form.querySelector('.mg-form__done');
+			var fields = form.querySelector('.mg-form__fields');
 			function finish() {
-				if (done) { done.hidden = false; done.focus(); }
+				if (fields) { fields.hidden = true; }
+				if (done) { done.hidden = false; done.focus({ preventScroll: true }); form.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
 				form.querySelector('button[type="submit"]').disabled = true;
 			}
 			// Real endpoint (e.g. Fluent Forms / CRM webhook) can be set in the form's action.
@@ -775,6 +894,48 @@ body {
 		}
 	}
 
+	/* "Talk to a GFE expert" floating button + panel (printed by functions.php).
+	   Esc or a click outside closes it. It tucks away while the contact section is
+	   on screen, and "Book a 15-min call" scrolls there when it is on this page. */
+	function initExpert(root) {
+		var panel = root.querySelector('.mg-expert__panel');
+		var toggles = root.querySelectorAll('[data-mg-expert-toggle]');
+		var fab = root.querySelector('.mg-expert__fab');
+		function set(open) {
+			panel.hidden = !open;
+			root.classList.toggle('is-open', open);
+			Array.prototype.forEach.call(toggles, function (b) { if (b.hasAttribute('aria-expanded')) { b.setAttribute('aria-expanded', open ? 'true' : 'false'); } });
+			if (open) { var first = panel.querySelector('a'); if (first) { first.focus({ preventScroll: true }); } }
+		}
+		Array.prototype.forEach.call(toggles, function (b) {
+			b.addEventListener('click', function () {
+				var open = panel.hidden;
+				set(open);
+				if (!open && fab && getComputedStyle(fab).display !== 'none') { fab.focus(); }
+			});
+		});
+		document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) { set(false); if (fab) { fab.focus(); } } });
+		document.addEventListener('click', function (e) { if (!panel.hidden && !root.contains(e.target)) { set(false); } });
+		root.addEventListener('click', function (e) { if (e.target === root) { set(false); } });
+
+		var talk = document.getElementById('demo');
+		var book = root.querySelector('[data-mg-expert-book]');
+		if (talk && book) {
+			book.addEventListener('click', function (e) {
+				e.preventDefault();
+				set(false);
+				talk.scrollIntoView({ behavior: 'smooth', block: 'start' });
+				var input = talk.querySelector('input');
+				if (input) { setTimeout(function () { input.focus({ preventScroll: true }); }, 600); }
+			});
+		}
+		if (talk && 'IntersectionObserver' in window) {
+			new IntersectionObserver(function (entries) {
+				root.classList.toggle('is-tucked', entries[0].isIntersecting);
+			}, { threshold: 0.25 }).observe(talk);
+		}
+	}
+
 	ready(function () {
 		initFlips();
 		initCardLinks();
@@ -783,6 +944,7 @@ body {
 		Array.prototype.forEach.call(document.querySelectorAll('[data-mg-form]'), initForm);
 		initFaq();
 		Array.prototype.forEach.call(document.querySelectorAll('[data-mg-live]'), initLive);
+		Array.prototype.forEach.call(document.querySelectorAll('[data-mg-expert]'), initExpert);
 	});
 })();
 </script></body></html>

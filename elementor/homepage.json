@@ -2434,7 +2434,7 @@
    ]
   },
   {
-   "id": "e5367d1",
+   "id": "5b2e23c",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -2443,7 +2443,7 @@
    },
    "elements": [
     {
-     "id": "77bda65",
+     "id": "b882760",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -2453,16 +2453,16 @@
      },
      "elements": [
       {
-       "id": "33ac19c",
+       "id": "ee69591",
        "elType": "container",
        "isInner": true,
        "settings": {
         "content_width": "full",
-        "css_classes": "mg-row mg-cta"
+        "css_classes": "mg-row mg-cta mg-talk"
        },
        "elements": [
         {
-         "id": "6bd9199",
+         "id": "33ac19c",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -2473,21 +2473,22 @@
           {
            "id": "17a38e1",
            "elType": "widget",
-           "widgetType": "heading",
+           "widgetType": "text-editor",
            "isInner": false,
            "settings": {
-            "title": "See MedicalGFE in 15 minutes",
-            "header_size": "h2"
+            "editor": "<p>Talk to a GFE expert</p>",
+            "_css_classes": "mg-chip mg-chip--talk"
            },
            "elements": []
           },
           {
            "id": "5f3c564",
            "elType": "widget",
-           "widgetType": "text-editor",
+           "widgetType": "heading",
            "isInner": false,
            "settings": {
-            "editor": "<p>We’ll show you the clinic portal, the patient intake, and a sample signed GFE.</p>"
+            "title": "Questions about GFEs? Talk to someone who does them every day.",
+            "header_size": "h2"
            },
            "elements": []
           },
@@ -2497,15 +2498,47 @@
            "widgetType": "text-editor",
            "isInner": false,
            "settings": {
-            "editor": "<p><a class=\"mg-ic mg-ic--mail\" href=\"mailto:info@medicalgfe.com\">info@medicalgfe.com</a><a class=\"mg-ic mg-ic--phone\" href=\"tel:+15104225558\">+1 (510) 422-5558</a></p>",
-            "_css_classes": "mg-contact"
+            "editor": "<p>Whether you’re opening a new spa, adding IV or GLP-1, or tired of chasing a provider for exams, tell us a little about your clinic and we’ll set up a 15-minute call.</p>"
+           },
+           "elements": []
+          },
+          {
+           "id": "6bd9199",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<ol><li>We reach out to book a 15-minute call.</li><li>We show you the portal, the patient intake and a sample signed GFE.</li><li>Sign the BAA and start. $0 monthly, $25 per completed exam.</li></ol>",
+            "_css_classes": "mg-talk-steps"
+           },
+           "elements": []
+          },
+          {
+           "id": "b2737f5",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p><a class=\"mg-ic mg-ic--phone\" href=\"tel:+15104225558\">+1 (510) 422-5558</a><a class=\"mg-ic mg-ic--mail\" href=\"mailto:info@medicalgfe.com\">info@medicalgfe.com</a></p>",
+            "_css_classes": "mg-contact mg-contact--pills"
+           },
+           "elements": []
+          },
+          {
+           "id": "6e5f698",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p><span><b>Already a client?</b>Need help with your account or a GFE request?</span><a href=\"#log-in\">Log in to your portal →</a></p>",
+            "_css_classes": "mg-client-box"
            },
            "elements": []
           }
          ]
         },
         {
-         "id": "6e5f698",
+         "id": "e5367d1",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -2514,12 +2547,12 @@
          },
          "elements": [
           {
-           "id": "b2737f5",
+           "id": "77bda65",
            "elType": "widget",
            "widgetType": "html",
            "isInner": false,
            "settings": {
-            "html": "<form class=\"mg-form\" data-mg-form action=\"#\" method=\"post\" novalidate>\n<label>Full name<input type=\"text\" name=\"name\" autocomplete=\"name\" required></label>\n<label>Work email<input type=\"email\" name=\"email\" autocomplete=\"email\" required></label>\n<label>Clinic name<input type=\"text\" name=\"clinic\" autocomplete=\"organization\" required></label>\n<label>GFEs per month<select name=\"volume\"><option>Under 25</option><option>25–100</option><option>100+</option></select></label>\n<button type=\"submit\">Request demo</button>\n<p class=\"mg-form__done\" tabindex=\"-1\" hidden>Thanks! We’ll be in touch within one business day to schedule your demo.</p>\n</form>"
+            "html": "<form class=\"mg-form mg-form--talk\" data-mg-form action=\"#\" method=\"post\">\n<div class=\"mg-form__fields\">\n<div class=\"mg-form__head\"><strong>Speak to a GFE expert</strong><span>Takes about a minute.</span></div>\n<label>First name<input type=\"text\" name=\"first_name\" autocomplete=\"given-name\" required></label>\n<label>Last name<input type=\"text\" name=\"last_name\" autocomplete=\"family-name\" required></label>\n<label class=\"mg-form__full\">Clinic or business name<input type=\"text\" name=\"clinic\" autocomplete=\"organization\" required></label>\n<label>Work email<input type=\"email\" name=\"email\" autocomplete=\"email\" required></label>\n<label>Phone<input type=\"tel\" name=\"phone\" autocomplete=\"tel\"></label>\n<fieldset class=\"mg-form__full mg-form__chips\"><legend>Treatments you offer</legend>\n<label><input type=\"checkbox\" name=\"treatments[]\" value=\"Injectables\"><span>Injectables</span></label>\n<label><input type=\"checkbox\" name=\"treatments[]\" value=\"IV therapy\"><span>IV therapy</span></label>\n<label><input type=\"checkbox\" name=\"treatments[]\" value=\"GLP-1\"><span>GLP-1</span></label>\n<label><input type=\"checkbox\" name=\"treatments[]\" value=\"Laser\"><span>Laser</span></label>\n<label><input type=\"checkbox\" name=\"treatments[]\" value=\"Other\"><span>Other</span></label>\n</fieldset>\n<label class=\"mg-form__full\">GFEs per month<select name=\"volume\"><option value=\"\">Choose one</option><option>Under 20</option><option>20 to 50</option><option>50 to 150</option><option>More than 150</option></select></label>\n<label class=\"mg-form__full\"><span>Anything else we should know? <small>(optional)</small></span><textarea name=\"message\" rows=\"3\"></textarea></label>\n<button type=\"submit\" class=\"mg-form__submit\"><span class=\"mg-chat-ic\" aria-hidden=\"true\"></span>Talk to a GFE expert</button>\n<p class=\"mg-form__note mg-form__full\">We only ask about your business. Please don’t include patient information here.</p>\n</div>\n<div class=\"mg-form__done\" tabindex=\"-1\" hidden>\n<span class=\"mg-form__seal\" aria-hidden=\"true\">✓</span>\n<strong>Thanks, we’ve got it.</strong>\n<p>A GFE specialist will reach out to book your 15-minute call. Need us sooner? Call <a href=\"tel:+15104225558\">+1 (510) 422-5558</a>.</p>\n</div>\n</form>"
            },
            "elements": []
           }
@@ -2532,7 +2565,7 @@
    ]
   },
   {
-   "id": "fe32c13",
+   "id": "d966588",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -2541,7 +2574,7 @@
    },
    "elements": [
     {
-     "id": "84be395",
+     "id": "2a85ab6",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -2550,7 +2583,7 @@
      },
      "elements": [
       {
-       "id": "9bcdf15",
+       "id": "fe32c13",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -2559,7 +2592,7 @@
        },
        "elements": [
         {
-         "id": "037eb27",
+         "id": "85fd366",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -2568,7 +2601,7 @@
          },
          "elements": [
           {
-           "id": "ee69591",
+           "id": "037eb27",
            "elType": "widget",
            "widgetType": "html",
            "isInner": false,
@@ -2579,7 +2612,7 @@
            "elements": []
           },
           {
-           "id": "b882760",
+           "id": "dcf0ff7",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -2589,46 +2622,13 @@
            "elements": []
           },
           {
-           "id": "5b2e23c",
+           "id": "0273270",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
            "settings": {
             "editor": "<p><a class=\"mg-ic mg-ic--mail\" href=\"mailto:info@medicalgfe.com\">info@medicalgfe.com</a></p><p><a class=\"mg-ic mg-ic--phone\" href=\"tel:+15104225558\">+1 (510) 422-5558</a></p>",
             "_css_classes": "mg-contact mg-contact--stack"
-           },
-           "elements": []
-          }
-         ]
-        },
-        {
-         "id": "85fd366",
-         "elType": "container",
-         "isInner": true,
-         "settings": {
-          "content_width": "full",
-          "css_classes": "mg-fcol"
-         },
-         "elements": [
-          {
-           "id": "dcf0ff7",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Product",
-            "header_size": "h4"
-           },
-           "elements": []
-          },
-          {
-           "id": "0273270",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<ul><li><a href=\"/#how\">How it works</a></li><li><a href=\"/#pricing\">Pricing</a></li><li><a href=\"/#product\">Clinic portal</a></li><li><a href=\"#demo\">For groups</a></li></ul>",
-            "_css_classes": "mg-links"
            },
            "elements": []
           }
@@ -2649,7 +2649,7 @@
            "widgetType": "heading",
            "isInner": false,
            "settings": {
-            "title": "Treatments",
+            "title": "Product",
             "header_size": "h4"
            },
            "elements": []
@@ -2660,7 +2660,7 @@
            "widgetType": "text-editor",
            "isInner": false,
            "settings": {
-            "editor": "<ul><li><a href=\"/injectables-gfe/\">Injectables</a></li><li><a href=\"/iv-therapy-gfe/\">IV therapy</a></li><li><a href=\"/glp-1-weight-loss-gfe/\">GLP-1</a></li><li><a href=\"/laser-med-spa-gfe/\">Laser &amp; med spa</a></li></ul>",
+            "editor": "<ul><li><a href=\"/#how\">How it works</a></li><li><a href=\"/#pricing\">Pricing</a></li><li><a href=\"/#product\">Clinic portal</a></li><li><a href=\"#demo\">For groups</a></li></ul>",
             "_css_classes": "mg-links"
            },
            "elements": []
@@ -2682,7 +2682,7 @@
            "widgetType": "heading",
            "isInner": false,
            "settings": {
-            "title": "Company",
+            "title": "Treatments",
             "header_size": "h4"
            },
            "elements": []
@@ -2693,7 +2693,7 @@
            "widgetType": "text-editor",
            "isInner": false,
            "settings": {
-            "editor": "<ul><li><a href=\"#\">About us</a></li><li><a href=\"#\">Clinical team</a></li><li><a href=\"#demo\">Contact</a></li><li><a href=\"#log-in\">Log in</a></li></ul>",
+            "editor": "<ul><li><a href=\"/injectables-gfe/\">Injectables</a></li><li><a href=\"/iv-therapy-gfe/\">IV therapy</a></li><li><a href=\"/glp-1-weight-loss-gfe/\">GLP-1</a></li><li><a href=\"/laser-med-spa-gfe/\">Laser &amp; med spa</a></li></ul>",
             "_css_classes": "mg-links"
            },
            "elements": []
@@ -2715,13 +2715,46 @@
            "widgetType": "heading",
            "isInner": false,
            "settings": {
-            "title": "Legal",
+            "title": "Company",
             "header_size": "h4"
            },
            "elements": []
           },
           {
            "id": "d7a3d66",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<ul><li><a href=\"#\">About us</a></li><li><a href=\"#\">Clinical team</a></li><li><a href=\"#demo\">Contact</a></li><li><a href=\"#log-in\">Log in</a></li></ul>",
+            "_css_classes": "mg-links"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "84be395",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "mg-fcol"
+         },
+         "elements": [
+          {
+           "id": "9bcdf15",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "Legal",
+            "header_size": "h4"
+           },
+           "elements": []
+          },
+          {
+           "id": "ed35b65",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -2736,7 +2769,7 @@
        ]
       },
       {
-       "id": "ed35b65",
+       "id": "d211cbc",
        "elType": "widget",
        "widgetType": "text-editor",
        "isInner": false,

@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'MGFE_VERSION', '1.4.0' );
+define( 'MGFE_VERSION', '1.5.0' );
 
 /**
  * Shared site facts, used by the schema markup.
@@ -28,6 +28,8 @@ function mgfe_facts() {
 		'email'       => 'info@medicalgfe.com',
 		'phone'       => '+1-510-422-5558',
 		'tagline'     => 'Good Faith Exams, Cleared',
+		'sms'         => true, // Set to false if the phone number cannot receive text messages.
+		'login_url'   => '#log-in', // Clinic portal login, once the app exists.
 		'faqs'        => array(
 			array( 'What is a Good Faith Exam?', 'A medical evaluation by a licensed clinician before a patient receives certain aesthetic, injectable or wellness treatments.' ),
 			array( 'Who performs the exams?', 'Independent California-licensed MDs, NPs and PAs, via secure telehealth.' ),
@@ -220,4 +222,59 @@ add_action( 'wp_head', function () {
 add_action( 'after_switch_theme', function () {
 	update_option( 'elementor_disable_color_schemes', 'yes' );
 	update_option( 'elementor_disable_typography_schemes', 'yes' );
+} );
+
+/**
+ * "Talk to a GFE expert": a floating button with a small panel on desktop and a
+ * Call / Text / Talk bar on phones. Printed on every page. To turn it off:
+ * add_filter( 'mgfe_show_expert', '__return_false' );
+ */
+function mgfe_show_expert() {
+	return ! is_admin() && apply_filters( 'mgfe_show_expert', true );
+}
+
+add_filter( 'body_class', function ( $classes ) {
+	if ( mgfe_show_expert() ) {
+		$classes[] = 'mg-has-expert';
+	}
+	return $classes;
+} );
+
+add_action( 'wp_footer', function () {
+	if ( ! mgfe_show_expert() || ( class_exists( '\\Elementor\\Plugin' ) && isset( \Elementor\Plugin::$instance->preview ) && \Elementor\Plugin::$instance->preview->is_preview_mode() ) ) {
+		return;
+	}
+	$f     = mgfe_facts();
+	$tel   = 'tel:' . preg_replace( '/[^0-9+]/', '', $f['phone'] );
+	$sms   = 'sms:' . preg_replace( '/[^0-9+]/', '', $f['phone'] );
+	$phone = '+1 (510) 422-5558';
+	$book  = home_url( '/#demo' );
+	?>
+<div class="mg-expert" data-mg-expert>
+	<div class="mg-expert__panel" id="mg-expert-panel" role="dialog" aria-labelledby="mg-expert-title" hidden>
+		<div class="mg-expert__top">
+			<strong id="mg-expert-title">Talk to a GFE expert</strong>
+			<span>Questions about pricing, treatments or compliance? Pick what works for you.</span>
+		</div>
+		<div class="mg-expert__list">
+			<a class="mg-expert__item" href="<?php echo esc_url( $book ); ?>" data-mg-expert-book><span class="mg-expert__badge"><span class="mg-expert__ic mg-expert__ic--chat"></span></span><span><b>Book a 15-min call</b><small>Short form, we call you back</small></span></a>
+			<a class="mg-expert__item" href="<?php echo esc_attr( $tel ); ?>"><span class="mg-expert__badge mg-expert__badge--cyan"><span class="mg-expert__ic mg-expert__ic--phone"></span></span><span><b>Call us</b><small><?php echo esc_html( $phone ); ?></small></span></a>
+			<?php if ( $f['sms'] ) : ?>
+			<a class="mg-expert__item" href="<?php echo esc_attr( $sms ); ?>"><span class="mg-expert__badge mg-expert__badge--cyan"><span class="mg-expert__ic mg-expert__ic--sms"></span></span><span><b>Send us a text</b><small><?php echo esc_html( $phone ); ?></small></span></a>
+			<?php endif; ?>
+			<a class="mg-expert__item" href="mailto:<?php echo esc_attr( $f['email'] ); ?>"><span class="mg-expert__badge mg-expert__badge--grey"><span class="mg-expert__ic mg-expert__ic--mail"></span></span><span><b>Email us</b><small><?php echo esc_html( $f['email'] ); ?></small></span></a>
+			<div class="mg-expert__client">Already a client? <a href="<?php echo esc_url( $f['login_url'] ); ?>">Log in →</a></div>
+		</div>
+		<button type="button" class="mg-expert__mclose" data-mg-expert-toggle>Close</button>
+	</div>
+	<button type="button" class="mg-expert__fab" data-mg-expert-toggle aria-expanded="false" aria-controls="mg-expert-panel"><span class="mg-expert__ic mg-expert__ic--chat"></span><span class="mg-expert__open">Talk to a GFE expert</span><span class="mg-expert__close">Close</span></button>
+	<div class="mg-expert__bar">
+		<a class="mg-expert__sq" href="<?php echo esc_attr( $tel ); ?>" aria-label="Call us"><span class="mg-expert__ic mg-expert__ic--phone"></span></a>
+		<?php if ( $f['sms'] ) : ?>
+		<a class="mg-expert__sq" href="<?php echo esc_attr( $sms ); ?>" aria-label="Send us a text"><span class="mg-expert__ic mg-expert__ic--sms"></span></a>
+		<?php endif; ?>
+		<button type="button" class="mg-expert__talk" data-mg-expert-toggle aria-expanded="false" aria-controls="mg-expert-panel"><span class="mg-expert__ic mg-expert__ic--chat"></span>Talk to a GFE expert</button>
+	</div>
+</div>
+	<?php
 } );

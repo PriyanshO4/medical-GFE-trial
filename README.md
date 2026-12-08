@@ -36,13 +36,15 @@ Open this link. It starts a temporary WordPress site in your browser, installs E
 
 ## How it's built
 
-- **Editable:** every heading, paragraph, button and card is a normal Elementor widget inside Elementor containers. Only the interactive parts (portal mockup, product tour, pricing calculator, demo form) are HTML widgets.
+- **Editable:** every heading, paragraph, button and card is a normal Elementor widget inside Elementor containers. Only the interactive parts (live certificate, product tour, pricing calculator, contact form) are HTML widgets.
 - **One design system:** colors, type, spacing and buttons come from `theme/medicalgfe/assets/css/main.css` through CSS classes (Elementor → Advanced → CSS Classes). Change a color once and it updates everywhere.
 - **Interactive:** accessible product tabs (keyboard arrows), pricing calculator, FAQ accordion and demo form, in `assets/js/main.js`. The page still reads correctly without JavaScript.
 - **SEO:** keyword-focused title and H1, meta description, Open Graph tags and JSON-LD schema (Organization, Service with the $25 offer, FAQPage). Each treatment page has its own title, description and Service, FAQ and breadcrumb schema (stored in the `_mgfe_seo` page field). It steps aside automatically if Yoast or Rank Math is installed.
+- **Talk to a GFE expert:** a floating button (desktop) and a Call / Text / Talk bar (phones) on every page, printed by `functions.php`, not Elementor. It opens a small panel (book a call, call, text, email) and hides while the contact section is on screen. Turn off texting with `'sms' => false` in `mgfe_facts()`, or the whole widget with `add_filter( 'mgfe_show_expert', '__return_false' );`.
+- **Contact form:** the "Talk to a GFE expert" section asks only about the business (name, clinic, email, phone, treatments offered, GFEs per month). To receive submissions, set the form's `action` to a form plugin or CRM endpoint; until then it only shows the thank-you message.
 - **Treatment pages:** the homepage treatment cards zoom on hover and open a page per treatment, each ending in the demo form.
 - **Responsive:** tested at desktop (1440px) and mobile (390px).
-- **Backend-ready:** "Log in" and "Get started" point to `#log-in` and `#get-started` placeholders. Later they link to the clinic portal app, such as `app.medicalgfe.com`, which keeps patient data out of WordPress. The demo form posts to whatever URL is set in its `action`, such as a form plugin or CRM webhook.
+- **Backend-ready:** "Log in" and "Get started" point to `#log-in` and `#get-started` placeholders. Later they link to the clinic portal app, such as `app.medicalgfe.com`, which keeps patient data out of WordPress. 
 
 ## Rebuild after changes
 
