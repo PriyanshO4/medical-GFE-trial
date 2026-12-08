@@ -164,17 +164,35 @@ why = section(
         ]]),
 )
 
+FLIP_STEPS = [
+    ("1", "Start a GFE", "Choose the patient and requested treatment in your portal.",
+     "No phone tag", "A patient books a Botox touch-up for Friday? Start their GFE from the portal right away, while they are still at the front desk."),
+    ("2", "Patient intake", "The patient completes a secure intake on their phone.",
+     "No clipboards", "The patient gets a secure link and fills in their history and medications from their own phone, whenever it suits them. No app to download."),
+    ("3", "Telehealth evaluation", "A California-licensed MD, NP or PA evaluates the patient.",
+     "A real clinician", "An independent California-licensed MD, NP or PA reviews the history and evaluates the patient by telehealth, as Cal. B&amp;P §§ 2242 and 2290.5 require."),
+    ("4", "Signed GFE report", "The signed record syncs to your portal, typically 24–48 hours after intake.",
+     "Ready when it counts", "The signed, patient-specific GFE is filed by patient and location, and downloads as a PDF the moment a board or auditor asks."),
+]
+
+
+def flip_card(n, title, front, back_label, back):
+    """Card that turns over on hover/focus/tap. Both faces are editable Elementor widgets."""
+    return con("mg-flip",
+               con("mg-flip__inner",
+                   con("mg-flip__face mg-flip__front",
+                       t(f"<p>{n}</p>", "mg-step"), h(title, "h3"), t(f"<p>{front}</p>"),
+                       t("<p>Hover to see why it matters</p>", "mg-flip__hint")),
+                   con("mg-flip__face mg-flip__back",
+                       t(f"<p>Step {n} · {back_label}</p>", "mg-flip__label"),
+                       h(title, "h3"),
+                       t(f"<p>{back}</p>"))))
+
+
 how = section(
     "mg-how mg-bg-soft",
     con("mg-intro mg-intro--center", eyebrow("How it works"), h("From request to signed GFE in four steps")),
-    con("mg-grid", *[
-        con("mg-card", t(f"<p>{n}</p>", "mg-step"), h(title, "h3"), t(f"<p>{d}</p>"))
-        for n, title, d in [
-            ("1", "Start a GFE", "Choose the patient and requested treatment in your portal."),
-            ("2", "Patient intake", "The patient completes a secure intake on their phone."),
-            ("3", "Telehealth evaluation", "A California-licensed MD, NP or PA evaluates the patient."),
-            ("4", "Signed GFE report", "The signed record syncs to your portal, typically 24–48 hours after intake."),
-        ]]),
+    con("mg-grid mg-flips", *[flip_card(*x) for x in FLIP_STEPS]),
 )
 
 TOUR = """<div class="mg-tour" data-mg-tabs>

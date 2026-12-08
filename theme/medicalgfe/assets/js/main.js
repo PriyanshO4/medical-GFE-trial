@@ -5,6 +5,7 @@
  *  - Pricing calculator  [data-mg-calc]
  *  - FAQ accordion       .mg-faq (Elementor containers)
  *  - Demo request form   [data-mg-form]
+ *  - Flip cards          .mg-flip (tap / keyboard support; hover is pure CSS)
  */
 (function () {
 	'use strict';
@@ -106,7 +107,30 @@
 		});
 	}
 
+	/* ---------- Flip cards: keyboard + touch ---------- */
+	function initFlips() {
+		Array.prototype.forEach.call(document.querySelectorAll('.mg-flip'), function (card) {
+			var title = card.querySelector('.mg-flip__front .elementor-heading-title');
+			card.setAttribute('tabindex', '0');
+			card.setAttribute('role', 'button');
+			card.setAttribute('aria-pressed', 'false');
+			if (title) { card.setAttribute('aria-label', title.textContent.trim() + ': show details'); }
+			function toggle() {
+				var on = card.classList.toggle('is-flipped');
+				card.setAttribute('aria-pressed', on ? 'true' : 'false');
+			}
+			card.addEventListener('click', function (e) {
+				if (e.target.closest('a')) { return; }
+				toggle();
+			});
+			card.addEventListener('keydown', function (e) {
+				if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
+			});
+		});
+	}
+
 	ready(function () {
+		initFlips();
 		Array.prototype.forEach.call(document.querySelectorAll('[data-mg-tabs]'), initTabs);
 		Array.prototype.forEach.call(document.querySelectorAll('[data-mg-calc]'), initCalc);
 		Array.prototype.forEach.call(document.querySelectorAll('[data-mg-form]'), initForm);

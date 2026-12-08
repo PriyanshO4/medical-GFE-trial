@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'MGFE_VERSION', '1.1.0' );
+define( 'MGFE_VERSION', '1.2.0' );
 
 /**
  * Shared site facts, used by the schema markup.

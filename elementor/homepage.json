@@ -674,7 +674,7 @@
    ]
   },
   {
-   "id": "1276150",
+   "id": "561363c",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -683,7 +683,7 @@
    },
    "elements": [
     {
-     "id": "fbf755e",
+     "id": "2813b69",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -726,183 +726,487 @@
        ]
       },
       {
-       "id": "f959bde",
+       "id": "774a1e6",
        "elType": "container",
        "isInner": true,
        "settings": {
         "content_width": "full",
-        "css_classes": "mg-grid"
+        "css_classes": "mg-grid mg-flips"
        },
        "elements": [
         {
-         "id": "1543675",
+         "id": "e891589",
          "elType": "container",
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "css_classes": "mg-card"
+          "css_classes": "mg-flip"
          },
          "elements": [
-          {
-           "id": "d84d8c0",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>1</p>",
-            "_css_classes": "mg-step"
-           },
-           "elements": []
-          },
-          {
-           "id": "e60cfcc",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Start a GFE",
-            "header_size": "h3"
-           },
-           "elements": []
-          },
-          {
-           "id": "b17091c",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Choose the patient and requested treatment in your portal.</p>"
-           },
-           "elements": []
-          }
-         ]
-        },
-        {
-         "id": "f79256b",
-         "elType": "container",
-         "isInner": true,
-         "settings": {
-          "content_width": "full",
-          "css_classes": "mg-card"
-         },
-         "elements": [
-          {
-           "id": "5e745bd",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>2</p>",
-            "_css_classes": "mg-step"
-           },
-           "elements": []
-          },
-          {
-           "id": "dc72f20",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Patient intake",
-            "header_size": "h3"
-           },
-           "elements": []
-          },
-          {
-           "id": "6a3c28c",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>The patient completes a secure intake on their phone.</p>"
-           },
-           "elements": []
-          }
-         ]
-        },
-        {
-         "id": "07cd301",
-         "elType": "container",
-         "isInner": true,
-         "settings": {
-          "content_width": "full",
-          "css_classes": "mg-card"
-         },
-         "elements": [
-          {
-           "id": "003c7f2",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>3</p>",
-            "_css_classes": "mg-step"
-           },
-           "elements": []
-          },
           {
            "id": "e9313b6",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
+           "elType": "container",
+           "isInner": true,
            "settings": {
-            "title": "Telehealth evaluation",
-            "header_size": "h3"
+            "content_width": "full",
+            "css_classes": "mg-flip__inner"
            },
-           "elements": []
-          },
-          {
-           "id": "e891589",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>A California-licensed MD, NP or PA evaluates the patient.</p>"
-           },
-           "elements": []
+           "elements": [
+            {
+             "id": "5e745bd",
+             "elType": "container",
+             "isInner": true,
+             "settings": {
+              "content_width": "full",
+              "css_classes": "mg-flip__face mg-flip__front"
+             },
+             "elements": [
+              {
+               "id": "d84d8c0",
+               "elType": "widget",
+               "widgetType": "text-editor",
+               "isInner": false,
+               "settings": {
+                "editor": "<p>1</p>",
+                "_css_classes": "mg-step"
+               },
+               "elements": []
+              },
+              {
+               "id": "e60cfcc",
+               "elType": "widget",
+               "widgetType": "heading",
+               "isInner": false,
+               "settings": {
+                "title": "Start a GFE",
+                "header_size": "h3"
+               },
+               "elements": []
+              },
+              {
+               "id": "b17091c",
+               "elType": "widget",
+               "widgetType": "text-editor",
+               "isInner": false,
+               "settings": {
+                "editor": "<p>Choose the patient and requested treatment in your portal.</p>"
+               },
+               "elements": []
+              },
+              {
+               "id": "1543675",
+               "elType": "widget",
+               "widgetType": "text-editor",
+               "isInner": false,
+               "settings": {
+                "editor": "<p>Hover to see why it matters</p>",
+                "_css_classes": "mg-flip__hint"
+               },
+               "elements": []
+              }
+             ]
+            },
+            {
+             "id": "003c7f2",
+             "elType": "container",
+             "isInner": true,
+             "settings": {
+              "content_width": "full",
+              "css_classes": "mg-flip__face mg-flip__back"
+             },
+             "elements": [
+              {
+               "id": "dc72f20",
+               "elType": "widget",
+               "widgetType": "text-editor",
+               "isInner": false,
+               "settings": {
+                "editor": "<p>Step 1 · No phone tag</p>",
+                "_css_classes": "mg-flip__label"
+               },
+               "elements": []
+              },
+              {
+               "id": "6a3c28c",
+               "elType": "widget",
+               "widgetType": "heading",
+               "isInner": false,
+               "settings": {
+                "title": "Start a GFE",
+                "header_size": "h3"
+               },
+               "elements": []
+              },
+              {
+               "id": "f79256b",
+               "elType": "widget",
+               "widgetType": "text-editor",
+               "isInner": false,
+               "settings": {
+                "editor": "<p>A patient books a Botox touch-up for Friday? Start their GFE from the portal right away, while they are still at the front desk.</p>"
+               },
+               "elements": []
+              }
+             ]
+            }
+           ]
           }
          ]
         },
         {
-         "id": "eb15ec5",
+         "id": "01606da",
          "elType": "container",
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "css_classes": "mg-card"
+          "css_classes": "mg-flip"
          },
          "elements": [
           {
-           "id": "762e103",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
+           "id": "13dc309",
+           "elType": "container",
+           "isInner": true,
            "settings": {
-            "editor": "<p>4</p>",
-            "_css_classes": "mg-step"
+            "content_width": "full",
+            "css_classes": "mg-flip__inner"
            },
-           "elements": []
-          },
+           "elements": [
+            {
+             "id": "eb15ec5",
+             "elType": "container",
+             "isInner": true,
+             "settings": {
+              "content_width": "full",
+              "css_classes": "mg-flip__face mg-flip__front"
+             },
+             "elements": [
+              {
+               "id": "07cd301",
+               "elType": "widget",
+               "widgetType": "text-editor",
+               "isInner": false,
+               "settings": {
+                "editor": "<p>2</p>",
+                "_css_classes": "mg-step"
+               },
+               "elements": []
+              },
+              {
+               "id": "762e103",
+               "elType": "widget",
+               "widgetType": "heading",
+               "isInner": false,
+               "settings": {
+                "title": "Patient intake",
+                "header_size": "h3"
+               },
+               "elements": []
+              },
+              {
+               "id": "3b1d094",
+               "elType": "widget",
+               "widgetType": "text-editor",
+               "isInner": false,
+               "settings": {
+                "editor": "<p>The patient completes a secure intake on their phone.</p>"
+               },
+               "elements": []
+              },
+              {
+               "id": "47f9ae7",
+               "elType": "widget",
+               "widgetType": "text-editor",
+               "isInner": false,
+               "settings": {
+                "editor": "<p>Hover to see why it matters</p>",
+                "_css_classes": "mg-flip__hint"
+               },
+               "elements": []
+              }
+             ]
+            },
+            {
+             "id": "e7777b2",
+             "elType": "container",
+             "isInner": true,
+             "settings": {
+              "content_width": "full",
+              "css_classes": "mg-flip__face mg-flip__back"
+             },
+             "elements": [
+              {
+               "id": "f959bde",
+               "elType": "widget",
+               "widgetType": "text-editor",
+               "isInner": false,
+               "settings": {
+                "editor": "<p>Step 2 · No clipboards</p>",
+                "_css_classes": "mg-flip__label"
+               },
+               "elements": []
+              },
+              {
+               "id": "fbf755e",
+               "elType": "widget",
+               "widgetType": "heading",
+               "isInner": false,
+               "settings": {
+                "title": "Patient intake",
+                "header_size": "h3"
+               },
+               "elements": []
+              },
+              {
+               "id": "1276150",
+               "elType": "widget",
+               "widgetType": "text-editor",
+               "isInner": false,
+               "settings": {
+                "editor": "<p>The patient gets a secure link and fills in their history and medications from their own phone, whenever it suits them. No app to download.</p>"
+               },
+               "elements": []
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "e630206",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "mg-flip"
+         },
+         "elements": [
           {
-           "id": "3b1d094",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
+           "id": "bbbee60",
+           "elType": "container",
+           "isInner": true,
            "settings": {
-            "title": "Signed GFE report",
-            "header_size": "h3"
+            "content_width": "full",
+            "css_classes": "mg-flip__inner"
            },
-           "elements": []
-          },
+           "elements": [
+            {
+             "id": "4251629",
+             "elType": "container",
+             "isInner": true,
+             "settings": {
+              "content_width": "full",
+              "css_classes": "mg-flip__face mg-flip__front"
+             },
+             "elements": [
+              {
+               "id": "e09799a",
+               "elType": "widget",
+               "widgetType": "text-editor",
+               "isInner": false,
+               "settings": {
+                "editor": "<p>3</p>",
+                "_css_classes": "mg-step"
+               },
+               "elements": []
+              },
+              {
+               "id": "8902224",
+               "elType": "widget",
+               "widgetType": "heading",
+               "isInner": false,
+               "settings": {
+                "title": "Telehealth evaluation",
+                "header_size": "h3"
+               },
+               "elements": []
+              },
+              {
+               "id": "0137cc6",
+               "elType": "widget",
+               "widgetType": "text-editor",
+               "isInner": false,
+               "settings": {
+                "editor": "<p>A California-licensed MD, NP or PA evaluates the patient.</p>"
+               },
+               "elements": []
+              },
+              {
+               "id": "4551188",
+               "elType": "widget",
+               "widgetType": "text-editor",
+               "isInner": false,
+               "settings": {
+                "editor": "<p>Hover to see why it matters</p>",
+                "_css_classes": "mg-flip__hint"
+               },
+               "elements": []
+              }
+             ]
+            },
+            {
+             "id": "0d882cc",
+             "elType": "container",
+             "isInner": true,
+             "settings": {
+              "content_width": "full",
+              "css_classes": "mg-flip__face mg-flip__back"
+             },
+             "elements": [
+              {
+               "id": "3c90a13",
+               "elType": "widget",
+               "widgetType": "text-editor",
+               "isInner": false,
+               "settings": {
+                "editor": "<p>Step 3 · A real clinician</p>",
+                "_css_classes": "mg-flip__label"
+               },
+               "elements": []
+              },
+              {
+               "id": "1776db8",
+               "elType": "widget",
+               "widgetType": "heading",
+               "isInner": false,
+               "settings": {
+                "title": "Telehealth evaluation",
+                "header_size": "h3"
+               },
+               "elements": []
+              },
+              {
+               "id": "4038eb2",
+               "elType": "widget",
+               "widgetType": "text-editor",
+               "isInner": false,
+               "settings": {
+                "editor": "<p>An independent California-licensed MD, NP or PA reviews the history and evaluates the patient by telehealth, as Cal. B&amp;P §§ 2242 and 2290.5 require.</p>"
+               },
+               "elements": []
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "19e739d",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "mg-flip"
+         },
+         "elements": [
           {
-           "id": "47f9ae7",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
+           "id": "8e7e832",
+           "elType": "container",
+           "isInner": true,
            "settings": {
-            "editor": "<p>The signed record syncs to your portal, typically 24–48 hours after intake.</p>"
+            "content_width": "full",
+            "css_classes": "mg-flip__inner"
            },
-           "elements": []
+           "elements": [
+            {
+             "id": "e3d2323",
+             "elType": "container",
+             "isInner": true,
+             "settings": {
+              "content_width": "full",
+              "css_classes": "mg-flip__face mg-flip__front"
+             },
+             "elements": [
+              {
+               "id": "4f5ec9d",
+               "elType": "widget",
+               "widgetType": "text-editor",
+               "isInner": false,
+               "settings": {
+                "editor": "<p>4</p>",
+                "_css_classes": "mg-step"
+               },
+               "elements": []
+              },
+              {
+               "id": "e322375",
+               "elType": "widget",
+               "widgetType": "heading",
+               "isInner": false,
+               "settings": {
+                "title": "Signed GFE report",
+                "header_size": "h3"
+               },
+               "elements": []
+              },
+              {
+               "id": "baf1b15",
+               "elType": "widget",
+               "widgetType": "text-editor",
+               "isInner": false,
+               "settings": {
+                "editor": "<p>The signed record syncs to your portal, typically 24–48 hours after intake.</p>"
+               },
+               "elements": []
+              },
+              {
+               "id": "221eb0c",
+               "elType": "widget",
+               "widgetType": "text-editor",
+               "isInner": false,
+               "settings": {
+                "editor": "<p>Hover to see why it matters</p>",
+                "_css_classes": "mg-flip__hint"
+               },
+               "elements": []
+              }
+             ]
+            },
+            {
+             "id": "59d340e",
+             "elType": "container",
+             "isInner": true,
+             "settings": {
+              "content_width": "full",
+              "css_classes": "mg-flip__face mg-flip__back"
+             },
+             "elements": [
+              {
+               "id": "e06ddeb",
+               "elType": "widget",
+               "widgetType": "text-editor",
+               "isInner": false,
+               "settings": {
+                "editor": "<p>Step 4 · Ready when it counts</p>",
+                "_css_classes": "mg-flip__label"
+               },
+               "elements": []
+              },
+              {
+               "id": "4fd6ed7",
+               "elType": "widget",
+               "widgetType": "heading",
+               "isInner": false,
+               "settings": {
+                "title": "Signed GFE report",
+                "header_size": "h3"
+               },
+               "elements": []
+              },
+              {
+               "id": "9f83716",
+               "elType": "widget",
+               "widgetType": "text-editor",
+               "isInner": false,
+               "settings": {
+                "editor": "<p>The signed, patient-specific GFE is filed by patient and location, and downloads as a PDF the moment a board or auditor asks.</p>"
+               },
+               "elements": []
+              }
+             ]
+            }
+           ]
           }
          ]
         }
@@ -913,7 +1217,7 @@
    ]
   },
   {
-   "id": "0137cc6",
+   "id": "687ef8f",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -922,7 +1226,7 @@
    },
    "elements": [
     {
-     "id": "8902224",
+     "id": "511e450",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -932,7 +1236,7 @@
      },
      "elements": [
       {
-       "id": "01606da",
+       "id": "c3503a7",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -941,7 +1245,7 @@
        },
        "elements": [
         {
-         "id": "e7777b2",
+         "id": "03fe571",
          "elType": "widget",
          "widgetType": "text-editor",
          "isInner": false,
@@ -952,7 +1256,7 @@
          "elements": []
         },
         {
-         "id": "13dc309",
+         "id": "ee73836",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -965,7 +1269,7 @@
        ]
       },
       {
-       "id": "e09799a",
+       "id": "29abf6a",
        "elType": "widget",
        "widgetType": "html",
        "isInner": false,
@@ -979,7 +1283,7 @@
    ]
   },
   {
-   "id": "774a1e6",
+   "id": "3cf105a",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -988,7 +1292,7 @@
    },
    "elements": [
     {
-     "id": "19e739d",
+     "id": "e2d6ae0",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -998,7 +1302,7 @@
      },
      "elements": [
       {
-       "id": "4551188",
+       "id": "24b4f75",
        "elType": "widget",
        "widgetType": "heading",
        "isInner": false,
@@ -1009,7 +1313,7 @@
        "elements": []
       },
       {
-       "id": "8e7e832",
+       "id": "21887f6",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1018,7 +1322,7 @@
        },
        "elements": [
         {
-         "id": "4038eb2",
+         "id": "ada029d",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1027,7 +1331,7 @@
          },
          "elements": [
           {
-           "id": "4251629",
+           "id": "b1054f6",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1038,7 +1342,7 @@
            "elements": []
           },
           {
-           "id": "3c90a13",
+           "id": "ee998da",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1048,7 +1352,7 @@
            "elements": []
           },
           {
-           "id": "1776db8",
+           "id": "a6584b5",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1061,7 +1365,7 @@
          ]
         },
         {
-         "id": "4f5ec9d",
+         "id": "a29bda1",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1070,7 +1374,7 @@
          },
          "elements": [
           {
-           "id": "0d882cc",
+           "id": "bda8042",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1081,7 +1385,7 @@
            "elements": []
           },
           {
-           "id": "bbbee60",
+           "id": "4036fc9",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1091,7 +1395,7 @@
            "elements": []
           },
           {
-           "id": "e630206",
+           "id": "a9a4ac8",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1104,7 +1408,7 @@
          ]
         },
         {
-         "id": "e3d2323",
+         "id": "a0fe110",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1113,7 +1417,7 @@
          },
          "elements": [
           {
-           "id": "e322375",
+           "id": "81d8b36",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1124,7 +1428,7 @@
            "elements": []
           },
           {
-           "id": "baf1b15",
+           "id": "6c8dbdf",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1134,7 +1438,7 @@
            "elements": []
           },
           {
-           "id": "221eb0c",
+           "id": "a423150",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1147,7 +1451,7 @@
          ]
         },
         {
-         "id": "59d340e",
+         "id": "55c5ad3",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1156,7 +1460,7 @@
          },
          "elements": [
           {
-           "id": "e06ddeb",
+           "id": "567d0af",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1167,7 +1471,7 @@
            "elements": []
           },
           {
-           "id": "4fd6ed7",
+           "id": "56ba8b3",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1177,7 +1481,7 @@
            "elements": []
           },
           {
-           "id": "9f83716",
+           "id": "be6a217",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1196,7 +1500,7 @@
    ]
   },
   {
-   "id": "4036fc9",
+   "id": "d6623ad",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -1205,7 +1509,7 @@
    },
    "elements": [
     {
-     "id": "bda8042",
+     "id": "ecf88d4",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1215,7 +1519,7 @@
      },
      "elements": [
       {
-       "id": "ee73836",
+       "id": "c392018",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1224,7 +1528,7 @@
        },
        "elements": [
         {
-         "id": "2813b69",
+         "id": "c53866e",
          "elType": "widget",
          "widgetType": "text-editor",
          "isInner": false,
@@ -1235,7 +1539,7 @@
          "elements": []
         },
         {
-         "id": "561363c",
+         "id": "b8bd2b6",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1246,7 +1550,7 @@
          "elements": []
         },
         {
-         "id": "03fe571",
+         "id": "e81c9e6",
          "elType": "widget",
          "widgetType": "text-editor",
          "isInner": false,
@@ -1258,7 +1562,7 @@
        ]
       },
       {
-       "id": "ada029d",
+       "id": "c38ce2e",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1267,7 +1571,7 @@
        },
        "elements": [
         {
-         "id": "b1054f6",
+         "id": "8ff8f59",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1276,7 +1580,7 @@
          },
          "elements": [
           {
-           "id": "c3503a7",
+           "id": "5fd9fa1",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1286,7 +1590,7 @@
            "elements": []
           },
           {
-           "id": "29abf6a",
+           "id": "aa27ac4",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1298,7 +1602,7 @@
            "elements": []
           },
           {
-           "id": "511e450",
+           "id": "cd7dba2",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1308,7 +1612,7 @@
            "elements": []
           },
           {
-           "id": "687ef8f",
+           "id": "9728f7a",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1319,7 +1623,7 @@
            "elements": []
           },
           {
-           "id": "24b4f75",
+           "id": "5793281",
            "elType": "widget",
            "widgetType": "button",
            "isInner": false,
@@ -1339,7 +1643,7 @@
          ]
         },
         {
-         "id": "a6584b5",
+         "id": "722fd2d",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1348,7 +1652,7 @@
          },
          "elements": [
           {
-           "id": "ee998da",
+           "id": "61f1f46",
            "elType": "widget",
            "widgetType": "html",
            "isInner": false,
@@ -1366,7 +1670,7 @@
    ]
   },
   {
-   "id": "9728f7a",
+   "id": "307e9f6",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -1375,7 +1679,7 @@
    },
    "elements": [
     {
-     "id": "cd7dba2",
+     "id": "67f0fbc",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1385,7 +1689,7 @@
      },
      "elements": [
       {
-       "id": "aa27ac4",
+       "id": "8992635",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1394,7 +1698,7 @@
        },
        "elements": [
         {
-         "id": "a423150",
+         "id": "4e6962f",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1403,7 +1707,7 @@
          },
          "elements": [
           {
-           "id": "a9a4ac8",
+           "id": "ed547cd",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1414,7 +1718,7 @@
            "elements": []
           },
           {
-           "id": "a29bda1",
+           "id": "9ff06fc",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1425,7 +1729,7 @@
            "elements": []
           },
           {
-           "id": "81d8b36",
+           "id": "80ffe6c",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1435,7 +1739,7 @@
            "elements": []
           },
           {
-           "id": "6c8dbdf",
+           "id": "7d77691",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1447,7 +1751,7 @@
          ]
         },
         {
-         "id": "5fd9fa1",
+         "id": "8163d40",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1456,7 +1760,7 @@
          },
          "elements": [
           {
-           "id": "56ba8b3",
+           "id": "6c84e55",
            "elType": "container",
            "isInner": true,
            "settings": {
@@ -1465,7 +1769,7 @@
            },
            "elements": [
             {
-             "id": "a0fe110",
+             "id": "0f24f8d",
              "elType": "widget",
              "widgetType": "heading",
              "isInner": false,
@@ -1476,7 +1780,7 @@
              "elements": []
             },
             {
-             "id": "567d0af",
+             "id": "1d322fe",
              "elType": "widget",
              "widgetType": "text-editor",
              "isInner": false,
@@ -1488,7 +1792,7 @@
            ]
           },
           {
-           "id": "21887f6",
+           "id": "4edc6f6",
            "elType": "container",
            "isInner": true,
            "settings": {
@@ -1497,7 +1801,7 @@
            },
            "elements": [
             {
-             "id": "be6a217",
+             "id": "590919e",
              "elType": "widget",
              "widgetType": "heading",
              "isInner": false,
@@ -1508,7 +1812,7 @@
              "elements": []
             },
             {
-             "id": "55c5ad3",
+             "id": "8e4ceb8",
              "elType": "widget",
              "widgetType": "text-editor",
              "isInner": false,
@@ -1520,7 +1824,7 @@
            ]
           },
           {
-           "id": "c53866e",
+           "id": "443c95c",
            "elType": "container",
            "isInner": true,
            "settings": {
@@ -1529,7 +1833,7 @@
            },
            "elements": [
             {
-             "id": "e2d6ae0",
+             "id": "389530a",
              "elType": "widget",
              "widgetType": "heading",
              "isInner": false,
@@ -1540,7 +1844,7 @@
              "elements": []
             },
             {
-             "id": "3cf105a",
+             "id": "b29652d",
              "elType": "widget",
              "widgetType": "text-editor",
              "isInner": false,
@@ -1552,7 +1856,7 @@
            ]
           },
           {
-           "id": "c392018",
+           "id": "588de43",
            "elType": "container",
            "isInner": true,
            "settings": {
@@ -1561,7 +1865,7 @@
            },
            "elements": [
             {
-             "id": "b8bd2b6",
+             "id": "b61f535",
              "elType": "widget",
              "widgetType": "heading",
              "isInner": false,
@@ -1572,7 +1876,7 @@
              "elements": []
             },
             {
-             "id": "e81c9e6",
+             "id": "5d0bdc6",
              "elType": "widget",
              "widgetType": "text-editor",
              "isInner": false,
@@ -1592,7 +1896,7 @@
    ]
   },
   {
-   "id": "443c95c",
+   "id": "13ac48d",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -1601,7 +1905,7 @@
    },
    "elements": [
     {
-     "id": "b29652d",
+     "id": "4c0ac71",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1610,7 +1914,7 @@
      },
      "elements": [
       {
-       "id": "389530a",
+       "id": "5f057f9",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1619,7 +1923,7 @@
        },
        "elements": [
         {
-         "id": "c38ce2e",
+         "id": "5c8ebda",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1628,7 +1932,7 @@
          },
          "elements": [
           {
-           "id": "5793281",
+           "id": "9e5f24a",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1639,7 +1943,7 @@
            "elements": []
           },
           {
-           "id": "8ff8f59",
+           "id": "5feb7e4",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1650,7 +1954,7 @@
            "elements": []
           },
           {
-           "id": "61f1f46",
+           "id": "bfbfede",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1660,7 +1964,7 @@
            "elements": []
           },
           {
-           "id": "722fd2d",
+           "id": "2a371d3",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1672,7 +1976,7 @@
          ]
         },
         {
-         "id": "4edc6f6",
+         "id": "7d61bfc",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1681,7 +1985,7 @@
          },
          "elements": [
           {
-           "id": "ed547cd",
+           "id": "19ab7b8",
            "elType": "container",
            "isInner": true,
            "settings": {
@@ -1690,7 +1994,7 @@
            },
            "elements": [
             {
-             "id": "ecf88d4",
+             "id": "3476e22",
              "elType": "widget",
              "widgetType": "heading",
              "isInner": false,
@@ -1701,7 +2005,7 @@
              "elements": []
             },
             {
-             "id": "d6623ad",
+             "id": "f266d40",
              "elType": "widget",
              "widgetType": "text-editor",
              "isInner": false,
@@ -1713,7 +2017,7 @@
            ]
           },
           {
-           "id": "7d77691",
+           "id": "d47f4f1",
            "elType": "container",
            "isInner": true,
            "settings": {
@@ -1722,7 +2026,7 @@
            },
            "elements": [
             {
-             "id": "9ff06fc",
+             "id": "f04ac0f",
              "elType": "widget",
              "widgetType": "heading",
              "isInner": false,
@@ -1733,7 +2037,7 @@
              "elements": []
             },
             {
-             "id": "80ffe6c",
+             "id": "12a8266",
              "elType": "widget",
              "widgetType": "text-editor",
              "isInner": false,
@@ -1745,7 +2049,7 @@
            ]
           },
           {
-           "id": "1d322fe",
+           "id": "94e1954",
            "elType": "container",
            "isInner": true,
            "settings": {
@@ -1754,7 +2058,7 @@
            },
            "elements": [
             {
-             "id": "4e6962f",
+             "id": "17fae5a",
              "elType": "widget",
              "widgetType": "heading",
              "isInner": false,
@@ -1765,7 +2069,7 @@
              "elements": []
             },
             {
-             "id": "0f24f8d",
+             "id": "193464d",
              "elType": "widget",
              "widgetType": "text-editor",
              "isInner": false,
@@ -1777,7 +2081,7 @@
            ]
           },
           {
-           "id": "8e4ceb8",
+           "id": "10586b8",
            "elType": "container",
            "isInner": true,
            "settings": {
@@ -1786,7 +2090,7 @@
            },
            "elements": [
             {
-             "id": "6c84e55",
+             "id": "149c57c",
              "elType": "widget",
              "widgetType": "heading",
              "isInner": false,
@@ -1797,7 +2101,7 @@
              "elements": []
             },
             {
-             "id": "590919e",
+             "id": "8be4993",
              "elType": "widget",
              "widgetType": "text-editor",
              "isInner": false,
@@ -1817,7 +2121,7 @@
    ]
   },
   {
-   "id": "7d61bfc",
+   "id": "06b2f98",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -1826,7 +2130,7 @@
    },
    "elements": [
     {
-     "id": "10586b8",
+     "id": "60dd2d7",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1836,7 +2140,7 @@
      },
      "elements": [
       {
-       "id": "8be4993",
+       "id": "11eb108",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1845,7 +2149,7 @@
        },
        "elements": [
         {
-         "id": "588de43",
+         "id": "d8d8565",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1854,7 +2158,7 @@
          },
          "elements": [
           {
-           "id": "b61f535",
+           "id": "42ca311",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1865,7 +2169,7 @@
            "elements": []
           },
           {
-           "id": "5d0bdc6",
+           "id": "72ef401",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1877,7 +2181,7 @@
          ]
         },
         {
-         "id": "149c57c",
+         "id": "c149357",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1886,7 +2190,7 @@
          },
          "elements": [
           {
-           "id": "67f0fbc",
+           "id": "643d83f",
            "elType": "container",
            "isInner": true,
            "settings": {
@@ -1895,7 +2199,7 @@
            },
            "elements": [
             {
-             "id": "8163d40",
+             "id": "0231c70",
              "elType": "widget",
              "widgetType": "heading",
              "isInner": false,
@@ -1907,7 +2211,7 @@
              "elements": []
             },
             {
-             "id": "8992635",
+             "id": "05ec8b3",
              "elType": "widget",
              "widgetType": "text-editor",
              "isInner": false,
@@ -1920,7 +2224,7 @@
            ]
           },
           {
-           "id": "5feb7e4",
+           "id": "c2db1a0",
            "elType": "container",
            "isInner": true,
            "settings": {
@@ -1929,7 +2233,7 @@
            },
            "elements": [
             {
-             "id": "307e9f6",
+             "id": "43bce26",
              "elType": "widget",
              "widgetType": "heading",
              "isInner": false,
@@ -1941,7 +2245,7 @@
              "elements": []
             },
             {
-             "id": "9e5f24a",
+             "id": "4a48fe5",
              "elType": "widget",
              "widgetType": "text-editor",
              "isInner": false,
@@ -1954,7 +2258,7 @@
            ]
           },
           {
-           "id": "5c8ebda",
+           "id": "dd05f9e",
            "elType": "container",
            "isInner": true,
            "settings": {
@@ -1963,7 +2267,7 @@
            },
            "elements": [
             {
-             "id": "bfbfede",
+             "id": "7a4ef9f",
              "elType": "widget",
              "widgetType": "heading",
              "isInner": false,
@@ -1975,7 +2279,7 @@
              "elements": []
             },
             {
-             "id": "2a371d3",
+             "id": "6f71e74",
              "elType": "widget",
              "widgetType": "text-editor",
              "isInner": false,
@@ -1988,7 +2292,7 @@
            ]
           },
           {
-           "id": "19ab7b8",
+           "id": "411297b",
            "elType": "container",
            "isInner": true,
            "settings": {
@@ -1997,7 +2301,7 @@
            },
            "elements": [
             {
-             "id": "3476e22",
+             "id": "00696e1",
              "elType": "widget",
              "widgetType": "heading",
              "isInner": false,
@@ -2009,7 +2313,7 @@
              "elements": []
             },
             {
-             "id": "f266d40",
+             "id": "aaada5d",
              "elType": "widget",
              "widgetType": "text-editor",
              "isInner": false,
@@ -2022,7 +2326,7 @@
            ]
           },
           {
-           "id": "d47f4f1",
+           "id": "9ce94c5",
            "elType": "container",
            "isInner": true,
            "settings": {
@@ -2031,7 +2335,7 @@
            },
            "elements": [
             {
-             "id": "f04ac0f",
+             "id": "4910b0f",
              "elType": "widget",
              "widgetType": "heading",
              "isInner": false,
@@ -2043,7 +2347,7 @@
              "elements": []
             },
             {
-             "id": "12a8266",
+             "id": "a613434",
              "elType": "widget",
              "widgetType": "text-editor",
              "isInner": false,
@@ -2056,7 +2360,7 @@
            ]
           },
           {
-           "id": "94e1954",
+           "id": "af98651",
            "elType": "container",
            "isInner": true,
            "settings": {
@@ -2065,7 +2369,7 @@
            },
            "elements": [
             {
-             "id": "17fae5a",
+             "id": "58550ed",
              "elType": "widget",
              "widgetType": "heading",
              "isInner": false,
@@ -2077,7 +2381,7 @@
              "elements": []
             },
             {
-             "id": "193464d",
+             "id": "f01b052",
              "elType": "widget",
              "widgetType": "text-editor",
              "isInner": false,
@@ -2098,7 +2402,7 @@
    ]
   },
   {
-   "id": "643d83f",
+   "id": "6e5f698",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -2107,7 +2411,7 @@
    },
    "elements": [
     {
-     "id": "05ec8b3",
+     "id": "b2737f5",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -2117,7 +2421,7 @@
      },
      "elements": [
       {
-       "id": "0231c70",
+       "id": "6bd9199",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -2126,7 +2430,7 @@
        },
        "elements": [
         {
-         "id": "42ca311",
+         "id": "17a38e1",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -2135,7 +2439,7 @@
          },
          "elements": [
           {
-           "id": "5f057f9",
+           "id": "c6b12e1",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -2146,7 +2450,7 @@
            "elements": []
           },
           {
-           "id": "4c0ac71",
+           "id": "4469f17",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -2156,7 +2460,7 @@
            "elements": []
           },
           {
-           "id": "13ac48d",
+           "id": "c5ca57c",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -2169,7 +2473,7 @@
          ]
         },
         {
-         "id": "d8d8565",
+         "id": "c230aa3",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -2178,7 +2482,7 @@
          },
          "elements": [
           {
-           "id": "72ef401",
+           "id": "5f3c564",
            "elType": "widget",
            "widgetType": "html",
            "isInner": false,
@@ -2196,7 +2500,7 @@
    ]
   },
   {
-   "id": "c6b12e1",
+   "id": "9bcdf15",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -2205,7 +2509,7 @@
    },
    "elements": [
     {
-     "id": "06b2f98",
+     "id": "d3cad75",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -2214,7 +2518,7 @@
      },
      "elements": [
       {
-       "id": "11eb108",
+       "id": "18993dc",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -2223,7 +2527,7 @@
        },
        "elements": [
         {
-         "id": "7a4ef9f",
+         "id": "ee69591",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -2232,7 +2536,7 @@
          },
          "elements": [
           {
-           "id": "43bce26",
+           "id": "33ac19c",
            "elType": "widget",
            "widgetType": "html",
            "isInner": false,
@@ -2243,7 +2547,7 @@
            "elements": []
           },
           {
-           "id": "4a48fe5",
+           "id": "77bda65",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -2253,7 +2557,7 @@
            "elements": []
           },
           {
-           "id": "c2db1a0",
+           "id": "e5367d1",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -2266,7 +2570,7 @@
          ]
         },
         {
-         "id": "00696e1",
+         "id": "037eb27",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -2275,7 +2579,7 @@
          },
          "elements": [
           {
-           "id": "6f71e74",
+           "id": "b882760",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -2286,7 +2590,7 @@
            "elements": []
           },
           {
-           "id": "dd05f9e",
+           "id": "5b2e23c",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -2299,7 +2603,7 @@
          ]
         },
         {
-         "id": "4910b0f",
+         "id": "85fd366",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -2308,7 +2612,7 @@
          },
          "elements": [
           {
-           "id": "aaada5d",
+           "id": "dcf0ff7",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -2319,7 +2623,7 @@
            "elements": []
           },
           {
-           "id": "411297b",
+           "id": "0273270",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -2332,7 +2636,7 @@
          ]
         },
         {
-         "id": "58550ed",
+         "id": "c556dc4",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -2341,7 +2645,7 @@
          },
          "elements": [
           {
-           "id": "a613434",
+           "id": "cd8db20",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -2352,7 +2656,7 @@
            "elements": []
           },
           {
-           "id": "9ce94c5",
+           "id": "5a13570",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -2365,7 +2669,7 @@
          ]
         },
         {
-         "id": "c149357",
+         "id": "c36ca67",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -2374,7 +2678,7 @@
          },
          "elements": [
           {
-           "id": "f01b052",
+           "id": "ff9e384",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -2385,7 +2689,7 @@
            "elements": []
           },
           {
-           "id": "af98651",
+           "id": "d3f12be",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -2400,7 +2704,7 @@
        ]
       },
       {
-       "id": "60dd2d7",
+       "id": "d7a3d66",
        "elType": "widget",
        "widgetType": "text-editor",
        "isInner": false,

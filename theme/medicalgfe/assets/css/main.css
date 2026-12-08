@@ -268,6 +268,42 @@ body {
 .mg-bg-dark .mg-card:hover { box-shadow: none; transform: none; }
 .mg .mg-card .mg-more { margin-top: auto; font-size: 14px; }
 
+/* ---------- Flip cards (How it works) ---------- */
+.mg .e-con.mg-flip { padding: 0; perspective: 1200px; cursor: pointer; outline: none; }
+.mg .e-con.mg-flip__inner {
+	display: grid; padding: 0; gap: 0; min-height: 270px; height: 100%;
+	transform-style: preserve-3d; transition: transform .6s cubic-bezier(.2, .7, .2, 1);
+}
+.mg .e-con.mg-flip__face {
+	grid-area: 1 / 1; padding: 26px; gap: 10px; border-radius: var(--mg-radius); justify-content: flex-start;
+	-webkit-backface-visibility: hidden; backface-visibility: hidden;
+}
+.mg .e-con.mg-flip__front { background: #fff; border: 1px solid var(--mg-line); }
+.mg .e-con.mg-flip__back {
+	transform: rotateY(180deg); color: #c9d2e6; border: 1px solid var(--mg-ink);
+	background:
+		url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0 70L100 88V100H0Z' fill='%230bb6d6'/%3E%3C/svg%3E") left bottom / 100% 46px no-repeat,
+		var(--mg-ink);
+	padding-bottom: 54px;
+}
+.mg .mg-flip__back h3.elementor-heading-title { color: #fff; }
+.mg .mg-flip__back .elementor-widget-text-editor { color: #c9d2e6; font-size: 15px; }
+.mg .mg-flip__label p { font-size: 12px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; color: #7fe3f3; }
+.mg .mg-flip__hint { margin-top: auto; }
+.mg .mg-flip__hint p { font-size: 13px; font-weight: 600; color: var(--mg-accent); display: inline-flex; align-items: center; gap: 6px; }
+.mg .mg-flip__hint p::after { content: "↻"; font-size: 15px; }
+/* Turn over on hover (mouse), keyboard focus, or tap (JS adds .is-flipped). */
+@media (hover: hover) {
+	.mg .e-con.mg-flip:hover > .mg-flip__inner { transform: rotateY(180deg); }
+}
+.mg .e-con.mg-flip:focus-visible > .mg-flip__inner,
+.mg .e-con.mg-flip.is-flipped > .mg-flip__inner { transform: rotateY(180deg); }
+.mg .e-con.mg-flip:focus-visible > .mg-flip__inner .mg-flip__back { outline: 3px solid #8fb2ff; outline-offset: 3px; }
+@media (hover: none) { .mg .mg-flip__hint p { font-size: 0; } .mg .mg-flip__hint p::before { content: "Tap to see why it matters"; font-size: 13px; } }
+@media (prefers-reduced-motion: reduce) {
+	.mg .e-con.mg-flip__inner { transition: none; }
+}
+
 /* ---------- Product tour (HTML widget) ---------- */
 .mg-tour__tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
 .mg-tour__tab {
