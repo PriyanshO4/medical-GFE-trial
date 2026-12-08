@@ -6,33 +6,67 @@
 		"author": "MedicalGFE"
 	},
 	"landingPage": "/",
-	"preferredVersions": { "php": "8.2", "wp": "latest" },
-	"features": { "networking": true },
+	"preferredVersions": {
+		"php": "8.2",
+		"wp": "latest"
+	},
+	"features": {
+		"networking": true
+	},
 	"login": true,
 	"steps": [
 		{
 			"step": "installTheme",
-			"themeData": { "resource": "wordpress.org/themes", "slug": "hello-elementor" },
-			"options": { "activate": false }
+			"themeData": {
+				"resource": "wordpress.org/themes",
+				"slug": "hello-elementor"
+			},
+			"options": {
+				"activate": false
+			}
 		},
 		{
 			"step": "installPlugin",
-			"pluginData": { "resource": "wordpress.org/plugins", "slug": "elementor" },
-			"options": { "activate": true }
+			"pluginData": {
+				"resource": "wordpress.org/plugins",
+				"slug": "elementor"
+			},
+			"options": {
+				"activate": true
+			}
 		},
 		{
 			"step": "installTheme",
-			"themeData": { "resource": "url", "url": "https://raw.githubusercontent.com/PriyanshO4/medical-GFE-trial/main/dist/medicalgfe.zip" },
-			"options": { "activate": true }
+			"themeData": {
+				"resource": "url",
+				"url": "https://raw.githubusercontent.com/PriyanshO4/medical-GFE-trial/main/dist/medicalgfe.zip"
+			},
+			"options": {
+				"activate": true
+			}
 		},
 		{
 			"step": "writeFile",
 			"path": "/wordpress/wp-content/mgfe-homepage.json",
-			"data": { "resource": "url", "url": "https://raw.githubusercontent.com/PriyanshO4/medical-GFE-trial/main/elementor/homepage.json" }
+			"data": {
+				"resource": "url",
+				"url": "https://raw.githubusercontent.com/PriyanshO4/medical-GFE-trial/main/elementor/homepage.json"
+			}
+		},
+		{
+			"step": "setSiteOptions",
+			"options": {
+				"blogname": "MedicalGFE",
+				"blogdescription": "Virtual Good Faith Exams for California med spas",
+				"elementor_disable_color_schemes": "yes",
+				"elementor_disable_typography_schemes": "yes",
+				"elementor_experiment-container": "active",
+				"elementor_onboarded": true
+			}
 		},
 		{
 			"step": "runPHP",
-			"code": "<?php require_once '/wordpress/wp-load.php';\nupdate_option('blogname', 'MedicalGFE');\nupdate_option('blogdescription', 'Virtual Good Faith Exams for California med spas');\nupdate_option('elementor_disable_color_schemes', 'yes');\nupdate_option('elementor_disable_typography_schemes', 'yes');\nupdate_option('elementor_experiment-container', 'active');\nupdate_option('elementor_onboarded', true);\n$tpl = json_decode(file_get_contents('/wordpress/wp-content/mgfe-homepage.json'), true);\n$id = wp_insert_post(array('post_title' => 'Home', 'post_type' => 'page', 'post_status' => 'publish'));\nupdate_post_meta($id, '_wp_page_template', 'elementor_canvas');\nupdate_post_meta($id, '_elementor_edit_mode', 'builder');\nupdate_post_meta($id, '_elementor_template_type', 'wp-page');\nupdate_post_meta($id, '_elementor_version', defined('ELEMENTOR_VERSION') ? ELEMENTOR_VERSION : '3.0.0');\nupdate_post_meta($id, '_elementor_data', wp_slash(wp_json_encode($tpl['content'])));\nupdate_option('show_on_front', 'page');\nupdate_option('page_on_front', $id);\nif (class_exists('\\\\Elementor\\\\Plugin')) { \\Elementor\\Plugin::$instance->files_manager->clear_cache(); }\n"
+			"code": "<?php\nrequire_once '/wordpress/wp-load.php';\ntry {\n\t$tpl = json_decode(file_get_contents('/wordpress/wp-content/mgfe-homepage.json'), true);\n\tif (!is_array($tpl) || empty($tpl['content'])) { throw new Exception('Template JSON missing or invalid'); }\n\t$id = wp_insert_post(array('post_title' => 'Home', 'post_type' => 'page', 'post_status' => 'publish', 'post_content' => ''), true);\n\tif (is_wp_error($id)) { throw new Exception($id->get_error_message()); }\n\tupdate_post_meta($id, '_wp_page_template', 'elementor_canvas');\n\tupdate_post_meta($id, '_elementor_edit_mode', 'builder');\n\tupdate_post_meta($id, '_elementor_template_type', 'wp-page');\n\tupdate_post_meta($id, '_elementor_version', defined('ELEMENTOR_VERSION') ? ELEMENTOR_VERSION : '3.0.0');\n\tupdate_post_meta($id, '_elementor_data', wp_slash(wp_json_encode($tpl['content'])));\n\tupdate_option('show_on_front', 'page');\n\tupdate_option('page_on_front', $id);\n\techo 'Homepage created: ' . $id;\n} catch (Throwable $e) {\n\techo 'MGFE ERROR: ' . $e->getMessage() . ' in ' . $e->getFile() . ':' . $e->getLine();\n}\n"
 		}
 	]
 }
