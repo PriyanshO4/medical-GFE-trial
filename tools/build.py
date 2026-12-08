@@ -100,8 +100,8 @@ topbar = section("mg-topbar", t(
 header = section(
     "mg-header",
     logo(),
-    t('<p><a href="#product">Product</a> <a href="#how">How it works</a> <a href="#pricing">Pricing</a> '
-      '<a href="#treatments">Treatments</a> <a href="#compliance">Compliance</a> <a href="#faq">FAQ</a></p>', "mg-nav"),
+    t('<p><a href="/#product">Product</a> <a href="/#how">How it works</a> <a href="/#pricing">Pricing</a> '
+      '<a href="/#treatments">Treatments</a> <a href="/#compliance">Compliance</a> <a href="/#faq">FAQ</a></p>', "mg-nav"),
     con("mg-actions",
         btn("Log in", LOGIN, "mg-btn mg-btn--ghost mg-btn--sm"),
         btn("Book a demo", DEMO, "mg-btn mg-btn--secondary mg-btn--sm"),
@@ -225,15 +225,25 @@ product = section(
 )
 product["elements"][0]["settings"]["_element_id"] = "product"
 
+TREATMENT_LINKS = [
+    ("Injectables", "Botox, Dysport, Xeomin and dermal fillers.", "/injectables-gfe/"),
+    ("IV therapy", "Hydration, vitamin and wellness infusions.", "/iv-therapy-gfe/"),
+    ("GLP-1 weight management", "Semaglutide and tirzepatide programs.", "/glp-1-weight-loss-gfe/"),
+    ("Laser &amp; med spa", "Laser, IPL and energy-based treatments.", "/laser-med-spa-gfe/"),
+]
+
+
+def treatment_card(name, desc, url):
+    """Card that lifts and zooms on hover; the 'Learn more' link stretches over the whole card."""
+    return con("mg-card mg-card--link", h(name, "h3"), t(f"<p>{desc}</p>"),
+               t(f'<p><a class="mg-stretch" href="{url}">Learn more →</a></p>', "mg-more"))
+
+
 treatments = section(
     "mg-treatments mg-bg-soft",
-    h("GFEs for the treatments you offer"),
-    con("mg-grid", *[
-        con("mg-card", h(n, "h3"), t(f"<p>{d}</p>"), t('<p><a href="#demo">Learn more →</a></p>', "mg-more"))
-        for n, d in [("Injectables", "Botox, Dysport, Xeomin and dermal fillers."),
-                     ("IV therapy", "Hydration, vitamin and wellness infusions."),
-                     ("GLP-1 weight management", "Semaglutide and tirzepatide programs."),
-                     ("Laser &amp; med spa", "Laser, peels and energy-based treatments.")]]),
+    con("mg-intro", eyebrow("Treatments"), h("GFEs for the treatments you offer"),
+        t("<p>Pick your treatment to see what the exam covers and how it works for your clinic.</p>")),
+    con("mg-grid", *[treatment_card(*x) for x in TREATMENT_LINKS]),
 )
 
 CALC = """<div class="mg-calc" data-mg-calc data-price="25">
@@ -357,8 +367,8 @@ footer = section(
             t("<p>Good Faith Exams, cleared. Virtual GFEs for California med spas and wellness clinics.</p>"),
             t(f'<p><a class="mg-ic mg-ic--mail" href="mailto:{EMAIL}">{EMAIL}</a></p>'
               f'<p><a class="mg-ic mg-ic--phone" href="tel:{PHONE_TEL}">{PHONE}</a></p>', "mg-contact mg-contact--stack")),
-        fcol("Product", [("How it works", "#how"), ("Pricing", "#pricing"), ("Clinic portal", "#product"), ("For groups", "#demo")]),
-        fcol("Treatments", [("Injectables", "#treatments"), ("IV therapy", "#treatments"), ("GLP-1", "#treatments"), ("Laser &amp; med spa", "#treatments")]),
+        fcol("Product", [("How it works", "/#how"), ("Pricing", "/#pricing"), ("Clinic portal", "/#product"), ("For groups", "#demo")]),
+        fcol("Treatments", [("Injectables", "/injectables-gfe/"), ("IV therapy", "/iv-therapy-gfe/"), ("GLP-1", "/glp-1-weight-loss-gfe/"), ("Laser &amp; med spa", "/laser-med-spa-gfe/")]),
         fcol("Company", [("About us", "#"), ("Clinical team", "#"), ("Contact", "#demo"), ("Log in", LOGIN)]),
         fcol("Legal", [("Privacy policy", "#"), ("Terms of service", "#"), ("HIPAA notice", "#"), ("BAA", "#")])),
     t("<p>MedicalGFE is a scheduling platform that connects clinics with independent licensed clinicians. MedicalGFE "
@@ -372,6 +382,249 @@ for sec, anchor in [(how, "how"), (treatments, "treatments"), (pricing, "pricing
 CONTENT = [topbar, header, hero, facts, why, how, product, treatments, pricing, compliance, groups, faq, demo, footer]
 
 
+# =====================================================================
+# Treatment pages
+# =====================================================================
+import copy
+
+
+def fresh(el):
+    """Deep copy of a shared section (header, footer, demo) with new Elementor ids."""
+    el = copy.deepcopy(el)
+
+    def walk(e):
+        e["id"] = _id()
+        for c in e.get("elements", []):
+            walk(c)
+    walk(el)
+    return el
+
+
+LAW = "Cal. Bus. &amp; Prof. Code § 2242"
+
+TREATMENT_PAGES = [
+    {
+        "slug": "injectables-gfe",
+        "short": "injectables patients",
+        "name": "Injectables",
+        "seo_title": "Good Faith Exams for Botox & Filler in California | $25 | MedicalGFE",
+        "seo_desc": "Virtual Good Faith Exams for Botox, Dysport, Xeomin and dermal filler patients in California. CA-licensed MD, NP or PA. $25 per exam, $0 monthly.",
+        "service": "Good Faith Exam for cosmetic injectables",
+        "h1": "Good Faith Exams for Botox, Dysport and filler patients in California",
+        "lead": "Neurotoxins and dermal fillers are prescription products, so a licensed clinician has to evaluate each patient before your injector treats them. MedicalGFE handles that exam by telehealth for $25.",
+        "covered": [("Botox, Dysport, Xeomin, Daxxify", "Neurotoxins"),
+                    ("Hyaluronic acid fillers", "Lips, cheeks, under-eyes, jawline"),
+                    ("Sculptra and Radiesse", "Biostimulators"),
+                    ("Kybella", "Submental fat")],
+        "why_title": "Why injectables need a Good Faith Exam",
+        "why": [f"Neurotoxins such as Botox are prescription drugs. Under {LAW}, prescribing or furnishing them without an appropriate prior examination and a medical indication is unprofessional conduct.",
+                "Dermal fillers and biostimulators are prescription devices, and the same standard of care applies: a licensed clinician evaluates the patient before treatment.",
+                "California allows that exam to happen by telehealth, which is how MedicalGFE works."],
+        "reviews": ["Medical history and current medications", "Allergies, including to lidocaine or prior products",
+                    "Previous injections and any reactions", "Pregnancy or breastfeeding",
+                    "Neuromuscular conditions and bleeding risk", "The areas and products requested"],
+        "steps": [("1", "Start a GFE", "Pick the patient and the injectables they are considering.",
+                   "Ask for everything", "Booking Botox now and filler next month? Request both when you start the GFE so the clinician can evaluate each one."),
+                  ("2", "Patient intake", "The patient completes a secure intake on their phone.",
+                   "Before they arrive", "Send the intake link when the appointment is booked, so the review is done before your injector picks up a syringe."),
+                  ("3", "Telehealth evaluation", "A California-licensed MD, NP or PA evaluates the patient.",
+                   "Medical judgment", "The clinician reviews history, medications and the requested areas, and decides whether treatment is appropriate."),
+                  ("4", "Signed GFE report", "The signed record is filed in your portal, typically 24–48 hours after intake.",
+                   "Filed by patient", "Each signed GFE is stored with the patient and location, ready for your chart and for any board review.")],
+        "faqs": [("Does every new injectables patient need a GFE?", "Yes. A licensed clinician should evaluate a patient before prescription injectables are administered. Your medical director’s protocols set how often it is repeated."),
+                 ("Can one exam cover both Botox and filler?", "Request every treatment the patient is considering when you start the GFE, so the clinician can evaluate each one."),
+                 ("Who performs the exam?", "An independent California-licensed MD, NP or PA, by secure telehealth."),
+                 ("What does it cost?", "$25 per completed exam. No monthly subscription and no setup fee.")],
+    },
+    {
+        "slug": "iv-therapy-gfe",
+        "short": "IV therapy patients",
+        "name": "IV therapy",
+        "seo_title": "Good Faith Exams for IV Therapy Clinics in California | $25 | MedicalGFE",
+        "seo_desc": "Virtual Good Faith Exams for IV hydration, vitamin drips and NAD+ in California. CA-licensed MD, NP or PA. $25 per exam, $0 monthly.",
+        "service": "Good Faith Exam for IV therapy",
+        "h1": "Good Faith Exams for IV therapy and hydration clinics in California",
+        "lead": "IV fluids and the vitamins and medications added to them are prescription products. A licensed clinician needs to evaluate the patient before a nurse starts the drip. MedicalGFE does that by telehealth for $25.",
+        "covered": [("Hydration drips", "Saline and lactated Ringer’s"),
+                    ("Vitamin and mineral blends", "Including Myers’-style cocktails"),
+                    ("NAD+ and glutathione", "Specialty infusions"),
+                    ("Vitamin injections", "Such as B12 shots")],
+        "why_title": "Why IV therapy needs a Good Faith Exam",
+        "why": ["IV fluids and additives are prescription drugs, and starting an IV is a medical treatment, not a spa service.",
+                f"Under {LAW}, furnishing prescription drugs without an appropriate prior examination and a medical indication is unprofessional conduct.",
+                "Because California allows the exam by telehealth, it fits walk-in lounges, mobile IV teams and in-home services alike."],
+        "reviews": ["Heart, kidney and blood pressure history", "Current medications and supplements",
+                    "Allergies to ingredients or additives", "Recent illness, dehydration or fainting",
+                    "Pregnancy or breastfeeding", "The drip or additives requested"],
+        "steps": [("1", "Start a GFE", "Pick the patient and the drip or injection requested.",
+                   "Book, then clear", "A customer books a Saturday recovery drip? Start the GFE right away so they are cleared before the weekend."),
+                  ("2", "Patient intake", "The patient completes a secure intake on their phone.",
+                   "Works for mobile IV", "Patients fill in their history from wherever they are. They need to be in California at the time of the exam."),
+                  ("3", "Telehealth evaluation", "A California-licensed MD, NP or PA evaluates the patient.",
+                   "Safety first", "The clinician checks for conditions that make fluids or certain additives unsafe before anyone places a line."),
+                  ("4", "Signed GFE report", "The signed record is filed in your portal, typically 24–48 hours after intake.",
+                   "Plan ahead", "Since review takes 24–48 hours, send the intake when the visit is booked, not when the patient walks in.")],
+        "faqs": [("Do IV hydration patients really need a GFE?", "Yes. IV fluids and additives are prescription products, so a licensed clinician needs to evaluate the patient first."),
+                 ("Does this work for mobile IV services?", "Yes. The exam is by telehealth, so it works wherever the patient is, as long as they are in California at the time."),
+                 ("How far ahead should we send the intake?", "As soon as the visit is booked. Clinical review is typically completed within 24–48 hours after intake."),
+                 ("What does it cost?", "$25 per completed exam. No monthly subscription and no setup fee.")],
+    },
+    {
+        "slug": "glp-1-weight-loss-gfe",
+        "short": "GLP-1 patients",
+        "name": "GLP-1 weight management",
+        "seo_title": "Good Faith Exams for GLP-1 Weight Loss Programs in California | MedicalGFE",
+        "seo_desc": "Virtual Good Faith Exams for semaglutide and tirzepatide weight management programs in California. CA-licensed MD, NP or PA. $25 per exam.",
+        "service": "Good Faith Exam for GLP-1 weight management",
+        "h1": "Good Faith Exams for GLP-1 weight management programs in California",
+        "lead": "Semaglutide and tirzepatide are prescription medications. Before a patient joins your program, a licensed clinician needs to evaluate them. MedicalGFE handles that exam by telehealth for $25.",
+        "covered": [("Semaglutide programs", "GLP-1 weight management"),
+                    ("Tirzepatide programs", "GIP/GLP-1 weight management"),
+                    ("New program enrollments", "First evaluation"),
+                    ("Re-evaluations", "When your protocol calls for one")],
+        "why_title": "Why GLP-1 programs need a Good Faith Exam",
+        "why": [f"GLP-1 medications are prescription drugs. Under {LAW}, prescribing or furnishing them without an appropriate prior examination and a medical indication is unprofessional conduct.",
+                "The exam documents the clinician’s evaluation of whether the program is appropriate for that patient.",
+                "Prescribing and dosing follow your medical director’s protocols. The GFE is the evaluation that comes first."],
+        "reviews": ["Weight history and goals", "Personal or family history of thyroid cancer",
+                    "History of pancreatitis or gallbladder disease", "Diabetes and current medications",
+                    "Pregnancy or plans to become pregnant", "Prior GLP-1 use and side effects"],
+        "steps": [("1", "Start a GFE", "Pick the patient and the program they want to join.",
+                   "Enroll faster", "Interested patients don’t have to wait for a provider’s schedule. Start their GFE the day they sign up."),
+                  ("2", "Patient intake", "The patient completes a secure intake on their phone.",
+                   "Honest answers", "Patients share history and medications privately on their own phone, which helps the clinician spot risks."),
+                  ("3", "Telehealth evaluation", "A California-licensed MD, NP or PA evaluates the patient.",
+                   "Screened properly", "The clinician checks for history that makes a GLP-1 program inappropriate before anyone prescribes."),
+                  ("4", "Signed GFE report", "The signed record is filed in your portal, typically 24–48 hours after intake.",
+                   "Program-ready", "The signed GFE sits in the patient’s file, so your medical director can move ahead under your protocols.")],
+        "faqs": [("Does the GFE include a prescription?", "No. The GFE documents the clinician’s evaluation. Prescribing and dosing follow your medical director’s protocols."),
+                 ("How often should GLP-1 patients be re-evaluated?", "Your medical director’s protocols set the schedule, and patients should be re-evaluated when their health or medications change."),
+                 ("Who performs the exam?", "An independent California-licensed MD, NP or PA, by secure telehealth."),
+                 ("What does it cost?", "$25 per completed exam. No monthly subscription and no setup fee.")],
+    },
+    {
+        "slug": "laser-med-spa-gfe",
+        "short": "laser and med spa patients",
+        "name": "Laser & med spa",
+        "seo_title": "Good Faith Exams for Laser & IPL Treatments in California | MedicalGFE",
+        "seo_desc": "Virtual Good Faith Exams for laser hair removal, IPL and energy-based med spa treatments in California. CA-licensed MD, NP or PA. $25 per exam.",
+        "service": "Good Faith Exam for laser and med spa treatments",
+        "h1": "Good Faith Exams for laser, IPL and med spa treatments in California",
+        "lead": "In California, cosmetic laser and IPL treatments are medical procedures, so a licensed clinician should evaluate the patient first. MedicalGFE handles that exam by telehealth for $25.",
+        "covered": [("Laser hair removal", "All body areas"),
+                    ("IPL photofacials", "Sun damage and redness"),
+                    ("Laser resurfacing", "Texture and tone"),
+                    ("RF microneedling", "Energy-based devices")],
+        "why_title": "Why laser treatments need a Good Faith Exam",
+        "why": ["The Medical Board of California treats cosmetic laser and IPL treatments as the practice of medicine, so they need a licensed clinician’s involvement, starting with an evaluation of the patient.",
+                "The exam catches things that change how, or whether, a laser can be used safely, such as photosensitizing medications or a history of keloids.",
+                "Other energy-based and prescription-strength treatments often fall under the same rules. Check them with your medical director."],
+        "reviews": ["Skin type and treatment area", "Photosensitizing medications, such as isotretinoin",
+                    "Recent sun exposure or tanning", "History of keloids, scarring or cold sores",
+                    "Pregnancy", "Previous laser treatments and reactions"],
+        "steps": [("1", "Start a GFE", "Pick the patient and the laser or device treatment.",
+                   "Package-friendly", "Selling a six-session laser package? Start the GFE at purchase so session one starts on time."),
+                  ("2", "Patient intake", "The patient completes a secure intake on their phone.",
+                   "Medication check", "The intake asks about photosensitizing medications and sun exposure, which matter most for lasers."),
+                  ("3", "Telehealth evaluation", "A California-licensed MD, NP or PA evaluates the patient.",
+                   "Right patient, right device", "The clinician reviews skin history and risks before your technician turns the device on."),
+                  ("4", "Signed GFE report", "The signed record is filed in your portal, typically 24–48 hours after intake.",
+                   "Proof on file", "The signed GFE is stored with the patient and location, ready for your records or a board review.")],
+        "faqs": [("Do laser hair removal patients need a GFE in California?", "California treats cosmetic laser use as the practice of medicine, so a licensed clinician should evaluate the patient before treatment. Your medical director sets your protocol."),
+                 ("Does one exam cover a series of sessions?", "Request the full treatment plan when you start the GFE. Your protocols set when the patient is re-evaluated."),
+                 ("Who performs the exam?", "An independent California-licensed MD, NP or PA, by secure telehealth."),
+                 ("What does it cost?", "$25 per completed exam. No monthly subscription and no setup fee.")],
+    },
+]
+
+
+def treatment_page(p):
+    crumbs = (f'<p><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/#treatments">Treatments</a> '
+              f'<span aria-hidden="true">/</span> <span aria-current="page">{p["name"]}</span></p>')
+    covered = "".join(f"<li><strong>{a}</strong><span>{b}</span></li>" for a, b in p["covered"])
+    hero = section(
+        "mg-hero mg-hero--sub",
+        con("mg-row",
+            con("mg-col",
+                t(crumbs, "mg-crumbs"),
+                t("<p>Good Faith Exams, cleared</p>", "mg-chip"),
+                h(p["h1"], "h1"),
+                t(f"<p>{p['lead']}</p>", "mg-lead"),
+                con("mg-actions",
+                    btn("Book a 15-min demo", DEMO),
+                    btn("Get started, $0 monthly", SIGNUP, "mg-btn mg-btn--secondary")),
+                t(ul(["CA-licensed MDs, NPs &amp; PAs", "BAA signed at onboarding", "24–48 hr clinical review"]),
+                  "mg-checks mg-checks--inline")),
+            con("mg-col mg-col--wide mg-covered",
+                t("<p>Covered by a MedicalGFE exam</p>", "mg-covered__label"),
+                t(f"<ul>{covered}</ul>", "mg-covered__list"),
+                t("<p><strong>$25</strong> per completed exam · <strong>$0</strong> monthly</p>", "mg-covered__foot"))),
+    )
+    facts_s = section("mg-facts", con("mg-grid", *[
+        con("mg-fact", h(big, "div", "mg-fact-big"), t(f"<p>{small}</p>"))
+        for big, small in [("$25", "per completed exam"), ("$0", "monthly subscription"),
+                           ("24–48 hrs", "clinical review after intake"), ("MD · NP · PA", "California-licensed clinicians")]]))
+    why_s = section(
+        "mg-why",
+        con("mg-row mg-row--top",
+            con("mg-col",
+                eyebrow("Why it’s required"),
+                h(p["why_title"]),
+                t("".join(f"<p>{x}</p>" for x in p["why"]))),
+            con("mg-col mg-col--wide mg-card mg-reviewcard",
+                h("What the clinician reviews", "h3"),
+                t(ul(p["reviews"]), "mg-checks"),
+                t("<p>The clinician decides whether treatment is appropriate and documents it in a signed GFE.</p>", "mg-small"))),
+    )
+    how_s = section(
+        "mg-how mg-bg-soft",
+        con("mg-intro mg-intro--center", eyebrow("How it works"), h(f"How a GFE works for {p['short']}")),
+        con("mg-grid mg-flips", *[flip_card(*x) for x in p["steps"]]),
+    )
+    faq_s = section(
+        "mg-faqs",
+        con("mg-row mg-row--top",
+            con("mg-col",
+                h("Questions clinics ask"),
+                t('<p>Can’t find an answer? <a href="#demo">Talk to our team</a>.</p>')),
+            con("mg-col mg-col--wide mg-faqlist", *[
+                con("mg-faq", h(q, "h3", "mg-faq-q"), t(f"<p>{a}</p>", "mg-faq-a")) for q, a in p["faqs"]])),
+    )
+    faq_s["elements"][0]["settings"]["_element_id"] = "faq"
+    others = [x for x in TREATMENT_LINKS if x[2].strip("/") != p["slug"]]
+    more_s = section(
+        "mg-treatments mg-bg-soft",
+        con("mg-intro", eyebrow("Other treatments"), h("GFEs for the rest of your menu")),
+        con("mg-grid mg-grid--3", *[treatment_card(*x) for x in others]),
+    )
+    return [fresh(topbar), fresh(header), hero, facts_s, why_s, how_s, faq_s, more_s, fresh(demo), fresh(footer)]
+
+
+def build_pages(out):
+    pages_dir = out / "pages"
+    pages_dir.mkdir(exist_ok=True)
+    manifest = []
+    for p in TREATMENT_PAGES:
+        data = {
+            "version": "0.4",
+            "title": f"{p['name'].replace('&amp;', '&')} GFE",
+            "type": "page",
+            "page_settings": {"template": "elementor_canvas"},
+            "content": treatment_page(p),
+            "mgfe": {
+                "slug": p["slug"],
+                "title": p["seo_title"],
+                "description": p["seo_desc"],
+                "service": p["service"],
+                "name": p["name"].replace("&amp;", "&"),
+                "faqs": [[q, a] for q, a in p["faqs"]],
+            },
+        }
+        (pages_dir / f"{p['slug']}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))
+        manifest.append(p["slug"])
+    (out / "pages.json").write_text(json.dumps(manifest))
+
+
 def build():
     out = ROOT / "elementor"
     out.mkdir(exist_ok=True)
@@ -383,6 +636,7 @@ def build():
         "content": CONTENT,
     }
     (out / "homepage.json").write_text(json.dumps(template, ensure_ascii=False, indent=1))
+    build_pages(out)
 
     dist = ROOT / "dist"
     dist.mkdir(exist_ok=True)
@@ -391,7 +645,7 @@ def build():
         for f in sorted(theme.rglob("*")):
             if f.is_file():
                 z.write(f, pathlib.Path("medicalgfe") / f.relative_to(theme))
-    print("Built elementor/homepage.json and dist/medicalgfe.zip")
+    print("Built elementor/homepage.json, elementor/pages/*.json and dist/medicalgfe.zip")
 
 
 if __name__ == "__main__":

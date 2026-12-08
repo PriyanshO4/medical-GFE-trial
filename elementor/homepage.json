@@ -73,7 +73,7 @@
        "widgetType": "text-editor",
        "isInner": false,
        "settings": {
-        "editor": "<p><a href=\"#product\">Product</a> <a href=\"#how\">How it works</a> <a href=\"#pricing\">Pricing</a> <a href=\"#treatments\">Treatments</a> <a href=\"#compliance\">Compliance</a> <a href=\"#faq\">FAQ</a></p>",
+        "editor": "<p><a href=\"/#product\">Product</a> <a href=\"/#how\">How it works</a> <a href=\"/#pricing\">Pricing</a> <a href=\"/#treatments\">Treatments</a> <a href=\"/#compliance\">Compliance</a> <a href=\"/#faq\">FAQ</a></p>",
         "_css_classes": "mg-nav"
        },
        "elements": []
@@ -1283,7 +1283,7 @@
    ]
   },
   {
-   "id": "3cf105a",
+   "id": "e81c9e6",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -1292,7 +1292,7 @@
    },
    "elements": [
     {
-     "id": "e2d6ae0",
+     "id": "b8bd2b6",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1302,18 +1302,50 @@
      },
      "elements": [
       {
-       "id": "24b4f75",
-       "elType": "widget",
-       "widgetType": "heading",
-       "isInner": false,
+       "id": "a6584b5",
+       "elType": "container",
+       "isInner": true,
        "settings": {
-        "title": "GFEs for the treatments you offer",
-        "header_size": "h2"
+        "content_width": "full",
+        "css_classes": "mg-intro"
        },
-       "elements": []
+       "elements": [
+        {
+         "id": "24b4f75",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Treatments</p>",
+          "_css_classes": "mg-eyebrow"
+         },
+         "elements": []
+        },
+        {
+         "id": "b1054f6",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "GFEs for the treatments you offer",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "ee998da",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Pick your treatment to see what the exam covers and how it works for your clinic.</p>"
+         },
+         "elements": []
+        }
+       ]
       },
       {
-       "id": "21887f6",
+       "id": "c53866e",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1322,16 +1354,16 @@
        },
        "elements": [
         {
-         "id": "ada029d",
+         "id": "a9a4ac8",
          "elType": "container",
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "css_classes": "mg-card"
+          "css_classes": "mg-card mg-card--link"
          },
          "elements": [
           {
-           "id": "b1054f6",
+           "id": "ada029d",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1342,7 +1374,7 @@
            "elements": []
           },
           {
-           "id": "ee998da",
+           "id": "bda8042",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1352,12 +1384,12 @@
            "elements": []
           },
           {
-           "id": "a6584b5",
+           "id": "4036fc9",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
            "settings": {
-            "editor": "<p><a href=\"#demo\">Learn more →</a></p>",
+            "editor": "<p><a class=\"mg-stretch\" href=\"/injectables-gfe/\">Learn more →</a></p>",
             "_css_classes": "mg-more"
            },
            "elements": []
@@ -1365,16 +1397,16 @@
          ]
         },
         {
-         "id": "a29bda1",
+         "id": "a423150",
          "elType": "container",
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "css_classes": "mg-card"
+          "css_classes": "mg-card mg-card--link"
          },
          "elements": [
           {
-           "id": "bda8042",
+           "id": "a29bda1",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1385,7 +1417,7 @@
            "elements": []
           },
           {
-           "id": "4036fc9",
+           "id": "81d8b36",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1395,12 +1427,12 @@
            "elements": []
           },
           {
-           "id": "a9a4ac8",
+           "id": "6c8dbdf",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
            "settings": {
-            "editor": "<p><a href=\"#demo\">Learn more →</a></p>",
+            "editor": "<p><a class=\"mg-stretch\" href=\"/iv-therapy-gfe/\">Learn more →</a></p>",
             "_css_classes": "mg-more"
            },
            "elements": []
@@ -1408,16 +1440,16 @@
          ]
         },
         {
-         "id": "a0fe110",
+         "id": "be6a217",
          "elType": "container",
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "css_classes": "mg-card"
+          "css_classes": "mg-card mg-card--link"
          },
          "elements": [
           {
-           "id": "81d8b36",
+           "id": "a0fe110",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1428,7 +1460,7 @@
            "elements": []
           },
           {
-           "id": "6c8dbdf",
+           "id": "567d0af",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1438,12 +1470,12 @@
            "elements": []
           },
           {
-           "id": "a423150",
+           "id": "56ba8b3",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
            "settings": {
-            "editor": "<p><a href=\"#demo\">Learn more →</a></p>",
+            "editor": "<p><a class=\"mg-stretch\" href=\"/glp-1-weight-loss-gfe/\">Learn more →</a></p>",
             "_css_classes": "mg-more"
            },
            "elements": []
@@ -1451,16 +1483,16 @@
          ]
         },
         {
-         "id": "55c5ad3",
+         "id": "3cf105a",
          "elType": "container",
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "css_classes": "mg-card"
+          "css_classes": "mg-card mg-card--link"
          },
          "elements": [
           {
-           "id": "567d0af",
+           "id": "55c5ad3",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1471,22 +1503,22 @@
            "elements": []
           },
           {
-           "id": "56ba8b3",
+           "id": "21887f6",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
            "settings": {
-            "editor": "<p>Laser, peels and energy-based treatments.</p>"
+            "editor": "<p>Laser, IPL and energy-based treatments.</p>"
            },
            "elements": []
           },
           {
-           "id": "be6a217",
+           "id": "e2d6ae0",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
            "settings": {
-            "editor": "<p><a href=\"#demo\">Learn more →</a></p>",
+            "editor": "<p><a class=\"mg-stretch\" href=\"/laser-med-spa-gfe/\">Learn more →</a></p>",
             "_css_classes": "mg-more"
            },
            "elements": []
@@ -1500,7 +1532,7 @@
    ]
   },
   {
-   "id": "d6623ad",
+   "id": "80ffe6c",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -1509,7 +1541,7 @@
    },
    "elements": [
     {
-     "id": "ecf88d4",
+     "id": "9ff06fc",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1519,7 +1551,7 @@
      },
      "elements": [
       {
-       "id": "c392018",
+       "id": "cd7dba2",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1528,7 +1560,7 @@
        },
        "elements": [
         {
-         "id": "c53866e",
+         "id": "c392018",
          "elType": "widget",
          "widgetType": "text-editor",
          "isInner": false,
@@ -1539,7 +1571,7 @@
          "elements": []
         },
         {
-         "id": "b8bd2b6",
+         "id": "5fd9fa1",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1550,7 +1582,7 @@
          "elements": []
         },
         {
-         "id": "e81c9e6",
+         "id": "aa27ac4",
          "elType": "widget",
          "widgetType": "text-editor",
          "isInner": false,
@@ -1562,7 +1594,7 @@
        ]
       },
       {
-       "id": "c38ce2e",
+       "id": "ed547cd",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1571,7 +1603,7 @@
        },
        "elements": [
         {
-         "id": "8ff8f59",
+         "id": "c38ce2e",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1580,7 +1612,7 @@
          },
          "elements": [
           {
-           "id": "5fd9fa1",
+           "id": "9728f7a",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1590,7 +1622,7 @@
            "elements": []
           },
           {
-           "id": "aa27ac4",
+           "id": "5793281",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1602,7 +1634,7 @@
            "elements": []
           },
           {
-           "id": "cd7dba2",
+           "id": "8ff8f59",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1612,7 +1644,7 @@
            "elements": []
           },
           {
-           "id": "9728f7a",
+           "id": "61f1f46",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1623,7 +1655,7 @@
            "elements": []
           },
           {
-           "id": "5793281",
+           "id": "722fd2d",
            "elType": "widget",
            "widgetType": "button",
            "isInner": false,
@@ -1643,7 +1675,7 @@
          ]
         },
         {
-         "id": "722fd2d",
+         "id": "d6623ad",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1652,7 +1684,7 @@
          },
          "elements": [
           {
-           "id": "61f1f46",
+           "id": "ecf88d4",
            "elType": "widget",
            "widgetType": "html",
            "isInner": false,
@@ -1670,7 +1702,7 @@
    ]
   },
   {
-   "id": "307e9f6",
+   "id": "bfbfede",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -1679,7 +1711,7 @@
    },
    "elements": [
     {
-     "id": "67f0fbc",
+     "id": "5feb7e4",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1689,7 +1721,7 @@
      },
      "elements": [
       {
-       "id": "8992635",
+       "id": "9e5f24a",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1698,7 +1730,7 @@
        },
        "elements": [
         {
-         "id": "4e6962f",
+         "id": "6c84e55",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1707,7 +1739,7 @@
          },
          "elements": [
           {
-           "id": "ed547cd",
+           "id": "7d77691",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1718,7 +1750,7 @@
            "elements": []
           },
           {
-           "id": "9ff06fc",
+           "id": "4e6962f",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1729,7 +1761,7 @@
            "elements": []
           },
           {
-           "id": "80ffe6c",
+           "id": "0f24f8d",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1739,7 +1771,7 @@
            "elements": []
           },
           {
-           "id": "7d77691",
+           "id": "1d322fe",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1751,7 +1783,7 @@
          ]
         },
         {
-         "id": "8163d40",
+         "id": "307e9f6",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1759,38 +1791,6 @@
           "css_classes": "mg-col mg-col--wide mg-grid mg-grid--2"
          },
          "elements": [
-          {
-           "id": "6c84e55",
-           "elType": "container",
-           "isInner": true,
-           "settings": {
-            "content_width": "full",
-            "css_classes": "mg-card mg-card--tight"
-           },
-           "elements": [
-            {
-             "id": "0f24f8d",
-             "elType": "widget",
-             "widgetType": "heading",
-             "isInner": false,
-             "settings": {
-              "title": "BAA at onboarding",
-              "header_size": "h3"
-             },
-             "elements": []
-            },
-            {
-             "id": "1d322fe",
-             "elType": "widget",
-             "widgetType": "text-editor",
-             "isInner": false,
-             "settings": {
-              "editor": "<p>A Business Associate Agreement is signed before your first exam.</p>"
-             },
-             "elements": []
-            }
-           ]
-          },
           {
            "id": "4edc6f6",
            "elType": "container",
@@ -1806,7 +1806,7 @@
              "widgetType": "heading",
              "isInner": false,
              "settings": {
-              "title": "HIPAA-aligned workflows",
+              "title": "BAA at onboarding",
               "header_size": "h3"
              },
              "elements": []
@@ -1817,7 +1817,7 @@
              "widgetType": "text-editor",
              "isInner": false,
              "settings": {
-              "editor": "<p>Encrypted intake, records and messaging.</p>"
+              "editor": "<p>A Business Associate Agreement is signed before your first exam.</p>"
              },
              "elements": []
             }
@@ -1838,7 +1838,7 @@
              "widgetType": "heading",
              "isInner": false,
              "settings": {
-              "title": "Licensed clinicians",
+              "title": "HIPAA-aligned workflows",
               "header_size": "h3"
              },
              "elements": []
@@ -1849,7 +1849,7 @@
              "widgetType": "text-editor",
              "isInner": false,
              "settings": {
-              "editor": "<p>Independent California-licensed MDs, NPs and PAs.</p>"
+              "editor": "<p>Encrypted intake, records and messaging.</p>"
              },
              "elements": []
             }
@@ -1870,13 +1870,45 @@
              "widgetType": "heading",
              "isInner": false,
              "settings": {
-              "title": "Telehealth requirements",
+              "title": "Licensed clinicians",
               "header_size": "h3"
              },
              "elements": []
             },
             {
              "id": "5d0bdc6",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "isInner": false,
+             "settings": {
+              "editor": "<p>Independent California-licensed MDs, NPs and PAs.</p>"
+             },
+             "elements": []
+            }
+           ]
+          },
+          {
+           "id": "67f0fbc",
+           "elType": "container",
+           "isInner": true,
+           "settings": {
+            "content_width": "full",
+            "css_classes": "mg-card mg-card--tight"
+           },
+           "elements": [
+            {
+             "id": "8163d40",
+             "elType": "widget",
+             "widgetType": "heading",
+             "isInner": false,
+             "settings": {
+              "title": "Telehealth requirements",
+              "header_size": "h3"
+             },
+             "elements": []
+            },
+            {
+             "id": "8992635",
              "elType": "widget",
              "widgetType": "text-editor",
              "isInner": false,
@@ -1896,7 +1928,7 @@
    ]
   },
   {
-   "id": "13ac48d",
+   "id": "d8d8565",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -1905,7 +1937,7 @@
    },
    "elements": [
     {
-     "id": "4c0ac71",
+     "id": "72ef401",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1914,7 +1946,7 @@
      },
      "elements": [
       {
-       "id": "5f057f9",
+       "id": "42ca311",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1923,7 +1955,7 @@
        },
        "elements": [
         {
-         "id": "5c8ebda",
+         "id": "19ab7b8",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1932,7 +1964,7 @@
          },
          "elements": [
           {
-           "id": "9e5f24a",
+           "id": "2a371d3",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1943,7 +1975,7 @@
            "elements": []
           },
           {
-           "id": "5feb7e4",
+           "id": "5c8ebda",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1954,7 +1986,7 @@
            "elements": []
           },
           {
-           "id": "bfbfede",
+           "id": "3476e22",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1964,7 +1996,7 @@
            "elements": []
           },
           {
-           "id": "2a371d3",
+           "id": "f266d40",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1976,7 +2008,7 @@
          ]
         },
         {
-         "id": "7d61bfc",
+         "id": "13ac48d",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1984,38 +2016,6 @@
           "css_classes": "mg-col mg-col--wide mg-grid mg-grid--2"
          },
          "elements": [
-          {
-           "id": "19ab7b8",
-           "elType": "container",
-           "isInner": true,
-           "settings": {
-            "content_width": "full",
-            "css_classes": "mg-card mg-card--tight"
-           },
-           "elements": [
-            {
-             "id": "3476e22",
-             "elType": "widget",
-             "widgetType": "heading",
-             "isInner": false,
-             "settings": {
-              "title": "Role-based access",
-              "header_size": "h3"
-             },
-             "elements": []
-            },
-            {
-             "id": "f266d40",
-             "elType": "widget",
-             "widgetType": "text-editor",
-             "isInner": false,
-             "settings": {
-              "editor": "<p>Front desk, managers and owners</p>"
-             },
-             "elements": []
-            }
-           ]
-          },
           {
            "id": "d47f4f1",
            "elType": "container",
@@ -2031,7 +2031,7 @@
              "widgetType": "heading",
              "isInner": false,
              "settings": {
-              "title": "Standard protocols",
+              "title": "Role-based access",
               "header_size": "h3"
              },
              "elements": []
@@ -2042,7 +2042,7 @@
              "widgetType": "text-editor",
              "isInner": false,
              "settings": {
-              "editor": "<p>Same process at every clinic</p>"
+              "editor": "<p>Front desk, managers and owners</p>"
              },
              "elements": []
             }
@@ -2063,7 +2063,7 @@
              "widgetType": "heading",
              "isInner": false,
              "settings": {
-              "title": "Centralized billing",
+              "title": "Standard protocols",
               "header_size": "h3"
              },
              "elements": []
@@ -2074,7 +2074,7 @@
              "widgetType": "text-editor",
              "isInner": false,
              "settings": {
-              "editor": "<p>One invoice for all locations</p>"
+              "editor": "<p>Same process at every clinic</p>"
              },
              "elements": []
             }
@@ -2095,13 +2095,45 @@
              "widgetType": "heading",
              "isInner": false,
              "settings": {
-              "title": "Reporting",
+              "title": "Centralized billing",
               "header_size": "h3"
              },
              "elements": []
             },
             {
              "id": "8be4993",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "isInner": false,
+             "settings": {
+              "editor": "<p>One invoice for all locations</p>"
+             },
+             "elements": []
+            }
+           ]
+          },
+          {
+           "id": "4c0ac71",
+           "elType": "container",
+           "isInner": true,
+           "settings": {
+            "content_width": "full",
+            "css_classes": "mg-card mg-card--tight"
+           },
+           "elements": [
+            {
+             "id": "7d61bfc",
+             "elType": "widget",
+             "widgetType": "heading",
+             "isInner": false,
+             "settings": {
+              "title": "Reporting",
+              "header_size": "h3"
+             },
+             "elements": []
+            },
+            {
+             "id": "5f057f9",
              "elType": "widget",
              "widgetType": "text-editor",
              "isInner": false,
@@ -2121,7 +2153,7 @@
    ]
   },
   {
-   "id": "06b2f98",
+   "id": "c5ca57c",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -2130,7 +2162,7 @@
    },
    "elements": [
     {
-     "id": "60dd2d7",
+     "id": "4469f17",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -2140,7 +2172,7 @@
      },
      "elements": [
       {
-       "id": "11eb108",
+       "id": "c6b12e1",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -2149,7 +2181,7 @@
        },
        "elements": [
         {
-         "id": "d8d8565",
+         "id": "643d83f",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -2158,7 +2190,7 @@
          },
          "elements": [
           {
-           "id": "42ca311",
+           "id": "0231c70",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -2169,7 +2201,7 @@
            "elements": []
           },
           {
-           "id": "72ef401",
+           "id": "05ec8b3",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -2181,7 +2213,7 @@
          ]
         },
         {
-         "id": "c149357",
+         "id": "06b2f98",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -2189,40 +2221,6 @@
           "css_classes": "mg-col mg-col--wide mg-faqlist"
          },
          "elements": [
-          {
-           "id": "643d83f",
-           "elType": "container",
-           "isInner": true,
-           "settings": {
-            "content_width": "full",
-            "css_classes": "mg-faq"
-           },
-           "elements": [
-            {
-             "id": "0231c70",
-             "elType": "widget",
-             "widgetType": "heading",
-             "isInner": false,
-             "settings": {
-              "title": "What is a Good Faith Exam?",
-              "header_size": "h3",
-              "_css_classes": "mg-faq-q"
-             },
-             "elements": []
-            },
-            {
-             "id": "05ec8b3",
-             "elType": "widget",
-             "widgetType": "text-editor",
-             "isInner": false,
-             "settings": {
-              "editor": "<p>A medical evaluation by a licensed clinician before a patient receives certain aesthetic, injectable or wellness treatments.</p>",
-              "_css_classes": "mg-faq-a"
-             },
-             "elements": []
-            }
-           ]
-          },
           {
            "id": "c2db1a0",
            "elType": "container",
@@ -2238,7 +2236,7 @@
              "widgetType": "heading",
              "isInner": false,
              "settings": {
-              "title": "Who performs the exams?",
+              "title": "What is a Good Faith Exam?",
               "header_size": "h3",
               "_css_classes": "mg-faq-q"
              },
@@ -2250,7 +2248,7 @@
              "widgetType": "text-editor",
              "isInner": false,
              "settings": {
-              "editor": "<p>Independent California-licensed MDs, NPs and PAs, via secure telehealth.</p>",
+              "editor": "<p>A medical evaluation by a licensed clinician before a patient receives certain aesthetic, injectable or wellness treatments.</p>",
               "_css_classes": "mg-faq-a"
              },
              "elements": []
@@ -2272,7 +2270,7 @@
              "widgetType": "heading",
              "isInner": false,
              "settings": {
-              "title": "How quickly is the GFE signed?",
+              "title": "Who performs the exams?",
               "header_size": "h3",
               "_css_classes": "mg-faq-q"
              },
@@ -2284,7 +2282,7 @@
              "widgetType": "text-editor",
              "isInner": false,
              "settings": {
-              "editor": "<p>Clinical review is typically completed within 24–48 hours after the patient finishes intake.</p>",
+              "editor": "<p>Independent California-licensed MDs, NPs and PAs, via secure telehealth.</p>",
               "_css_classes": "mg-faq-a"
              },
              "elements": []
@@ -2306,7 +2304,7 @@
              "widgetType": "heading",
              "isInner": false,
              "settings": {
-              "title": "What does it cost?",
+              "title": "How quickly is the GFE signed?",
               "header_size": "h3",
               "_css_classes": "mg-faq-q"
              },
@@ -2318,7 +2316,7 @@
              "widgetType": "text-editor",
              "isInner": false,
              "settings": {
-              "editor": "<p>$25 per completed exam. No monthly subscription, no setup fee and no medical director retainer.</p>",
+              "editor": "<p>Clinical review is typically completed within 24–48 hours after the patient finishes intake.</p>",
               "_css_classes": "mg-faq-a"
              },
              "elements": []
@@ -2340,7 +2338,7 @@
              "widgetType": "heading",
              "isInner": false,
              "settings": {
-              "title": "Do you sign a BAA?",
+              "title": "What does it cost?",
               "header_size": "h3",
               "_css_classes": "mg-faq-q"
              },
@@ -2352,7 +2350,7 @@
              "widgetType": "text-editor",
              "isInner": false,
              "settings": {
-              "editor": "<p>Yes. A Business Associate Agreement is signed at onboarding.</p>",
+              "editor": "<p>$25 per completed exam. No monthly subscription, no setup fee and no medical director retainer.</p>",
               "_css_classes": "mg-faq-a"
              },
              "elements": []
@@ -2374,7 +2372,7 @@
              "widgetType": "heading",
              "isInner": false,
              "settings": {
-              "title": "Which states do you serve?",
+              "title": "Do you sign a BAA?",
               "header_size": "h3",
               "_css_classes": "mg-faq-q"
              },
@@ -2382,6 +2380,40 @@
             },
             {
              "id": "f01b052",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "isInner": false,
+             "settings": {
+              "editor": "<p>Yes. A Business Associate Agreement is signed at onboarding.</p>",
+              "_css_classes": "mg-faq-a"
+             },
+             "elements": []
+            }
+           ]
+          },
+          {
+           "id": "60dd2d7",
+           "elType": "container",
+           "isInner": true,
+           "settings": {
+            "content_width": "full",
+            "css_classes": "mg-faq"
+           },
+           "elements": [
+            {
+             "id": "c149357",
+             "elType": "widget",
+             "widgetType": "heading",
+             "isInner": false,
+             "settings": {
+              "title": "Which states do you serve?",
+              "header_size": "h3",
+              "_css_classes": "mg-faq-q"
+             },
+             "elements": []
+            },
+            {
+             "id": "11eb108",
              "elType": "widget",
              "widgetType": "text-editor",
              "isInner": false,
@@ -2402,7 +2434,7 @@
    ]
   },
   {
-   "id": "6e5f698",
+   "id": "e5367d1",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -2411,7 +2443,7 @@
    },
    "elements": [
     {
-     "id": "b2737f5",
+     "id": "77bda65",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -2421,7 +2453,7 @@
      },
      "elements": [
       {
-       "id": "6bd9199",
+       "id": "33ac19c",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -2430,7 +2462,7 @@
        },
        "elements": [
         {
-         "id": "17a38e1",
+         "id": "6bd9199",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -2439,7 +2471,7 @@
          },
          "elements": [
           {
-           "id": "c6b12e1",
+           "id": "17a38e1",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -2450,7 +2482,7 @@
            "elements": []
           },
           {
-           "id": "4469f17",
+           "id": "5f3c564",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -2460,7 +2492,7 @@
            "elements": []
           },
           {
-           "id": "c5ca57c",
+           "id": "c230aa3",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -2473,7 +2505,7 @@
          ]
         },
         {
-         "id": "c230aa3",
+         "id": "6e5f698",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -2482,7 +2514,7 @@
          },
          "elements": [
           {
-           "id": "5f3c564",
+           "id": "b2737f5",
            "elType": "widget",
            "widgetType": "html",
            "isInner": false,
@@ -2500,7 +2532,7 @@
    ]
   },
   {
-   "id": "9bcdf15",
+   "id": "fe32c13",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -2509,7 +2541,7 @@
    },
    "elements": [
     {
-     "id": "d3cad75",
+     "id": "84be395",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -2518,7 +2550,7 @@
      },
      "elements": [
       {
-       "id": "18993dc",
+       "id": "9bcdf15",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -2527,7 +2559,7 @@
        },
        "elements": [
         {
-         "id": "ee69591",
+         "id": "037eb27",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -2536,7 +2568,7 @@
          },
          "elements": [
           {
-           "id": "33ac19c",
+           "id": "ee69591",
            "elType": "widget",
            "widgetType": "html",
            "isInner": false,
@@ -2547,7 +2579,7 @@
            "elements": []
           },
           {
-           "id": "77bda65",
+           "id": "b882760",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -2557,46 +2589,13 @@
            "elements": []
           },
           {
-           "id": "e5367d1",
+           "id": "5b2e23c",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
            "settings": {
             "editor": "<p><a class=\"mg-ic mg-ic--mail\" href=\"mailto:info@medicalgfe.com\">info@medicalgfe.com</a></p><p><a class=\"mg-ic mg-ic--phone\" href=\"tel:+15104225558\">+1 (510) 422-5558</a></p>",
             "_css_classes": "mg-contact mg-contact--stack"
-           },
-           "elements": []
-          }
-         ]
-        },
-        {
-         "id": "037eb27",
-         "elType": "container",
-         "isInner": true,
-         "settings": {
-          "content_width": "full",
-          "css_classes": "mg-fcol"
-         },
-         "elements": [
-          {
-           "id": "b882760",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Product",
-            "header_size": "h4"
-           },
-           "elements": []
-          },
-          {
-           "id": "5b2e23c",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<ul><li><a href=\"#how\">How it works</a></li><li><a href=\"#pricing\">Pricing</a></li><li><a href=\"#product\">Clinic portal</a></li><li><a href=\"#demo\">For groups</a></li></ul>",
-            "_css_classes": "mg-links"
            },
            "elements": []
           }
@@ -2617,7 +2616,7 @@
            "widgetType": "heading",
            "isInner": false,
            "settings": {
-            "title": "Treatments",
+            "title": "Product",
             "header_size": "h4"
            },
            "elements": []
@@ -2628,7 +2627,7 @@
            "widgetType": "text-editor",
            "isInner": false,
            "settings": {
-            "editor": "<ul><li><a href=\"#treatments\">Injectables</a></li><li><a href=\"#treatments\">IV therapy</a></li><li><a href=\"#treatments\">GLP-1</a></li><li><a href=\"#treatments\">Laser &amp; med spa</a></li></ul>",
+            "editor": "<ul><li><a href=\"/#how\">How it works</a></li><li><a href=\"/#pricing\">Pricing</a></li><li><a href=\"/#product\">Clinic portal</a></li><li><a href=\"#demo\">For groups</a></li></ul>",
             "_css_classes": "mg-links"
            },
            "elements": []
@@ -2650,7 +2649,7 @@
            "widgetType": "heading",
            "isInner": false,
            "settings": {
-            "title": "Company",
+            "title": "Treatments",
             "header_size": "h4"
            },
            "elements": []
@@ -2661,7 +2660,7 @@
            "widgetType": "text-editor",
            "isInner": false,
            "settings": {
-            "editor": "<ul><li><a href=\"#\">About us</a></li><li><a href=\"#\">Clinical team</a></li><li><a href=\"#demo\">Contact</a></li><li><a href=\"#log-in\">Log in</a></li></ul>",
+            "editor": "<ul><li><a href=\"/injectables-gfe/\">Injectables</a></li><li><a href=\"/iv-therapy-gfe/\">IV therapy</a></li><li><a href=\"/glp-1-weight-loss-gfe/\">GLP-1</a></li><li><a href=\"/laser-med-spa-gfe/\">Laser &amp; med spa</a></li></ul>",
             "_css_classes": "mg-links"
            },
            "elements": []
@@ -2683,13 +2682,46 @@
            "widgetType": "heading",
            "isInner": false,
            "settings": {
-            "title": "Legal",
+            "title": "Company",
             "header_size": "h4"
            },
            "elements": []
           },
           {
            "id": "d3f12be",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<ul><li><a href=\"#\">About us</a></li><li><a href=\"#\">Clinical team</a></li><li><a href=\"#demo\">Contact</a></li><li><a href=\"#log-in\">Log in</a></li></ul>",
+            "_css_classes": "mg-links"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "d3cad75",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "css_classes": "mg-fcol"
+         },
+         "elements": [
+          {
+           "id": "18993dc",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "Legal",
+            "header_size": "h4"
+           },
+           "elements": []
+          },
+          {
+           "id": "d7a3d66",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -2704,7 +2736,7 @@
        ]
       },
       {
-       "id": "d7a3d66",
+       "id": "ed35b65",
        "elType": "widget",
        "widgetType": "text-editor",
        "isInner": false,

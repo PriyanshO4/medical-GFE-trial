@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'MGFE_VERSION', '1.2.0' );
+define( 'MGFE_VERSION', '1.3.0' );
 
 /**
  * Shared site facts, used by the schema markup.
@@ -70,13 +70,75 @@ add_action( 'wp_head', function () {
 	}
 }, 2 );
 
-/** Homepage <title>. */
+/**
+ * SEO data for a treatment page, stored as post meta "_mgfe_seo" (JSON) when the page is created.
+ * Keys: title, description, service, name, faqs [[question, answer], ...].
+ */
+function mgfe_page_seo() {
+	if ( ! is_page() || is_front_page() ) {
+		return null;
+	}
+	$raw = get_post_meta( get_queried_object_id(), '_mgfe_seo', true );
+	$seo = $raw ? json_decode( $raw, true ) : null;
+	return is_array( $seo ) ? $seo : null;
+}
+
+/** <title> for the homepage and treatment pages. */
 add_filter( 'pre_get_document_title', function ( $title ) {
 	if ( is_front_page() ) {
 		return 'Virtual Good Faith Exams for California Med Spas | $25 per Exam | MedicalGFE';
 	}
+	$seo = mgfe_page_seo();
+	if ( $seo && ! empty( $seo['title'] ) ) {
+		return $seo['title'];
+	}
 	return $title;
 } );
+
+/** Meta description, Open Graph and JSON-LD on treatment pages. */
+add_action( 'wp_head', function () {
+	$seo = mgfe_page_seo();
+	if ( ! $seo || defined( 'WPSEO_VERSION' ) || defined( 'RANK_MATH_VERSION' ) ) {
+		return;
+	}
+	$f    = mgfe_facts();
+	$home = home_url( '/' );
+	$url  = get_permalink();
+
+	printf( "<meta name=\"description\" content=\"%s\">\n", esc_attr( $seo['description'] ) );
+	printf( "<link rel=\"canonical\" href=\"%s\">\n", esc_url( $url ) );
+	printf( "<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"%s\">\n<meta property=\"og:description\" content=\"%s\">\n<meta property=\"og:url\" content=\"%s\">\n",
+		esc_attr( $seo['title'] ), esc_attr( $seo['description'] ), esc_url( $url ) );
+
+	$faq = array();
+	foreach ( (array) ( $seo['faqs'] ?? array() ) as $qa ) {
+		$faq[] = array( '@type' => 'Question', 'name' => $qa[0], 'acceptedAnswer' => array( '@type' => 'Answer', 'text' => $qa[1] ) );
+	}
+	$graph = array(
+		'@context' => 'https://schema.org',
+		'@graph'   => array(
+			array(
+				'@type'       => 'Service',
+				'name'        => $seo['service'],
+				'serviceType' => 'Telehealth Good Faith Examination',
+				'url'         => $url,
+				'provider'    => array( '@type' => 'Organization', '@id' => $home . '#organization', 'name' => $f['name'], 'url' => $home ),
+				'areaServed'  => array( '@type' => 'State', 'name' => $f['area'] ),
+				'offers'      => array( '@type' => 'Offer', 'price' => $f['price'], 'priceCurrency' => $f['currency'], 'description' => 'Per completed exam. No subscription or setup fee.' ),
+			),
+			array(
+				'@type'           => 'BreadcrumbList',
+				'itemListElement' => array(
+					array( '@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => $home ),
+					array( '@type' => 'ListItem', 'position' => 2, 'name' => 'Treatments', 'item' => $home . '#treatments' ),
+					array( '@type' => 'ListItem', 'position' => 3, 'name' => $seo['name'], 'item' => $url ),
+				),
+			),
+			array( '@type' => 'FAQPage', 'mainEntity' => $faq ),
+		),
+	);
+	echo '<script type="application/ld+json">' . wp_json_encode( $graph, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE ) . "</script>\n";
+}, 1 );
 
 /** Meta description, Open Graph and JSON-LD on the homepage. */
 add_action( 'wp_head', function () {

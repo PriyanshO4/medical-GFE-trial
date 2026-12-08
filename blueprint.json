@@ -34,6 +34,42 @@
 			}
 		},
 		{
+			"step": "mkdir",
+			"path": "/wordpress/wp-content/mgfe-pages"
+		},
+		{
+			"step": "writeFile",
+			"path": "/wordpress/wp-content/mgfe-pages/injectables-gfe.json",
+			"data": {
+				"resource": "url",
+				"url": "https://raw.githubusercontent.com/PriyanshO4/medical-GFE-trial/main/elementor/pages/injectables-gfe.json"
+			}
+		},
+		{
+			"step": "writeFile",
+			"path": "/wordpress/wp-content/mgfe-pages/iv-therapy-gfe.json",
+			"data": {
+				"resource": "url",
+				"url": "https://raw.githubusercontent.com/PriyanshO4/medical-GFE-trial/main/elementor/pages/iv-therapy-gfe.json"
+			}
+		},
+		{
+			"step": "writeFile",
+			"path": "/wordpress/wp-content/mgfe-pages/glp-1-weight-loss-gfe.json",
+			"data": {
+				"resource": "url",
+				"url": "https://raw.githubusercontent.com/PriyanshO4/medical-GFE-trial/main/elementor/pages/glp-1-weight-loss-gfe.json"
+			}
+		},
+		{
+			"step": "writeFile",
+			"path": "/wordpress/wp-content/mgfe-pages/laser-med-spa-gfe.json",
+			"data": {
+				"resource": "url",
+				"url": "https://raw.githubusercontent.com/PriyanshO4/medical-GFE-trial/main/elementor/pages/laser-med-spa-gfe.json"
+			}
+		},
+		{
 			"step": "setSiteOptions",
 			"options": {
 				"blogname": "MedicalGFE",
@@ -41,12 +77,13 @@
 				"elementor_disable_color_schemes": "yes",
 				"elementor_disable_typography_schemes": "yes",
 				"elementor_experiment-container": "active",
-				"elementor_onboarded": true
+				"elementor_onboarded": true,
+				"permalink_structure": "/%postname%/"
 			}
 		},
 		{
 			"step": "runPHP",
-			"code": "<?php\nrequire_once '/wordpress/wp-load.php';\ntry {\n\t$tpl = json_decode(file_get_contents('/wordpress/wp-content/mgfe-homepage.json'), true);\n\tif (!is_array($tpl) || empty($tpl['content'])) { throw new Exception('Template JSON missing or invalid'); }\n\t$id = wp_insert_post(array('post_title' => 'Home', 'post_type' => 'page', 'post_status' => 'publish', 'post_content' => ''), true);\n\tif (is_wp_error($id)) { throw new Exception($id->get_error_message()); }\n\tupdate_post_meta($id, '_wp_page_template', 'elementor_canvas');\n\tupdate_post_meta($id, '_elementor_edit_mode', 'builder');\n\tupdate_post_meta($id, '_elementor_template_type', 'wp-page');\n\tupdate_post_meta($id, '_elementor_version', '3.30.0');\n\tupdate_post_meta($id, '_elementor_data', wp_slash(wp_json_encode($tpl['content'])));\n\tupdate_option('show_on_front', 'page');\n\tupdate_option('page_on_front', $id);\n\techo 'Homepage created: ' . $id;\n} catch (Throwable $e) {\n\techo 'MGFE ERROR: ' . $e->getMessage() . ' in ' . $e->getFile() . ':' . $e->getLine();\n}\n"
+			"code": "<?php\nrequire_once '/wordpress/wp-load.php';\nfunction mgfe_make_page($file, $title, $slug, $seo = null) {\n\t$tpl = json_decode(file_get_contents($file), true);\n\tif (!is_array($tpl) || empty($tpl['content'])) { throw new Exception('Template missing or invalid: ' . $file); }\n\t$id = wp_insert_post(array('post_title' => $title, 'post_name' => $slug, 'post_type' => 'page', 'post_status' => 'publish', 'post_content' => ''), true);\n\tif (is_wp_error($id)) { throw new Exception($id->get_error_message()); }\n\tupdate_post_meta($id, '_wp_page_template', 'elementor_canvas');\n\tupdate_post_meta($id, '_elementor_edit_mode', 'builder');\n\tupdate_post_meta($id, '_elementor_template_type', 'wp-page');\n\tupdate_post_meta($id, '_elementor_version', '3.30.0');\n\tupdate_post_meta($id, '_elementor_data', wp_slash(wp_json_encode($tpl['content'])));\n\tif ($seo) { update_post_meta($id, '_mgfe_seo', wp_slash(wp_json_encode($seo))); }\n\treturn $id;\n}\ntry {\n\t$home = mgfe_make_page('/wordpress/wp-content/mgfe-homepage.json', 'Home', 'home');\n\tupdate_option('show_on_front', 'page');\n\tupdate_option('page_on_front', $home);\n\tforeach (glob('/wordpress/wp-content/mgfe-pages/*.json') as $file) {\n\t\t$tpl = json_decode(file_get_contents($file), true);\n\t\t$m = $tpl['mgfe'];\n\t\tmgfe_make_page($file, $tpl['title'], $m['slug'], $m);\n\t}\n\tflush_rewrite_rules();\n\techo 'Pages created';\n} catch (Throwable $e) {\n\techo 'MGFE ERROR: ' . $e->getMessage() . ' in ' . $e->getFile() . ':' . $e->getLine();\n}\n"
 		},
 		{
 			"step": "installTheme",

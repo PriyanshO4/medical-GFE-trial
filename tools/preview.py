@@ -54,7 +54,13 @@ def render(el):
 
 
 def main():
-    tpl = json.loads((ROOT / "elementor" / "homepage.json").read_text())
+    for src, out in [(ROOT / "elementor" / "homepage.json", "preview.html")] + [
+            (f, f"preview-{f.stem}.html") for f in sorted((ROOT / "elementor" / "pages").glob("*.json"))]:
+        render_file(src, out)
+
+
+def render_file(src, out_name):
+    tpl = json.loads(src.read_text())
     css = (ROOT / "theme" / "medicalgfe" / "assets" / "css" / "main.css").read_text()
     js = (ROOT / "theme" / "medicalgfe" / "assets" / "js" / "main.js").read_text()
     page = (
@@ -66,7 +72,7 @@ def main():
         + "".join(render(e) for e in tpl["content"])
         + f"<script>{js}</script></body></html>"
     )
-    out = ROOT / "dist" / "preview.html"
+    out = ROOT / "dist" / out_name
     out.write_text(page)
     print("Wrote", out)
 
