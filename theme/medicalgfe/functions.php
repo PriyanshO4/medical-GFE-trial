@@ -1,0 +1,140 @@
+<?php
+/**
+ * MedicalGFE child theme (parent: Hello Elementor).
+ *
+ * - Loads the parent theme, Inter font, design system CSS and interactive JS.
+ * - Adds homepage SEO: title, meta description, Open Graph and JSON-LD schema.
+ *
+ * Page content itself is built in Elementor (see /elementor/homepage.json).
+ */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+define( 'MGFE_VERSION', '1.0.0' );
+
+/**
+ * Shared site facts, used by the schema markup.
+ * Keep in sync with the homepage copy.
+ */
+function mgfe_facts() {
+	return array(
+		'name'        => 'MedicalGFE',
+		'description' => 'Virtual Good Faith Exams for California med spas and wellness clinics. $25 per completed exam, $0 monthly, no medical director retainer.',
+		'price'       => '25',
+		'currency'    => 'USD',
+		'area'        => 'California',
+		'faqs'        => array(
+			array( 'What is a Good Faith Exam?', 'A medical evaluation by a licensed clinician before a patient receives certain aesthetic, injectable or wellness treatments.' ),
+			array( 'Who performs the exams?', 'Independent California-licensed MDs, NPs and PAs, via secure telehealth.' ),
+			array( 'How quickly is the GFE signed?', 'Clinical review is typically completed within 24–48 hours after the patient finishes intake.' ),
+			array( 'What does it cost?', '$25 per completed exam. No monthly subscription, no setup fee and no medical director retainer.' ),
+			array( 'Do you sign a BAA?', 'Yes. A Business Associate Agreement is signed at onboarding.' ),
+			array( 'Which states do you serve?', 'California. Practices in other states should review their own state’s requirements.' ),
+		),
+	);
+}
+
+/** Styles and scripts. */
+add_action( 'wp_enqueue_scripts', function () {
+	$dir = get_stylesheet_directory_uri();
+
+	wp_enqueue_style( 'hello-elementor', get_template_directory_uri() . '/style.css', array(), null );
+	wp_enqueue_style( 'mgfe-inter', 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap', array(), null );
+	// Load after Elementor's own CSS so the design system wins.
+	$deps = array( 'hello-elementor' );
+	if ( wp_style_is( 'elementor-frontend', 'registered' ) ) {
+		$deps[] = 'elementor-frontend';
+	}
+	wp_enqueue_style( 'mgfe-main', $dir . '/assets/css/main.css', $deps, MGFE_VERSION );
+	wp_enqueue_script( 'mgfe-main', $dir . '/assets/js/main.js', array(), MGFE_VERSION, array( 'in_footer' => true, 'strategy' => 'defer' ) );
+}, 20 );
+
+/** Font preconnect for faster first paint. */
+add_filter( 'wp_resource_hints', function ( $urls, $relation ) {
+	if ( 'preconnect' === $relation ) {
+		$urls[] = 'https://fonts.googleapis.com';
+		$urls[] = array( 'href' => 'https://fonts.gstatic.com', 'crossorigin' );
+	}
+	return $urls;
+}, 10, 2 );
+
+/** Homepage <title>. */
+add_filter( 'pre_get_document_title', function ( $title ) {
+	if ( is_front_page() ) {
+		return 'Virtual Good Faith Exams for California Med Spas | $25 per Exam | MedicalGFE';
+	}
+	return $title;
+} );
+
+/** Meta description, Open Graph and JSON-LD on the homepage. */
+add_action( 'wp_head', function () {
+	if ( ! is_front_page() ) {
+		return;
+	}
+	// Skip if an SEO plugin already prints these.
+	if ( defined( 'WPSEO_VERSION' ) || defined( 'RANK_MATH_VERSION' ) ) {
+		return;
+	}
+
+	$f    = mgfe_facts();
+	$url  = home_url( '/' );
+	$desc = $f['description'];
+
+	printf( "<meta name=\"description\" content=\"%s\">\n", esc_attr( $desc ) );
+	printf( "<link rel=\"canonical\" href=\"%s\">\n", esc_url( $url ) );
+	printf( "<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:title\" content=\"%s\">\n<meta property=\"og:description\" content=\"%s\">\n<meta property=\"og:url\" content=\"%s\">\n",
+		esc_attr( 'MedicalGFE: Virtual Good Faith Exams for $25' ),
+		esc_attr( $desc ),
+		esc_url( $url )
+	);
+
+	$faq = array();
+	foreach ( $f['faqs'] as $qa ) {
+		$faq[] = array(
+			'@type'          => 'Question',
+			'name'           => $qa[0],
+			'acceptedAnswer' => array( '@type' => 'Answer', 'text' => $qa[1] ),
+		);
+	}
+
+	$graph = array(
+		'@context' => 'https://schema.org',
+		'@graph'   => array(
+			array(
+				'@type'       => 'Organization',
+				'@id'         => $url . '#organization',
+				'name'        => $f['name'],
+				'url'         => $url,
+				'description' => $desc,
+			),
+			array(
+				'@type'       => 'Service',
+				'name'        => 'Virtual Good Faith Exam (GFE)',
+				'serviceType' => 'Telehealth Good Faith Examination',
+				'provider'    => array( '@id' => $url . '#organization' ),
+				'areaServed'  => array( '@type' => 'State', 'name' => $f['area'] ),
+				'audience'    => array( '@type' => 'BusinessAudience', 'audienceType' => 'Med spas and wellness clinics' ),
+				'offers'      => array(
+					'@type'         => 'Offer',
+					'price'         => $f['price'],
+					'priceCurrency' => $f['currency'],
+					'description'   => 'Per completed exam. No subscription or setup fee.',
+				),
+			),
+			array(
+				'@type'      => 'FAQPage',
+				'mainEntity' => $faq,
+			),
+		),
+	);
+
+	echo '<script type="application/ld+json">' . wp_json_encode( $graph, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE ) . "</script>\n";
+}, 1 );
+
+/** Let Elementor use the theme's font and colors instead of its defaults. */
+add_action( 'after_switch_theme', function () {
+	update_option( 'elementor_disable_color_schemes', 'yes' );
+	update_option( 'elementor_disable_typography_schemes', 'yes' );
+} );

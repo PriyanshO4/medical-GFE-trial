@@ -1,0 +1,2404 @@
+{
+ "version": "0.4",
+ "title": "MedicalGFE Homepage",
+ "type": "page",
+ "page_settings": {
+  "template": "elementor_canvas"
+ },
+ "content": [
+  {
+   "id": "dfd35fb",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "_css_classes": "mg mg-topbar"
+   },
+   "elements": [
+    {
+     "id": "5b37cab",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "_css_classes": "mg-wrap"
+     },
+     "elements": [
+      {
+       "id": "2ec211a",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "isInner": false,
+       "settings": {
+        "editor": "<p>Serving California med spas &amp; wellness clinics · $25 per completed GFE, $0 monthly · <a href=\"#pricing\">See pricing</a></p>"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6bd383b",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "_css_classes": "mg mg-header"
+   },
+   "elements": [
+    {
+     "id": "a8b00e8",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "_css_classes": "mg-wrap"
+     },
+     "elements": [
+      {
+       "id": "dcc7dcc",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "MedicalGFE",
+        "header_size": "div",
+        "link": {
+         "url": "/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "_css_classes": "mg-logo"
+       },
+       "elements": []
+      },
+      {
+       "id": "59045a8",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "isInner": false,
+       "settings": {
+        "editor": "<p><a href=\"#product\">Product</a> <a href=\"#how\">How it works</a> <a href=\"#pricing\">Pricing</a> <a href=\"#treatments\">Treatments</a> <a href=\"#compliance\">Compliance</a> <a href=\"#faq\">FAQ</a></p>",
+        "_css_classes": "mg-nav"
+       },
+       "elements": []
+      },
+      {
+       "id": "68af4f2",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "_css_classes": "mg-actions"
+       },
+       "elements": [
+        {
+         "id": "677ef60",
+         "elType": "widget",
+         "widgetType": "button",
+         "isInner": false,
+         "settings": {
+          "text": "Log in",
+          "size": "sm",
+          "link": {
+           "url": "#log-in",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "_css_classes": "mg-btn mg-btn--ghost mg-btn--sm"
+         },
+         "elements": []
+        },
+        {
+         "id": "ad736e9",
+         "elType": "widget",
+         "widgetType": "button",
+         "isInner": false,
+         "settings": {
+          "text": "Book a demo",
+          "size": "sm",
+          "link": {
+           "url": "#demo",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "_css_classes": "mg-btn mg-btn--secondary mg-btn--sm"
+         },
+         "elements": []
+        },
+        {
+         "id": "731c72e",
+         "elType": "widget",
+         "widgetType": "button",
+         "isInner": false,
+         "settings": {
+          "text": "Get started",
+          "size": "sm",
+          "link": {
+           "url": "#get-started",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "_css_classes": "mg-btn mg-btn--primary mg-btn--sm"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "55592b8",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "_css_classes": "mg mg-hero"
+   },
+   "elements": [
+    {
+     "id": "c09a0b2",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "_css_classes": "mg-wrap"
+     },
+     "elements": [
+      {
+       "id": "8a1c6eb",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "_css_classes": "mg-row"
+       },
+       "elements": [
+        {
+         "id": "1554e2d",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-col"
+         },
+         "elements": [
+          {
+           "id": "30d6e5e",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>Virtual Good Faith Exams · California</p>",
+            "_css_classes": "mg-chip"
+           },
+           "elements": []
+          },
+          {
+           "id": "05416d8",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "Virtual Good Faith Exams for California med spas. $25 per exam, no retainer.",
+            "header_size": "h1"
+           },
+           "elements": []
+          },
+          {
+           "id": "ce60237",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>Start a GFE from your clinic portal. A California-licensed MD, NP or PA completes the telehealth exam, and the signed record is saved to your account.</p>",
+            "_css_classes": "mg-lead"
+           },
+           "elements": []
+          },
+          {
+           "id": "8ccdd25",
+           "elType": "container",
+           "isInner": true,
+           "settings": {
+            "content_width": "full",
+            "_css_classes": "mg-actions"
+           },
+           "elements": [
+            {
+             "id": "6f33597",
+             "elType": "widget",
+             "widgetType": "button",
+             "isInner": false,
+             "settings": {
+              "text": "Get started, $0 monthly",
+              "size": "sm",
+              "link": {
+               "url": "#get-started",
+               "is_external": "",
+               "nofollow": "",
+               "custom_attributes": ""
+              },
+              "_css_classes": "mg-btn mg-btn--primary"
+             },
+             "elements": []
+            },
+            {
+             "id": "bd48bb5",
+             "elType": "widget",
+             "widgetType": "button",
+             "isInner": false,
+             "settings": {
+              "text": "Book a 15-min demo",
+              "size": "sm",
+              "link": {
+               "url": "#demo",
+               "is_external": "",
+               "nofollow": "",
+               "custom_attributes": ""
+              },
+              "_css_classes": "mg-btn mg-btn--secondary"
+             },
+             "elements": []
+            }
+           ]
+          },
+          {
+           "id": "8add62c",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<ul><li>No subscription or setup fee</li><li>BAA signed at onboarding</li><li>CA-licensed MDs, NPs &amp; PAs</li></ul>",
+            "_css_classes": "mg-checks mg-checks--inline"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "506ee74",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-col mg-col--wide"
+         },
+         "elements": [
+          {
+           "id": "f2e181e",
+           "elType": "widget",
+           "widgetType": "html",
+           "isInner": false,
+           "settings": {
+            "html": "<div class=\"mg-portal\" role=\"img\" aria-label=\"Sample MedicalGFE clinic portal showing GFE requests and their status\">\n<div class=\"mg-portal__frame\" aria-hidden=\"true\">\n<div class=\"mg-portal__side\"><strong>MedicalGFE</strong><span class=\"is-active\">GFE requests</span><span>Patients</span><span>Locations</span><span>Billing</span><span>Settings</span></div>\n<div class=\"mg-portal__main\">\n<div class=\"mg-portal__bar\">GFE requests <span>+ New GFE</span></div>\n<table><thead><tr><th>Patient</th><th>Treatment</th><th>Status</th></tr></thead><tbody>\n<tr><td>Patient A</td><td>Botox</td><td><span class=\"mg-pill mg-pill--signed\">Signed</span></td></tr>\n<tr><td>Patient B</td><td>GLP-1</td><td><span class=\"mg-pill mg-pill--review\">In review</span></td></tr>\n<tr><td>Patient C</td><td>IV therapy</td><td><span class=\"mg-pill mg-pill--intake\">Intake sent</span></td></tr>\n<tr><td>Patient D</td><td>Dermal filler</td><td><span class=\"mg-pill mg-pill--signed\">Signed</span></td></tr>\n<tr><td>Patient E</td><td>Laser</td><td><span class=\"mg-pill mg-pill--review\">In review</span></td></tr>\n</tbody></table></div></div>\n<div class=\"mg-portal__toast\" aria-hidden=\"true\"><strong>GFE signed</strong>Patient A · Botox · Signed by licensed clinician · PDF in portal</div>\n</div>"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "04ebc77",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "_css_classes": "mg mg-facts"
+   },
+   "elements": [
+    {
+     "id": "047dbb6",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "_css_classes": "mg-wrap"
+     },
+     "elements": [
+      {
+       "id": "e226c40",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "_css_classes": "mg-grid"
+       },
+       "elements": [
+        {
+         "id": "bd5e4f3",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-fact"
+         },
+         "elements": [
+          {
+           "id": "35ec135",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "$25",
+            "header_size": "div",
+            "_css_classes": "mg-fact-big"
+           },
+           "elements": []
+          },
+          {
+           "id": "829d6db",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>per completed exam</p>"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "1b89090",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-fact"
+         },
+         "elements": [
+          {
+           "id": "fa253f2",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "$0",
+            "header_size": "div",
+            "_css_classes": "mg-fact-big"
+           },
+           "elements": []
+          },
+          {
+           "id": "406a2de",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>monthly subscription</p>"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "675b06c",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-fact"
+         },
+         "elements": [
+          {
+           "id": "51b16c1",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "24–48 hrs",
+            "header_size": "div",
+            "_css_classes": "mg-fact-big"
+           },
+           "elements": []
+          },
+          {
+           "id": "0ea151f",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>clinical review after intake</p>"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "6145c87",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-fact"
+         },
+         "elements": [
+          {
+           "id": "aa31734",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "MD · NP · PA",
+            "header_size": "div",
+            "_css_classes": "mg-fact-big"
+           },
+           "elements": []
+          },
+          {
+           "id": "5432df4",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>California-licensed clinicians</p>"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fba67ef",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "_css_classes": "mg mg-why"
+   },
+   "elements": [
+    {
+     "id": "3851da6",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "_css_classes": "mg-wrap"
+     },
+     "elements": [
+      {
+       "id": "0224529",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "_css_classes": "mg-intro"
+       },
+       "elements": [
+        {
+         "id": "b1fe232",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Why clinics switch</p>",
+          "_css_classes": "mg-eyebrow"
+         },
+         "elements": []
+        },
+        {
+         "id": "4a0cc1e",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Stop chasing providers to clear patients for treatment",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "1c1ab1e",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>The GFE is the first record a state board asks for. MedicalGFE makes it a routine step instead of a scheduling problem.</p>"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "c83467b",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "_css_classes": "mg-grid mg-grid--3"
+       },
+       "elements": [
+        {
+         "id": "63aff37",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-card"
+         },
+         "elements": [
+          {
+           "id": "6f84df7",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>Provider availability</p>",
+            "_css_classes": "mg-problem"
+           },
+           "elements": []
+          },
+          {
+           "id": "d79cae8",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "Clinicians on demand, not on retainer",
+            "header_size": "h3"
+           },
+           "elements": []
+          },
+          {
+           "id": "e7b4635",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>Licensed clinicians complete exams through the platform, so you are not tied to one provider’s schedule.</p>"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "be6610d",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-card"
+         },
+         "elements": [
+          {
+           "id": "3849dd0",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>Treatment delays</p>",
+            "_css_classes": "mg-problem"
+           },
+           "elements": []
+          },
+          {
+           "id": "0e4e196",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "Clear patients without the back-and-forth",
+            "header_size": "h3"
+           },
+           "elements": []
+          },
+          {
+           "id": "eef66c5",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>Send an intake link the moment a patient books, and track it until it is signed.</p>"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "d8b7c0e",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-card"
+         },
+         "elements": [
+          {
+           "id": "93b50a9",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>Scattered documentation</p>",
+            "_css_classes": "mg-problem"
+           },
+           "elements": []
+          },
+          {
+           "id": "5478f15",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "Every signed GFE in one place",
+            "header_size": "h3"
+           },
+           "elements": []
+          },
+          {
+           "id": "155c0f6",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>Records are stored by patient and location, ready when you need them.</p>"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1276150",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "_css_classes": "mg mg-how mg-bg-soft"
+   },
+   "elements": [
+    {
+     "id": "fbf755e",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "_css_classes": "mg-wrap",
+      "_element_id": "how"
+     },
+     "elements": [
+      {
+       "id": "cbeed97",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "_css_classes": "mg-intro mg-intro--center"
+       },
+       "elements": [
+        {
+         "id": "c58e282",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>How it works</p>",
+          "_css_classes": "mg-eyebrow"
+         },
+         "elements": []
+        },
+        {
+         "id": "1e94288",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "From request to signed GFE in four steps",
+          "header_size": "h2"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "f959bde",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "_css_classes": "mg-grid"
+       },
+       "elements": [
+        {
+         "id": "1543675",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-card"
+         },
+         "elements": [
+          {
+           "id": "d84d8c0",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>1</p>",
+            "_css_classes": "mg-step"
+           },
+           "elements": []
+          },
+          {
+           "id": "e60cfcc",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "Start a GFE",
+            "header_size": "h3"
+           },
+           "elements": []
+          },
+          {
+           "id": "b17091c",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>Choose the patient and requested treatment in your portal.</p>"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "f79256b",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-card"
+         },
+         "elements": [
+          {
+           "id": "5e745bd",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>2</p>",
+            "_css_classes": "mg-step"
+           },
+           "elements": []
+          },
+          {
+           "id": "dc72f20",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "Patient intake",
+            "header_size": "h3"
+           },
+           "elements": []
+          },
+          {
+           "id": "6a3c28c",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>The patient completes a secure intake on their phone.</p>"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "07cd301",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-card"
+         },
+         "elements": [
+          {
+           "id": "003c7f2",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>3</p>",
+            "_css_classes": "mg-step"
+           },
+           "elements": []
+          },
+          {
+           "id": "e9313b6",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "Telehealth evaluation",
+            "header_size": "h3"
+           },
+           "elements": []
+          },
+          {
+           "id": "e891589",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>A California-licensed MD, NP or PA evaluates the patient.</p>"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "eb15ec5",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-card"
+         },
+         "elements": [
+          {
+           "id": "762e103",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>4</p>",
+            "_css_classes": "mg-step"
+           },
+           "elements": []
+          },
+          {
+           "id": "3b1d094",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "Signed GFE report",
+            "header_size": "h3"
+           },
+           "elements": []
+          },
+          {
+           "id": "47f9ae7",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>The signed record syncs to your portal, typically 24–48 hours after intake.</p>"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0137cc6",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "_css_classes": "mg mg-product"
+   },
+   "elements": [
+    {
+     "id": "8902224",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "_css_classes": "mg-wrap",
+      "_element_id": "product"
+     },
+     "elements": [
+      {
+       "id": "01606da",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "_css_classes": "mg-intro"
+       },
+       "elements": [
+        {
+         "id": "e7777b2",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>The platform</p>",
+          "_css_classes": "mg-eyebrow"
+         },
+         "elements": []
+        },
+        {
+         "id": "13dc309",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Built for your front desk, your patients and your auditors",
+          "header_size": "h2"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "e09799a",
+       "elType": "widget",
+       "widgetType": "html",
+       "isInner": false,
+       "settings": {
+        "html": "<div class=\"mg-tour\" data-mg-tabs>\n<div class=\"mg-tour__tabs\" role=\"tablist\" aria-label=\"Product views\">\n<button type=\"button\" role=\"tab\" id=\"mg-tab-portal\" aria-controls=\"mg-panel-portal\" aria-selected=\"true\" class=\"mg-tour__tab\">Clinic portal</button>\n<button type=\"button\" role=\"tab\" id=\"mg-tab-intake\" aria-controls=\"mg-panel-intake\" aria-selected=\"false\" class=\"mg-tour__tab\">Patient intake</button>\n<button type=\"button\" role=\"tab\" id=\"mg-tab-record\" aria-controls=\"mg-panel-record\" aria-selected=\"false\" class=\"mg-tour__tab\">Signed GFE record</button>\n</div>\n<div class=\"mg-tour__panel\" role=\"tabpanel\" id=\"mg-panel-portal\" aria-labelledby=\"mg-tab-portal\">\n<div class=\"mg-tour__copy\"><h3>Request a GFE in seconds</h3><p>Your staff picks the patient and treatment, and the rest is handled.</p>\n<div class=\"mg-checks\"><ul><li>Live status for every request</li><li>Filter by location, treatment or status</li><li>Signed records stored with each patient</li></ul></div></div>\n<div class=\"mg-tour__visual\"><div class=\"mg-mock-form\" aria-hidden=\"true\"><strong>New GFE request</strong><div class=\"mg-mock-field\">Patient: search or add</div><div class=\"mg-mock-field\">Treatment: Botox / Dysport</div><div class=\"mg-mock-field\">Location: Main clinic</div><div class=\"mg-mock-btn\">Send intake link</div></div></div>\n</div>\n<div class=\"mg-tour__panel\" role=\"tabpanel\" id=\"mg-panel-intake\" aria-labelledby=\"mg-tab-intake\" hidden>\n<div class=\"mg-tour__copy\"><h3>A mobile intake patients actually finish</h3><p>Patients receive a secure link and complete their history from their phone.</p>\n<div class=\"mg-checks\"><ul><li>No app download required</li><li>Encrypted from start to finish</li><li>Telehealth visit scheduled from the intake</li></ul></div></div>\n<div class=\"mg-tour__visual\"><div class=\"mg-phone\" aria-hidden=\"true\"><small>Step 2 of 4</small><div class=\"mg-phone__bar\"><i></i></div><strong>Medical history</strong><span>Are you currently taking any medications?</span><div class=\"mg-phone__opt is-on\">Yes</div><div class=\"mg-phone__opt\">No</div><div class=\"mg-mock-btn\">Continue</div></div></div>\n</div>\n<div class=\"mg-tour__panel\" role=\"tabpanel\" id=\"mg-panel-record\" aria-labelledby=\"mg-tab-record\" hidden>\n<div class=\"mg-tour__copy\"><h3>Documentation you can hand to an auditor</h3><p>Each exam produces a signed, patient-specific record in your portal.</p>\n<div class=\"mg-checks\"><ul><li>Clinician name, credential and signature</li><li>Treatment-specific determination</li><li>Downloadable PDF for your files</li></ul></div></div>\n<div class=\"mg-tour__visual\"><div class=\"mg-doc\" aria-hidden=\"true\"><header>Good Faith Examination <b>SIGNED</b></header><hr><span>Patient: Patient A</span><span>Requested treatment: Neurotoxin</span><span>Clinical assessment: [summary]</span><span>Determination: [cleared / not cleared]</span><hr><span>Clinician: [Name, credential, CA license #]</span><span>Date &amp; signature: [timestamp]</span></div></div>\n</div>\n</div>"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "774a1e6",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "_css_classes": "mg mg-treatments mg-bg-soft"
+   },
+   "elements": [
+    {
+     "id": "19e739d",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "_css_classes": "mg-wrap",
+      "_element_id": "treatments"
+     },
+     "elements": [
+      {
+       "id": "4551188",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "GFEs for the treatments you offer",
+        "header_size": "h2"
+       },
+       "elements": []
+      },
+      {
+       "id": "8e7e832",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "_css_classes": "mg-grid"
+       },
+       "elements": [
+        {
+         "id": "4038eb2",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-card"
+         },
+         "elements": [
+          {
+           "id": "4251629",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "Injectables",
+            "header_size": "h3"
+           },
+           "elements": []
+          },
+          {
+           "id": "3c90a13",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>Botox, Dysport, Xeomin and dermal fillers.</p>"
+           },
+           "elements": []
+          },
+          {
+           "id": "1776db8",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p><a href=\"#demo\">Learn more →</a></p>",
+            "_css_classes": "mg-more"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "4f5ec9d",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-card"
+         },
+         "elements": [
+          {
+           "id": "0d882cc",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "IV therapy",
+            "header_size": "h3"
+           },
+           "elements": []
+          },
+          {
+           "id": "bbbee60",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>Hydration, vitamin and wellness infusions.</p>"
+           },
+           "elements": []
+          },
+          {
+           "id": "e630206",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p><a href=\"#demo\">Learn more →</a></p>",
+            "_css_classes": "mg-more"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "e3d2323",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-card"
+         },
+         "elements": [
+          {
+           "id": "e322375",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "GLP-1 weight management",
+            "header_size": "h3"
+           },
+           "elements": []
+          },
+          {
+           "id": "baf1b15",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>Semaglutide and tirzepatide programs.</p>"
+           },
+           "elements": []
+          },
+          {
+           "id": "221eb0c",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p><a href=\"#demo\">Learn more →</a></p>",
+            "_css_classes": "mg-more"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "59d340e",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-card"
+         },
+         "elements": [
+          {
+           "id": "e06ddeb",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "Laser &amp; med spa",
+            "header_size": "h3"
+           },
+           "elements": []
+          },
+          {
+           "id": "4fd6ed7",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>Laser, peels and energy-based treatments.</p>"
+           },
+           "elements": []
+          },
+          {
+           "id": "9f83716",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p><a href=\"#demo\">Learn more →</a></p>",
+            "_css_classes": "mg-more"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4036fc9",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "_css_classes": "mg mg-pricing"
+   },
+   "elements": [
+    {
+     "id": "bda8042",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "_css_classes": "mg-wrap",
+      "_element_id": "pricing"
+     },
+     "elements": [
+      {
+       "id": "ee73836",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "_css_classes": "mg-intro mg-intro--center"
+       },
+       "elements": [
+        {
+         "id": "2813b69",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Pricing</p>",
+          "_css_classes": "mg-eyebrow"
+         },
+         "elements": []
+        },
+        {
+         "id": "561363c",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "One simple price. Pay only for completed exams.",
+          "header_size": "h2"
+         },
+         "elements": []
+        },
+        {
+         "id": "03fe571",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>No subscription, no setup fee, no medical director retainer.</p>"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "ada029d",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "_css_classes": "mg-row"
+       },
+       "elements": [
+        {
+         "id": "b1054f6",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-col mg-pricecard"
+         },
+         "elements": [
+          {
+           "id": "c3503a7",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>Per exam</p>"
+           },
+           "elements": []
+          },
+          {
+           "id": "29abf6a",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "$25",
+            "header_size": "div",
+            "_css_classes": "mg-price"
+           },
+           "elements": []
+          },
+          {
+           "id": "511e450",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>per completed GFE</p>"
+           },
+           "elements": []
+          },
+          {
+           "id": "687ef8f",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<ul><li>Licensed clinician exam via telehealth</li><li>Secure patient intake</li><li>Signed GFE record in your portal</li><li>BAA signed at onboarding</li><li>No monthly or setup fees</li></ul>",
+            "_css_classes": "mg-checks"
+           },
+           "elements": []
+          },
+          {
+           "id": "24b4f75",
+           "elType": "widget",
+           "widgetType": "button",
+           "isInner": false,
+           "settings": {
+            "text": "Get started",
+            "size": "sm",
+            "link": {
+             "url": "#get-started",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "_css_classes": "mg-btn mg-btn--primary mg-btn--block"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "a6584b5",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-col mg-col--wide"
+         },
+         "elements": [
+          {
+           "id": "ee998da",
+           "elType": "widget",
+           "widgetType": "html",
+           "isInner": false,
+           "settings": {
+            "html": "<div class=\"mg-calc\" data-mg-calc data-price=\"25\">\n<h3>Estimate your monthly cost</h3>\n<span class=\"mg-calc__label\" id=\"mg-calc-label\">GFEs per month</span>\n<div class=\"mg-calc__opts\" role=\"group\" aria-labelledby=\"mg-calc-label\">\n<button type=\"button\" class=\"mg-calc__opt\" data-volume=\"10\" aria-pressed=\"false\">10</button>\n<button type=\"button\" class=\"mg-calc__opt\" data-volume=\"25\" aria-pressed=\"false\">25</button>\n<button type=\"button\" class=\"mg-calc__opt\" data-volume=\"50\" aria-pressed=\"true\">50</button>\n<button type=\"button\" class=\"mg-calc__opt\" data-volume=\"100\" aria-pressed=\"false\">100</button>\n<button type=\"button\" class=\"mg-calc__opt\" data-volume=\"200\" aria-pressed=\"false\">200</button>\n</div>\n<div class=\"mg-calc__result\" aria-live=\"polite\">\n<div><div class=\"mg-calc__label\">Estimated monthly total</div><div class=\"mg-calc__total\" data-mg-total>$1,250</div></div>\n<div class=\"mg-calc__meta\"><span data-mg-count>50 GFEs × $25</span><br>Subscription: $0 · Setup: $0</div>\n</div>\n<span class=\"mg-calc__note\">Billed per completed exam. Estimate only.</span>\n</div>"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9728f7a",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "_css_classes": "mg mg-compliance mg-bg-dark"
+   },
+   "elements": [
+    {
+     "id": "cd7dba2",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "_css_classes": "mg-wrap",
+      "_element_id": "compliance"
+     },
+     "elements": [
+      {
+       "id": "aa27ac4",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "_css_classes": "mg-row"
+       },
+       "elements": [
+        {
+         "id": "a423150",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-col"
+         },
+         "elements": [
+          {
+           "id": "a9a4ac8",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>Compliance &amp; security</p>",
+            "_css_classes": "mg-eyebrow"
+           },
+           "elements": []
+          },
+          {
+           "id": "a29bda1",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "Designed around California telehealth rules",
+            "header_size": "h2"
+           },
+           "elements": []
+          },
+          {
+           "id": "81d8b36",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>Every exam is performed by an independent California-licensed clinician and documented in a signed, patient-specific record.</p>"
+           },
+           "elements": []
+          },
+          {
+           "id": "6c8dbdf",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p><a href=\"https://www.mbc.ca.gov/\" target=\"_blank\" rel=\"noopener\">Medical Board of California →</a></p>"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "5fd9fa1",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-col mg-col--wide mg-grid mg-grid--2"
+         },
+         "elements": [
+          {
+           "id": "56ba8b3",
+           "elType": "container",
+           "isInner": true,
+           "settings": {
+            "content_width": "full",
+            "_css_classes": "mg-card mg-card--tight"
+           },
+           "elements": [
+            {
+             "id": "a0fe110",
+             "elType": "widget",
+             "widgetType": "heading",
+             "isInner": false,
+             "settings": {
+              "title": "BAA at onboarding",
+              "header_size": "h3"
+             },
+             "elements": []
+            },
+            {
+             "id": "567d0af",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "isInner": false,
+             "settings": {
+              "editor": "<p>A Business Associate Agreement is signed before your first exam.</p>"
+             },
+             "elements": []
+            }
+           ]
+          },
+          {
+           "id": "21887f6",
+           "elType": "container",
+           "isInner": true,
+           "settings": {
+            "content_width": "full",
+            "_css_classes": "mg-card mg-card--tight"
+           },
+           "elements": [
+            {
+             "id": "be6a217",
+             "elType": "widget",
+             "widgetType": "heading",
+             "isInner": false,
+             "settings": {
+              "title": "HIPAA-aligned workflows",
+              "header_size": "h3"
+             },
+             "elements": []
+            },
+            {
+             "id": "55c5ad3",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "isInner": false,
+             "settings": {
+              "editor": "<p>Encrypted intake, records and messaging.</p>"
+             },
+             "elements": []
+            }
+           ]
+          },
+          {
+           "id": "c53866e",
+           "elType": "container",
+           "isInner": true,
+           "settings": {
+            "content_width": "full",
+            "_css_classes": "mg-card mg-card--tight"
+           },
+           "elements": [
+            {
+             "id": "e2d6ae0",
+             "elType": "widget",
+             "widgetType": "heading",
+             "isInner": false,
+             "settings": {
+              "title": "Licensed clinicians",
+              "header_size": "h3"
+             },
+             "elements": []
+            },
+            {
+             "id": "3cf105a",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "isInner": false,
+             "settings": {
+              "editor": "<p>Independent California-licensed MDs, NPs and PAs.</p>"
+             },
+             "elements": []
+            }
+           ]
+          },
+          {
+           "id": "c392018",
+           "elType": "container",
+           "isInner": true,
+           "settings": {
+            "content_width": "full",
+            "_css_classes": "mg-card mg-card--tight"
+           },
+           "elements": [
+            {
+             "id": "b8bd2b6",
+             "elType": "widget",
+             "widgetType": "heading",
+             "isInner": false,
+             "settings": {
+              "title": "Telehealth requirements",
+              "header_size": "h3"
+             },
+             "elements": []
+            },
+            {
+             "id": "e81c9e6",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "isInner": false,
+             "settings": {
+              "editor": "<p>Aligned with Cal. Bus. &amp; Prof. Code §§ 2242 and 2290.5.</p>"
+             },
+             "elements": []
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "443c95c",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "_css_classes": "mg mg-groups"
+   },
+   "elements": [
+    {
+     "id": "b29652d",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "_css_classes": "mg-wrap"
+     },
+     "elements": [
+      {
+       "id": "389530a",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "_css_classes": "mg-row"
+       },
+       "elements": [
+        {
+         "id": "c38ce2e",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-col"
+         },
+         "elements": [
+          {
+           "id": "5793281",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>Multi-location groups</p>",
+            "_css_classes": "mg-eyebrow"
+           },
+           "elements": []
+          },
+          {
+           "id": "8ff8f59",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "Run every location from one account",
+            "header_size": "h2"
+           },
+           "elements": []
+          },
+          {
+           "id": "61f1f46",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>Role-based access, standardized protocols, and centralized billing and reporting across all your clinics.</p>"
+           },
+           "elements": []
+          },
+          {
+           "id": "722fd2d",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p><a href=\"#demo\">Talk to us about groups →</a></p>"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "4edc6f6",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-col mg-col--wide mg-grid mg-grid--2"
+         },
+         "elements": [
+          {
+           "id": "ed547cd",
+           "elType": "container",
+           "isInner": true,
+           "settings": {
+            "content_width": "full",
+            "_css_classes": "mg-card mg-card--tight"
+           },
+           "elements": [
+            {
+             "id": "ecf88d4",
+             "elType": "widget",
+             "widgetType": "heading",
+             "isInner": false,
+             "settings": {
+              "title": "Role-based access",
+              "header_size": "h3"
+             },
+             "elements": []
+            },
+            {
+             "id": "d6623ad",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "isInner": false,
+             "settings": {
+              "editor": "<p>Front desk, managers and owners</p>"
+             },
+             "elements": []
+            }
+           ]
+          },
+          {
+           "id": "7d77691",
+           "elType": "container",
+           "isInner": true,
+           "settings": {
+            "content_width": "full",
+            "_css_classes": "mg-card mg-card--tight"
+           },
+           "elements": [
+            {
+             "id": "9ff06fc",
+             "elType": "widget",
+             "widgetType": "heading",
+             "isInner": false,
+             "settings": {
+              "title": "Standard protocols",
+              "header_size": "h3"
+             },
+             "elements": []
+            },
+            {
+             "id": "80ffe6c",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "isInner": false,
+             "settings": {
+              "editor": "<p>Same process at every clinic</p>"
+             },
+             "elements": []
+            }
+           ]
+          },
+          {
+           "id": "1d322fe",
+           "elType": "container",
+           "isInner": true,
+           "settings": {
+            "content_width": "full",
+            "_css_classes": "mg-card mg-card--tight"
+           },
+           "elements": [
+            {
+             "id": "4e6962f",
+             "elType": "widget",
+             "widgetType": "heading",
+             "isInner": false,
+             "settings": {
+              "title": "Centralized billing",
+              "header_size": "h3"
+             },
+             "elements": []
+            },
+            {
+             "id": "0f24f8d",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "isInner": false,
+             "settings": {
+              "editor": "<p>One invoice for all locations</p>"
+             },
+             "elements": []
+            }
+           ]
+          },
+          {
+           "id": "8e4ceb8",
+           "elType": "container",
+           "isInner": true,
+           "settings": {
+            "content_width": "full",
+            "_css_classes": "mg-card mg-card--tight"
+           },
+           "elements": [
+            {
+             "id": "6c84e55",
+             "elType": "widget",
+             "widgetType": "heading",
+             "isInner": false,
+             "settings": {
+              "title": "Reporting",
+              "header_size": "h3"
+             },
+             "elements": []
+            },
+            {
+             "id": "590919e",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "isInner": false,
+             "settings": {
+              "editor": "<p>Exams by clinic and status</p>"
+             },
+             "elements": []
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7d61bfc",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "_css_classes": "mg mg-faqs mg-bg-soft"
+   },
+   "elements": [
+    {
+     "id": "10586b8",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "_css_classes": "mg-wrap",
+      "_element_id": "faq"
+     },
+     "elements": [
+      {
+       "id": "8be4993",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "_css_classes": "mg-row"
+       },
+       "elements": [
+        {
+         "id": "588de43",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-col"
+         },
+         "elements": [
+          {
+           "id": "b61f535",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "Frequently asked questions",
+            "header_size": "h2"
+           },
+           "elements": []
+          },
+          {
+           "id": "5d0bdc6",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>Can’t find an answer? <a href=\"#demo\">Talk to our team</a>.</p>"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "149c57c",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-col mg-col--wide mg-faqlist"
+         },
+         "elements": [
+          {
+           "id": "67f0fbc",
+           "elType": "container",
+           "isInner": true,
+           "settings": {
+            "content_width": "full",
+            "_css_classes": "mg-faq"
+           },
+           "elements": [
+            {
+             "id": "8163d40",
+             "elType": "widget",
+             "widgetType": "heading",
+             "isInner": false,
+             "settings": {
+              "title": "What is a Good Faith Exam?",
+              "header_size": "h3",
+              "_css_classes": "mg-faq-q"
+             },
+             "elements": []
+            },
+            {
+             "id": "8992635",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "isInner": false,
+             "settings": {
+              "editor": "<p>A medical evaluation by a licensed clinician before a patient receives certain aesthetic, injectable or wellness treatments.</p>",
+              "_css_classes": "mg-faq-a"
+             },
+             "elements": []
+            }
+           ]
+          },
+          {
+           "id": "5feb7e4",
+           "elType": "container",
+           "isInner": true,
+           "settings": {
+            "content_width": "full",
+            "_css_classes": "mg-faq"
+           },
+           "elements": [
+            {
+             "id": "307e9f6",
+             "elType": "widget",
+             "widgetType": "heading",
+             "isInner": false,
+             "settings": {
+              "title": "Who performs the exams?",
+              "header_size": "h3",
+              "_css_classes": "mg-faq-q"
+             },
+             "elements": []
+            },
+            {
+             "id": "9e5f24a",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "isInner": false,
+             "settings": {
+              "editor": "<p>Independent California-licensed MDs, NPs and PAs, via secure telehealth.</p>",
+              "_css_classes": "mg-faq-a"
+             },
+             "elements": []
+            }
+           ]
+          },
+          {
+           "id": "5c8ebda",
+           "elType": "container",
+           "isInner": true,
+           "settings": {
+            "content_width": "full",
+            "_css_classes": "mg-faq"
+           },
+           "elements": [
+            {
+             "id": "bfbfede",
+             "elType": "widget",
+             "widgetType": "heading",
+             "isInner": false,
+             "settings": {
+              "title": "How quickly is the GFE signed?",
+              "header_size": "h3",
+              "_css_classes": "mg-faq-q"
+             },
+             "elements": []
+            },
+            {
+             "id": "2a371d3",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "isInner": false,
+             "settings": {
+              "editor": "<p>Clinical review is typically completed within 24–48 hours after the patient finishes intake.</p>",
+              "_css_classes": "mg-faq-a"
+             },
+             "elements": []
+            }
+           ]
+          },
+          {
+           "id": "19ab7b8",
+           "elType": "container",
+           "isInner": true,
+           "settings": {
+            "content_width": "full",
+            "_css_classes": "mg-faq"
+           },
+           "elements": [
+            {
+             "id": "3476e22",
+             "elType": "widget",
+             "widgetType": "heading",
+             "isInner": false,
+             "settings": {
+              "title": "What does it cost?",
+              "header_size": "h3",
+              "_css_classes": "mg-faq-q"
+             },
+             "elements": []
+            },
+            {
+             "id": "f266d40",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "isInner": false,
+             "settings": {
+              "editor": "<p>$25 per completed exam. No monthly subscription, no setup fee and no medical director retainer.</p>",
+              "_css_classes": "mg-faq-a"
+             },
+             "elements": []
+            }
+           ]
+          },
+          {
+           "id": "d47f4f1",
+           "elType": "container",
+           "isInner": true,
+           "settings": {
+            "content_width": "full",
+            "_css_classes": "mg-faq"
+           },
+           "elements": [
+            {
+             "id": "f04ac0f",
+             "elType": "widget",
+             "widgetType": "heading",
+             "isInner": false,
+             "settings": {
+              "title": "Do you sign a BAA?",
+              "header_size": "h3",
+              "_css_classes": "mg-faq-q"
+             },
+             "elements": []
+            },
+            {
+             "id": "12a8266",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "isInner": false,
+             "settings": {
+              "editor": "<p>Yes. A Business Associate Agreement is signed at onboarding.</p>",
+              "_css_classes": "mg-faq-a"
+             },
+             "elements": []
+            }
+           ]
+          },
+          {
+           "id": "94e1954",
+           "elType": "container",
+           "isInner": true,
+           "settings": {
+            "content_width": "full",
+            "_css_classes": "mg-faq"
+           },
+           "elements": [
+            {
+             "id": "17fae5a",
+             "elType": "widget",
+             "widgetType": "heading",
+             "isInner": false,
+             "settings": {
+              "title": "Which states do you serve?",
+              "header_size": "h3",
+              "_css_classes": "mg-faq-q"
+             },
+             "elements": []
+            },
+            {
+             "id": "193464d",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "isInner": false,
+             "settings": {
+              "editor": "<p>California. Practices in other states should review their own state’s requirements.</p>",
+              "_css_classes": "mg-faq-a"
+             },
+             "elements": []
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "05ec8b3",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "_css_classes": "mg mg-demo"
+   },
+   "elements": [
+    {
+     "id": "0231c70",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "_css_classes": "mg-wrap",
+      "_element_id": "demo"
+     },
+     "elements": [
+      {
+       "id": "d8d8565",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "_css_classes": "mg-row mg-cta"
+       },
+       "elements": [
+        {
+         "id": "13ac48d",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-col"
+         },
+         "elements": [
+          {
+           "id": "5f057f9",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "See MedicalGFE in 15 minutes",
+            "header_size": "h2"
+           },
+           "elements": []
+          },
+          {
+           "id": "4c0ac71",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>We’ll show you the clinic portal, the patient intake, and a sample signed GFE.</p>"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "72ef401",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-col mg-col--wide"
+         },
+         "elements": [
+          {
+           "id": "42ca311",
+           "elType": "widget",
+           "widgetType": "html",
+           "isInner": false,
+           "settings": {
+            "html": "<form class=\"mg-form\" data-mg-form action=\"#\" method=\"post\" novalidate>\n<label>Full name<input type=\"text\" name=\"name\" autocomplete=\"name\" required></label>\n<label>Work email<input type=\"email\" name=\"email\" autocomplete=\"email\" required></label>\n<label>Clinic name<input type=\"text\" name=\"clinic\" autocomplete=\"organization\" required></label>\n<label>GFEs per month<select name=\"volume\"><option>Under 25</option><option>25–100</option><option>100+</option></select></label>\n<button type=\"submit\">Request demo</button>\n<p class=\"mg-form__done\" tabindex=\"-1\" hidden>Thanks! We’ll be in touch within one business day to schedule your demo.</p>\n</form>"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "60dd2d7",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "_css_classes": "mg mg-footer"
+   },
+   "elements": [
+    {
+     "id": "11eb108",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "_css_classes": "mg-wrap"
+     },
+     "elements": [
+      {
+       "id": "af98651",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "_css_classes": "mg-grid"
+       },
+       "elements": [
+        {
+         "id": "4a48fe5",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-fcol"
+         },
+         "elements": [
+          {
+           "id": "643d83f",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "MedicalGFE",
+            "header_size": "div",
+            "_css_classes": "mg-logo"
+           },
+           "elements": []
+          },
+          {
+           "id": "43bce26",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p>Virtual Good Faith Exams for California clinics.</p>"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "6f71e74",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-fcol"
+         },
+         "elements": [
+          {
+           "id": "c2db1a0",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "Product",
+            "header_size": "h4"
+           },
+           "elements": []
+          },
+          {
+           "id": "7a4ef9f",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<ul><li><a href=\"#how\">How it works</a></li><li><a href=\"#pricing\">Pricing</a></li><li><a href=\"#product\">Clinic portal</a></li><li><a href=\"#demo\">For groups</a></li></ul>",
+            "_css_classes": "mg-links"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "aaada5d",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-fcol"
+         },
+         "elements": [
+          {
+           "id": "dd05f9e",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "Treatments",
+            "header_size": "h4"
+           },
+           "elements": []
+          },
+          {
+           "id": "00696e1",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<ul><li><a href=\"#treatments\">Injectables</a></li><li><a href=\"#treatments\">IV therapy</a></li><li><a href=\"#treatments\">GLP-1</a></li><li><a href=\"#treatments\">Laser &amp; med spa</a></li></ul>",
+            "_css_classes": "mg-links"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "a613434",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-fcol"
+         },
+         "elements": [
+          {
+           "id": "411297b",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "Company",
+            "header_size": "h4"
+           },
+           "elements": []
+          },
+          {
+           "id": "4910b0f",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<ul><li><a href=\"#\">About us</a></li><li><a href=\"#\">Clinical team</a></li><li><a href=\"#demo\">Contact</a></li><li><a href=\"#log-in\">Log in</a></li></ul>",
+            "_css_classes": "mg-links"
+           },
+           "elements": []
+          }
+         ]
+        },
+        {
+         "id": "f01b052",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "content_width": "full",
+          "_css_classes": "mg-fcol"
+         },
+         "elements": [
+          {
+           "id": "9ce94c5",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "Legal",
+            "header_size": "h4"
+           },
+           "elements": []
+          },
+          {
+           "id": "58550ed",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<ul><li><a href=\"#\">Privacy policy</a></li><li><a href=\"#\">Terms of service</a></li><li><a href=\"#\">HIPAA notice</a></li><li><a href=\"#\">BAA</a></li></ul>",
+            "_css_classes": "mg-links"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "c149357",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "isInner": false,
+       "settings": {
+        "editor": "<p>MedicalGFE is a scheduling platform that connects clinics with independent licensed clinicians. MedicalGFE does not practice medicine or provide legal advice. © 2026 MedicalGFE. All rights reserved.</p>",
+        "_css_classes": "mg-legal"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
