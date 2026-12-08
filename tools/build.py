@@ -108,19 +108,29 @@ header = section(
         btn("Get started", SIGNUP, "mg-btn mg-btn--primary mg-btn--sm")),
 )
 
-PORTAL = """<div class="mg-portal" role="img" aria-label="Sample MedicalGFE clinic portal showing GFE requests and their status">
-<div class="mg-portal__frame" aria-hidden="true">
-<div class="mg-portal__side"><strong>MedicalGFE</strong><span class="is-active">GFE requests</span><span>Patients</span><span>Locations</span><span>Billing</span><span>Settings</span></div>
-<div class="mg-portal__main">
-<div class="mg-portal__bar">GFE requests <span>+ New GFE</span></div>
-<table><thead><tr><th>Patient</th><th>Treatment</th><th>Status</th></tr></thead><tbody>
-<tr><td>Patient A</td><td>Botox</td><td><span class="mg-pill mg-pill--signed">Cleared</span></td></tr>
-<tr><td>Patient B</td><td>GLP-1</td><td><span class="mg-pill mg-pill--review">In review</span></td></tr>
-<tr><td>Patient C</td><td>IV therapy</td><td><span class="mg-pill mg-pill--intake">Intake sent</span></td></tr>
-<tr><td>Patient D</td><td>Dermal filler</td><td><span class="mg-pill mg-pill--signed">Cleared</span></td></tr>
-<tr><td>Patient E</td><td>Laser</td><td><span class="mg-pill mg-pill--review">In review</span></td></tr>
-</tbody></table></div></div>
-<div class="mg-portal__toast" aria-hidden="true"><strong>Patient cleared</strong>Patient A · Botox · Signed by a CA-licensed clinician · PDF filed</div>
+LIVE_CERT = """<div class="mg-live" data-mg-live role="img" aria-label="Sample Good Faith Exam record: the intake is sent and completed, a California-licensed clinician reviews it, signs it, and the patient is cleared">
+<ol class="mg-live__rail" aria-hidden="true">
+<li data-at="1"><span class="mg-live__dot"></span>Intake sent</li>
+<li data-at="2"><span class="mg-live__dot"></span>Intake done</li>
+<li data-at="3" data-now="4"><span class="mg-live__dot"></span>Clinician review</li>
+<li data-at="5"><span class="mg-live__dot"></span>Signed</li>
+<li data-at="6"><span class="mg-live__dot"></span>Cleared</li>
+</ol>
+<div class="mg-live__card" aria-hidden="true">
+<div class="mg-live__head"><strong>Good Faith Examination</strong><span>GFE-0214 · sample</span></div>
+<div class="mg-live__row"><span>Treatment</span><b>Botox, glabella</b></div>
+<div class="mg-live__row"><span>Patient</span><b class="mg-live__in" data-at="2">Patient A · intake complete</b><i class="mg-skel" data-until="2"></i></div>
+<div class="mg-live__row"><span>Clinician</span><b class="mg-live__in" data-at="3">CA-licensed NP <em class="mg-live__badge mg-live__badge--review" data-at="3" data-until="5">Reviewing…</em><em class="mg-live__badge" data-at="5">Signed</em></b><i class="mg-skel mg-skel--short" data-until="3"></i></div>
+<div class="mg-live__label">Clinician reviewed</div>
+<div class="mg-live__checks">
+<ul data-at="4"><li>Medications and allergies</li><li>Previous injections and reactions</li><li>Pregnancy or breastfeeding</li></ul>
+<div class="mg-live__skels" data-until="4"><i class="mg-skel"></i><i class="mg-skel"></i><i class="mg-skel mg-skel--short"></i></div>
+</div>
+<div class="mg-live__sig"><svg class="mg-live__pen" data-at="5" viewBox="0 0 190 46" width="170" height="40"><path d="M4 34C14 10 22 8 24 22S20 42 30 30 44 6 50 18 46 40 58 30 70 14 78 22 82 36 94 26 108 12 116 20 118 34 132 28 150 18 186 22"/></svg></div>
+<div class="mg-live__signline">Signed · PDF filed to your account</div>
+<div class="mg-live__stamp" data-at="6"><span>✓</span>CLEARED</div>
+</div>
+<div class="mg-live__foot"><span>Sample record</span><button type="button" class="mg-live__replay">↻ Replay</button></div>
 </div>"""
 
 hero = section(
@@ -136,7 +146,7 @@ hero = section(
                 btn("Book a 15-min demo", DEMO, "mg-btn mg-btn--secondary")),
             t(ul(["No subscription or setup fee", "BAA signed at onboarding", "CA-licensed MDs, NPs &amp; PAs"]),
               "mg-checks mg-checks--inline")),
-        con("mg-col mg-col--wide", raw(PORTAL))),
+        con("mg-col mg-col--cert", raw(LIVE_CERT))),
 )
 
 facts = section("mg-facts", con("mg-grid", *[

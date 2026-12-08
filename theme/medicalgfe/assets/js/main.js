@@ -142,6 +142,44 @@
 		});
 	}
 
+	/* Live certificate in the hero: steps 0-9 on a loop (1.1 s each).
+	   Items with data-at="n" show from step n; data-until="n" hides them at step n.
+	   Pauses off-screen and in background tabs; reduced motion shows the finished record. */
+	function initLive(root) {
+		var items = root.querySelectorAll('[data-at], [data-until]');
+		var replay = root.querySelector('.mg-live__replay');
+		var step = 0, timer = null, visible = true;
+		var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+		root.classList.add('is-js');
+
+		function apply() {
+			Array.prototype.forEach.call(items, function (el) {
+				var at = el.hasAttribute('data-at') ? +el.getAttribute('data-at') : -1;
+				var until = el.hasAttribute('data-until') ? +el.getAttribute('data-until') : 99;
+				var on = step >= at && step < until;
+				if (on !== el.classList.contains('is-on')) { el.classList.toggle('is-on', on); }
+				if (el.tagName === 'LI' && el.parentNode.classList.contains('mg-live__rail')) {
+					var last = el.hasAttribute('data-now') ? +el.getAttribute('data-now') : at;
+					el.classList.toggle('is-now', step >= at && step <= last);
+				}
+			});
+		}
+		function tick() { step = step >= 9 ? 0 : step + 1; apply(); }
+		function run() {
+			clearInterval(timer); timer = null;
+			if (!still && visible && !document.hidden) { timer = setInterval(tick, 1100); }
+		}
+
+		if (still) { step = 6; apply(); if (replay) { replay.hidden = true; } return; }
+		apply();
+		run();
+		if (replay) { replay.addEventListener('click', function () { step = 0; apply(); run(); }); }
+		document.addEventListener('visibilitychange', run);
+		if ('IntersectionObserver' in window) {
+			new IntersectionObserver(function (entries) { visible = entries[0].isIntersecting; run(); }).observe(root);
+		}
+	}
+
 	ready(function () {
 		initFlips();
 		initCardLinks();
@@ -149,5 +187,6 @@
 		Array.prototype.forEach.call(document.querySelectorAll('[data-mg-calc]'), initCalc);
 		Array.prototype.forEach.call(document.querySelectorAll('[data-mg-form]'), initForm);
 		initFaq();
+		Array.prototype.forEach.call(document.querySelectorAll('[data-mg-live]'), initLive);
 	});
 })();

@@ -224,29 +224,66 @@ body {
 .mg-hero .mg-btn--secondary .elementor-button { background: transparent; color: #fff; border-color: rgba(255,255,255,.35); }
 .mg-hero .mg-btn--secondary .elementor-button:hover { border-color: #fff; color: #fff; }
 
-/* Portal mockup (HTML widget) */
-.mg-portal { position: relative; padding-bottom: 40px; }
-.mg-portal__frame { display: flex; background: #fff; border: 1px solid rgba(255,255,255,.12); border-radius: 14px; box-shadow: 0 30px 80px rgba(3, 8, 24, .45); overflow: hidden; color: var(--mg-ink); }
-.mg-portal__side { width: 150px; flex-shrink: 0; background: var(--mg-ink-3); color: #cbd5e1; padding: 18px 12px; display: flex; flex-direction: column; gap: 4px; font-size: 13px; }
-.mg-portal__side strong { color: #fff; padding: 0 8px 14px; }
-.mg-portal__side span { padding: 8px; border-radius: 6px; }
-.mg-portal__side .is-active { background: var(--mg-ink-2); color: #fff; }
-.mg-portal__main { flex: 1; min-width: 0; padding: 18px; }
-.mg-portal__bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; font-weight: 700; }
-.mg-portal__bar span { background: var(--mg-accent); color: #fff; font-size: 12px; font-weight: 600; padding: 7px 10px; border-radius: 6px; }
-.mg-portal table { width: 100%; border-collapse: collapse; font-size: 13px; margin: 0; }
-.mg-portal th { text-align: left; font-size: 12px; color: var(--mg-muted); font-weight: 600; padding: 8px 0; border: 0; border-bottom: 1px solid var(--mg-line); background: none; }
-.mg-portal td { padding: 10px 0; border: 0; border-bottom: 1px solid #f1f5f9; color: var(--mg-body); background: none; }
-.mg-portal td:first-child { font-weight: 600; color: var(--mg-ink); }
-.mg-portal tr:hover > td, .mg-portal tbody > tr:nth-child(odd) > td { background: none; }
-.mg-pill { display: inline-block; font-size: 12px; font-weight: 600; padding: 4px 8px; border-radius: 999px; }
-.mg-pill--signed { background: var(--mg-green-tint); color: var(--mg-green); }
-.mg-pill--review { background: var(--mg-accent-tint); color: #1d4ed8; }
-.mg-pill--intake { background: #fef3c7; color: #92400e; }
-.mg-portal__toast { position: absolute; right: -8px; bottom: 0; width: 240px; background: #fff; border: 1px solid var(--mg-line); border-radius: 12px; box-shadow: 0 16px 40px rgba(15, 23, 42, .14); padding: 16px; font-size: 12px; color: var(--mg-muted); }
-.mg-portal__toast strong { display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--mg-ink); margin-bottom: 6px; }
-.mg-portal__toast { border-left: 4px solid var(--mg-cyan); }
-.mg-portal__toast strong::before { content: "✓"; width: 22px; height: 26px; background: var(--mg-cyan); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; -webkit-mask: none; clip-path: path("M3 0H19Q22 0 22 3V12C22 18 17 23 11 26C5 23 0 18 0 12V3Q0 0 3 0Z"); }
+/* Live certificate (HTML widget): a sample GFE record that fills itself in.
+   main.js adds .is-js and toggles .is-on on [data-at] / [data-until] items as the
+   loop plays. Without JS (or with reduced motion) the finished, cleared record shows. */
+.mg .e-con.mg-col--cert { flex: 0 1 440px; }
+.mg-live { --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; display: flex; flex-direction: column; gap: 14px; }
+.mg-live__rail { display: flex; margin: 0; padding: 0; list-style: none; }
+.mg-live__rail li { position: relative; flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 6px; margin: 0; text-align: center; font-size: 12px; line-height: 1.3; font-weight: 500; color: #7d8aa8; transition: color .3s; }
+.mg-live__rail li + li::before { content: ""; position: absolute; top: 6px; right: 50%; width: 100%; height: 2px; background: #33416b; transition: background .3s; }
+.mg-live__dot { position: relative; z-index: 1; width: 14px; height: 14px; box-sizing: border-box; border-radius: 50%; background: var(--mg-ink); border: 2px solid #4a5a84; transition: all .3s; }
+.mg-live__rail li.is-on, .mg-live:not(.is-js) .mg-live__rail li { color: #fff; }
+.mg-live__rail li.is-on::before, .mg-live:not(.is-js) .mg-live__rail li::before { background: var(--mg-cyan); }
+.mg-live__rail li.is-on .mg-live__dot, .mg-live:not(.is-js) .mg-live__dot { background: var(--mg-cyan); border-color: var(--mg-cyan); box-shadow: 0 0 0 4px rgba(11, 182, 214, .25); }
+.mg-live__rail li.is-now { font-weight: 700; }
+
+.mg-live__card { position: relative; background: #fff; color: var(--mg-ink); border-radius: 10px; padding: 20px 22px 22px; box-shadow: 0 30px 80px rgba(3, 8, 24, .45); text-align: left; }
+.mg-live__head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-bottom: 10px; border-bottom: 2px solid var(--mg-ink); }
+.mg-live__head strong { font-family: var(--mg-display); font-weight: 800; font-size: 16px; }
+.mg-live__head span { font-family: var(--mono); font-size: 11px; color: var(--mg-muted); }
+.mg-live__row { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 21px; padding: 9px 0; border-bottom: 1px solid #eef2f7; font-size: 13.5px; line-height: 1.5; }
+.mg-live__row > span { color: var(--mg-muted); }
+.mg-live__row b { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: var(--mg-ink); text-align: right; }
+.mg-live__badge { font-style: normal; font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: #e1f6fa; color: #0b5566; }
+.mg-live__badge--review { background: #fef3c7; color: #92400e; }
+.mg-live__label { padding: 10px 0 2px; font-size: 12px; font-weight: 600; color: var(--mg-muted); }
+.mg-live__checks { min-height: 78px; }
+.mg-live__checks ul { margin: 0; padding: 0; list-style: none; }
+.mg-live__checks li { display: flex; gap: 8px; margin: 0; padding: 2px 0; font-size: 13.5px; line-height: 1.5; color: var(--mg-ink); }
+.mg-live__checks li::before { content: "✓"; color: #0a8fa8; font-weight: 700; }
+.mg-live__skels { display: flex; flex-direction: column; gap: 11px; padding-top: 6px; }
+.mg-skel { display: block; width: 140px; height: 12px; border-radius: 6px; background: linear-gradient(90deg, #eef2f7 0, #f8fafd 40%, #eef2f7 80%) 0 0 / 400px 100%; animation: mgShim 1.2s linear infinite; }
+.mg-live__skels .mg-skel { width: 80%; }
+.mg-live .mg-skel--short { width: 56%; }
+.mg-live__row .mg-skel--short { width: 110px; }
+.mg-live__sig { height: 40px; margin-top: 6px; }
+.mg-live__pen path { fill: none; stroke: #2b3a66; stroke-width: 2.2; stroke-linecap: round; }
+.mg-live__signline { width: 64%; padding-top: 5px; border-top: 1px solid var(--mg-ink); font-size: 11.5px; line-height: 1.4; color: var(--mg-muted); }
+.mg-live__stamp { position: absolute; right: 22px; bottom: 24px; width: 76px; height: 89px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: var(--mg-cyan); color: #fff; clip-path: path("M10 0H66Q76 0 76 10V41C76 63 60 78 38 89C16 78 0 63 0 41V10Q0 0 10 0Z"); transform: rotate(-8deg); font-family: var(--mg-display); font-weight: 800; font-size: 11px; letter-spacing: 1px; line-height: 1.2; }
+.mg-live__stamp span { font-size: 18px; }
+.mg-live__foot { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; color: #8f9bb5; }
+.mg .mg-live__replay { font: inherit; font-weight: 600; color: #7fe3f3; background: none; border: 0; padding: 0; cursor: pointer; }
+.mg .mg-live__replay:hover, .mg .mg-live__replay:focus { color: #fff; background: none; }
+.mg-live:not(.is-js) .mg-live__foot { display: none; }
+
+/* Show / hide by step. Without JS: finished state (no skeletons or "Reviewing"). */
+.mg-live:not(.is-js) [data-until] { display: none; }
+.mg-live.is-js .mg-live__card [data-at]:not(.is-on), .mg-live.is-js .mg-live__card [data-until]:not(.is-on) { display: none; }
+.mg-live.is-js .mg-live__in.is-on, .mg-live.is-js .mg-live__checks ul.is-on { animation: mgIn .45s ease both; }
+.mg-live.is-js .mg-live__checks ul.is-on li { animation: mgIn .45s ease both; }
+.mg-live.is-js .mg-live__checks ul.is-on li:nth-child(2) { animation-delay: .2s; }
+.mg-live.is-js .mg-live__checks ul.is-on li:nth-child(3) { animation-delay: .4s; }
+.mg-live.is-js .mg-live__pen.is-on path { stroke-dasharray: 700; stroke-dashoffset: 700; animation: mgDraw 1.3s ease forwards; }
+.mg-live.is-js .mg-live__stamp.is-on { animation: mgStamp .5s cubic-bezier(.2, .8, .3, 1.2) both; }
+@keyframes mgIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes mgShim { from { background-position: -200px 0; } to { background-position: 200px 0; } }
+@keyframes mgDraw { to { stroke-dashoffset: 0; } }
+@keyframes mgStamp { 0% { opacity: 0; transform: rotate(-8deg) scale(2.2); } 60% { opacity: 1; transform: rotate(-8deg) scale(.92); } 100% { opacity: 1; transform: rotate(-8deg) scale(1); } }
+@media (prefers-reduced-motion: reduce) {
+	.mg-live *, .mg-live *::before { animation: none !important; transition: none !important; }
+	.mg-live .mg-live__pen path { stroke-dashoffset: 0 !important; }
+}
 
 /* ---------- Facts strip ---------- */
 .e-con.mg-facts { background: transparent; }
@@ -474,9 +511,10 @@ body {
 	.mg-header .mg-nav { order: 3; width: 100%; overflow-x: auto; }
 	.mg-header .mg-nav p { flex-wrap: nowrap; white-space: nowrap; }
 	.mg-header .mg-btn--secondary { display: none; }
-	.mg-portal__side { display: none; }
-	.mg-portal__toast { position: static; width: auto; margin-top: 12px; }
-	.mg-portal { padding-bottom: 0; }
+	.mg .e-con.mg-col--cert { flex-basis: 100%; }
+	.mg-live__rail li { font-size: 11px; }
+	.mg-live__card { padding: 18px 16px 20px; }
+	.mg-live__stamp { width: 64px; height: 75px; right: 14px; clip-path: path("M9 0H55Q64 0 64 9V35C64 53 50 66 32 75C14 66 0 53 0 35V9Q0 0 9 0Z"); font-size: 9.5px; }
 	.mg-facts .e-con.mg-grid { transform: none; margin-top: 24px; }
 	.mg-facts .e-con.mg-fact { border-right: 0; border-bottom: 1px solid var(--mg-line); }
 	.mg-facts .e-con.mg-fact:last-child { border-bottom: 0; }
@@ -640,6 +678,44 @@ body {
 		});
 	}
 
+	/* Live certificate in the hero: steps 0-9 on a loop (1.1 s each).
+	   Items with data-at="n" show from step n; data-until="n" hides them at step n.
+	   Pauses off-screen and in background tabs; reduced motion shows the finished record. */
+	function initLive(root) {
+		var items = root.querySelectorAll('[data-at], [data-until]');
+		var replay = root.querySelector('.mg-live__replay');
+		var step = 0, timer = null, visible = true;
+		var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+		root.classList.add('is-js');
+
+		function apply() {
+			Array.prototype.forEach.call(items, function (el) {
+				var at = el.hasAttribute('data-at') ? +el.getAttribute('data-at') : -1;
+				var until = el.hasAttribute('data-until') ? +el.getAttribute('data-until') : 99;
+				var on = step >= at && step < until;
+				if (on !== el.classList.contains('is-on')) { el.classList.toggle('is-on', on); }
+				if (el.tagName === 'LI' && el.parentNode.classList.contains('mg-live__rail')) {
+					var last = el.hasAttribute('data-now') ? +el.getAttribute('data-now') : at;
+					el.classList.toggle('is-now', step >= at && step <= last);
+				}
+			});
+		}
+		function tick() { step = step >= 9 ? 0 : step + 1; apply(); }
+		function run() {
+			clearInterval(timer); timer = null;
+			if (!still && visible && !document.hidden) { timer = setInterval(tick, 1100); }
+		}
+
+		if (still) { step = 6; apply(); if (replay) { replay.hidden = true; } return; }
+		apply();
+		run();
+		if (replay) { replay.addEventListener('click', function () { step = 0; apply(); run(); }); }
+		document.addEventListener('visibilitychange', run);
+		if ('IntersectionObserver' in window) {
+			new IntersectionObserver(function (entries) { visible = entries[0].isIntersecting; run(); }).observe(root);
+		}
+	}
+
 	ready(function () {
 		initFlips();
 		initCardLinks();
@@ -647,6 +723,7 @@ body {
 		Array.prototype.forEach.call(document.querySelectorAll('[data-mg-calc]'), initCalc);
 		Array.prototype.forEach.call(document.querySelectorAll('[data-mg-form]'), initForm);
 		initFaq();
+		Array.prototype.forEach.call(document.querySelectorAll('[data-mg-live]'), initLive);
 	});
 })();
 </script></body></html>
