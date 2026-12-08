@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'MGFE_VERSION', '1.0.1' );
+define( 'MGFE_VERSION', '1.1.0' );
 
 /**
  * Shared site facts, used by the schema markup.
@@ -25,6 +25,9 @@ function mgfe_facts() {
 		'price'       => '25',
 		'currency'    => 'USD',
 		'area'        => 'California',
+		'email'       => 'info@medicalgfe.com',
+		'phone'       => '+1-510-422-5558',
+		'tagline'     => 'Good Faith Exams, Cleared',
 		'faqs'        => array(
 			array( 'What is a Good Faith Exam?', 'A medical evaluation by a licensed clinician before a patient receives certain aesthetic, injectable or wellness treatments.' ),
 			array( 'Who performs the exams?', 'Independent California-licensed MDs, NPs and PAs, via secure telehealth.' ),
@@ -41,7 +44,7 @@ add_action( 'wp_enqueue_scripts', function () {
 	$dir = get_stylesheet_directory_uri();
 
 	wp_enqueue_style( 'hello-elementor', get_template_directory_uri() . '/style.css', array(), null );
-	wp_enqueue_style( 'mgfe-inter', 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap', array(), null );
+	wp_enqueue_style( 'mgfe-fonts', 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap', array(), null );
 	// Load after Elementor's own CSS so the design system wins.
 	$deps = array( 'hello-elementor' );
 	if ( wp_style_is( 'elementor-frontend', 'registered' ) ) {
@@ -59,6 +62,13 @@ add_filter( 'wp_resource_hints', function ( $urls, $relation ) {
 	}
 	return $urls;
 }, 10, 2 );
+
+/** Shield favicon when no Site Icon has been set in the Customizer. */
+add_action( 'wp_head', function () {
+	if ( ! has_site_icon() ) {
+		printf( "<link rel=\"icon\" type=\"image/svg+xml\" href=\"%s\">\n", esc_url( get_stylesheet_directory_uri() . '/assets/img/logo-mark.svg' ) );
+	}
+}, 2 );
 
 /** Homepage <title>. */
 add_filter( 'pre_get_document_title', function ( $title ) {
@@ -106,8 +116,19 @@ add_action( 'wp_head', function () {
 				'@type'       => 'Organization',
 				'@id'         => $url . '#organization',
 				'name'        => $f['name'],
+				'slogan'      => $f['tagline'],
 				'url'         => $url,
+				'logo'        => get_stylesheet_directory_uri() . '/assets/img/logo-mark.svg',
+				'email'       => $f['email'],
+				'telephone'   => $f['phone'],
 				'description' => $desc,
+				'contactPoint' => array(
+					'@type'       => 'ContactPoint',
+					'contactType' => 'sales',
+					'email'       => $f['email'],
+					'telephone'   => $f['phone'],
+					'areaServed'  => 'US-CA',
+				),
 			),
 			array(
 				'@type'       => 'Service',

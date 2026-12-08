@@ -75,16 +75,31 @@ def eyebrow(text):
     return t(f"<p>{text}</p>", "mg-eyebrow")
 
 
-# ---------- Content ----------
+# ---------- Brand ----------
 SIGNUP, LOGIN, DEMO = "#get-started", "#log-in", "#demo"
+EMAIL, PHONE, PHONE_TEL = "info@medicalgfe.com", "+1 (510) 422-5558", "+15104225558"
+SHIELD = ('<svg class="mg-mark" viewBox="0 0 100 117" aria-hidden="true" focusable="false">'
+          '<path d="M14 0H86Q100 0 100 14V55C100 85 78 105 50 117C22 105 0 85 0 55V14Q0 0 14 0Z" fill="#18223F"/>'
+          '<clipPath id="mg-shield-clip"><path d="M14 0H86Q100 0 100 14V55C100 85 78 105 50 117C22 105 0 85 0 55V14Q0 0 14 0Z"/></clipPath>'
+          '<path d="M0 85L100 93V117H0Z" fill="#0BB6D6" clip-path="url(#mg-shield-clip)"/>'
+          '<path d="M39 13H61V34H80.5V53H61V74H39V53H19.5V34H39Z" fill="#fff"/></svg>')
+
+
+def logo(extra=""):
+    return raw(f'<a class="mg-brand {extra}" href="/" aria-label="MedicalGFE home">{SHIELD}'
+               '<span class="mg-wordmark">Medical<b>GFE</b></span></a>', "mg-logo-w")
+
+
+# ---------- Content ----------
 
 topbar = section("mg-topbar", t(
-    '<p>Serving California med spas &amp; wellness clinics · $25 per completed GFE, $0 monthly · '
-    '<a href="#pricing">See pricing</a></p>'))
+    '<p><span class="mg-topbar__tag">Good Faith Exams, cleared · $25 per completed GFE, $0 monthly</span>'
+    f'<span class="mg-topbar__contact"><a class="mg-ic mg-ic--mail" href="mailto:{EMAIL}">{EMAIL}</a>'
+    f'<a class="mg-ic mg-ic--phone" href="tel:{PHONE_TEL}">{PHONE}</a></span></p>'))
 
 header = section(
     "mg-header",
-    h("MedicalGFE", "div", "mg-logo", link="/"),
+    logo(),
     t('<p><a href="#product">Product</a> <a href="#how">How it works</a> <a href="#pricing">Pricing</a> '
       '<a href="#treatments">Treatments</a> <a href="#compliance">Compliance</a> <a href="#faq">FAQ</a></p>', "mg-nav"),
     con("mg-actions",
@@ -99,20 +114,20 @@ PORTAL = """<div class="mg-portal" role="img" aria-label="Sample MedicalGFE clin
 <div class="mg-portal__main">
 <div class="mg-portal__bar">GFE requests <span>+ New GFE</span></div>
 <table><thead><tr><th>Patient</th><th>Treatment</th><th>Status</th></tr></thead><tbody>
-<tr><td>Patient A</td><td>Botox</td><td><span class="mg-pill mg-pill--signed">Signed</span></td></tr>
+<tr><td>Patient A</td><td>Botox</td><td><span class="mg-pill mg-pill--signed">Cleared</span></td></tr>
 <tr><td>Patient B</td><td>GLP-1</td><td><span class="mg-pill mg-pill--review">In review</span></td></tr>
 <tr><td>Patient C</td><td>IV therapy</td><td><span class="mg-pill mg-pill--intake">Intake sent</span></td></tr>
-<tr><td>Patient D</td><td>Dermal filler</td><td><span class="mg-pill mg-pill--signed">Signed</span></td></tr>
+<tr><td>Patient D</td><td>Dermal filler</td><td><span class="mg-pill mg-pill--signed">Cleared</span></td></tr>
 <tr><td>Patient E</td><td>Laser</td><td><span class="mg-pill mg-pill--review">In review</span></td></tr>
 </tbody></table></div></div>
-<div class="mg-portal__toast" aria-hidden="true"><strong>GFE signed</strong>Patient A · Botox · Signed by licensed clinician · PDF in portal</div>
+<div class="mg-portal__toast" aria-hidden="true"><strong>Patient cleared</strong>Patient A · Botox · Signed by a CA-licensed clinician · PDF filed</div>
 </div>"""
 
 hero = section(
     "mg-hero",
     con("mg-row",
         con("mg-col",
-            t("<p>Virtual Good Faith Exams · California</p>", "mg-chip"),
+            t("<p>Good Faith Exams, cleared</p>", "mg-chip"),
             h("Virtual Good Faith Exams for California med spas. $25 per exam, no retainer.", "h1"),
             t("<p>Start a GFE from your clinic portal. A California-licensed MD, NP or PA completes the telehealth "
               "exam, and the signed record is saved to your account.</p>", "mg-lead"),
@@ -304,7 +319,9 @@ demo = section(
     con("mg-row mg-cta",
         con("mg-col",
             h("See MedicalGFE in 15 minutes"),
-            t("<p>We’ll show you the clinic portal, the patient intake, and a sample signed GFE.</p>")),
+            t("<p>We’ll show you the clinic portal, the patient intake, and a sample signed GFE.</p>"),
+            t(f'<p><a class="mg-ic mg-ic--mail" href="mailto:{EMAIL}">{EMAIL}</a>'
+              f'<a class="mg-ic mg-ic--phone" href="tel:{PHONE_TEL}">{PHONE}</a></p>', "mg-contact")),
         con("mg-col mg-col--wide", raw(FORM))),
 )
 demo["elements"][0]["settings"]["_element_id"] = "demo"
@@ -318,7 +335,10 @@ def fcol(title, links):
 footer = section(
     "mg-footer",
     con("mg-grid",
-        con("mg-fcol", h("MedicalGFE", "div", "mg-logo"), t("<p>Virtual Good Faith Exams for California clinics.</p>")),
+        con("mg-fcol mg-fcol--brand", logo("mg-brand--light"),
+            t("<p>Good Faith Exams, cleared. Virtual GFEs for California med spas and wellness clinics.</p>"),
+            t(f'<p><a class="mg-ic mg-ic--mail" href="mailto:{EMAIL}">{EMAIL}</a></p>'
+              f'<p><a class="mg-ic mg-ic--phone" href="tel:{PHONE_TEL}">{PHONE}</a></p>', "mg-contact mg-contact--stack")),
         fcol("Product", [("How it works", "#how"), ("Pricing", "#pricing"), ("Clinic portal", "#product"), ("For groups", "#demo")]),
         fcol("Treatments", [("Injectables", "#treatments"), ("IV therapy", "#treatments"), ("GLP-1", "#treatments"), ("Laser &amp; med spa", "#treatments")]),
         fcol("Company", [("About us", "#"), ("Clinical team", "#"), ("Contact", "#demo"), ("Log in", LOGIN)]),

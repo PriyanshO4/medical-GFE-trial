@@ -30,7 +30,7 @@
        "widgetType": "text-editor",
        "isInner": false,
        "settings": {
-        "editor": "<p>Serving California med spas &amp; wellness clinics · $25 per completed GFE, $0 monthly · <a href=\"#pricing\">See pricing</a></p>"
+        "editor": "<p><span class=\"mg-topbar__tag\">Good Faith Exams, cleared · $25 per completed GFE, $0 monthly</span><span class=\"mg-topbar__contact\"><a class=\"mg-ic mg-ic--mail\" href=\"mailto:info@medicalgfe.com\">info@medicalgfe.com</a><a class=\"mg-ic mg-ic--phone\" href=\"tel:+15104225558\">+1 (510) 422-5558</a></span></p>"
        },
        "elements": []
       }
@@ -59,18 +59,11 @@
       {
        "id": "dcc7dcc",
        "elType": "widget",
-       "widgetType": "heading",
+       "widgetType": "html",
        "isInner": false,
        "settings": {
-        "title": "MedicalGFE",
-        "header_size": "div",
-        "link": {
-         "url": "/",
-         "is_external": "",
-         "nofollow": "",
-         "custom_attributes": ""
-        },
-        "_css_classes": "mg-logo"
+        "html": "<a class=\"mg-brand \" href=\"/\" aria-label=\"MedicalGFE home\"><svg class=\"mg-mark\" viewBox=\"0 0 100 117\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 0H86Q100 0 100 14V55C100 85 78 105 50 117C22 105 0 85 0 55V14Q0 0 14 0Z\" fill=\"#18223F\"/><clipPath id=\"mg-shield-clip\"><path d=\"M14 0H86Q100 0 100 14V55C100 85 78 105 50 117C22 105 0 85 0 55V14Q0 0 14 0Z\"/></clipPath><path d=\"M0 85L100 93V117H0Z\" fill=\"#0BB6D6\" clip-path=\"url(#mg-shield-clip)\"/><path d=\"M39 13H61V34H80.5V53H61V74H39V53H19.5V34H39Z\" fill=\"#fff\"/></svg><span class=\"mg-wordmark\">Medical<b>GFE</b></span></a>",
+        "_css_classes": "mg-logo-w"
        },
        "elements": []
       },
@@ -196,7 +189,7 @@
            "widgetType": "text-editor",
            "isInner": false,
            "settings": {
-            "editor": "<p>Virtual Good Faith Exams · California</p>",
+            "editor": "<p>Good Faith Exams, cleared</p>",
             "_css_classes": "mg-chip"
            },
            "elements": []
@@ -298,7 +291,7 @@
            "widgetType": "html",
            "isInner": false,
            "settings": {
-            "html": "<div class=\"mg-portal\" role=\"img\" aria-label=\"Sample MedicalGFE clinic portal showing GFE requests and their status\">\n<div class=\"mg-portal__frame\" aria-hidden=\"true\">\n<div class=\"mg-portal__side\"><strong>MedicalGFE</strong><span class=\"is-active\">GFE requests</span><span>Patients</span><span>Locations</span><span>Billing</span><span>Settings</span></div>\n<div class=\"mg-portal__main\">\n<div class=\"mg-portal__bar\">GFE requests <span>+ New GFE</span></div>\n<table><thead><tr><th>Patient</th><th>Treatment</th><th>Status</th></tr></thead><tbody>\n<tr><td>Patient A</td><td>Botox</td><td><span class=\"mg-pill mg-pill--signed\">Signed</span></td></tr>\n<tr><td>Patient B</td><td>GLP-1</td><td><span class=\"mg-pill mg-pill--review\">In review</span></td></tr>\n<tr><td>Patient C</td><td>IV therapy</td><td><span class=\"mg-pill mg-pill--intake\">Intake sent</span></td></tr>\n<tr><td>Patient D</td><td>Dermal filler</td><td><span class=\"mg-pill mg-pill--signed\">Signed</span></td></tr>\n<tr><td>Patient E</td><td>Laser</td><td><span class=\"mg-pill mg-pill--review\">In review</span></td></tr>\n</tbody></table></div></div>\n<div class=\"mg-portal__toast\" aria-hidden=\"true\"><strong>GFE signed</strong>Patient A · Botox · Signed by licensed clinician · PDF in portal</div>\n</div>"
+            "html": "<div class=\"mg-portal\" role=\"img\" aria-label=\"Sample MedicalGFE clinic portal showing GFE requests and their status\">\n<div class=\"mg-portal__frame\" aria-hidden=\"true\">\n<div class=\"mg-portal__side\"><strong>MedicalGFE</strong><span class=\"is-active\">GFE requests</span><span>Patients</span><span>Locations</span><span>Billing</span><span>Settings</span></div>\n<div class=\"mg-portal__main\">\n<div class=\"mg-portal__bar\">GFE requests <span>+ New GFE</span></div>\n<table><thead><tr><th>Patient</th><th>Treatment</th><th>Status</th></tr></thead><tbody>\n<tr><td>Patient A</td><td>Botox</td><td><span class=\"mg-pill mg-pill--signed\">Cleared</span></td></tr>\n<tr><td>Patient B</td><td>GLP-1</td><td><span class=\"mg-pill mg-pill--review\">In review</span></td></tr>\n<tr><td>Patient C</td><td>IV therapy</td><td><span class=\"mg-pill mg-pill--intake\">Intake sent</span></td></tr>\n<tr><td>Patient D</td><td>Dermal filler</td><td><span class=\"mg-pill mg-pill--signed\">Cleared</span></td></tr>\n<tr><td>Patient E</td><td>Laser</td><td><span class=\"mg-pill mg-pill--review\">In review</span></td></tr>\n</tbody></table></div></div>\n<div class=\"mg-portal__toast\" aria-hidden=\"true\"><strong>Patient cleared</strong>Patient A · Botox · Signed by a CA-licensed clinician · PDF filed</div>\n</div>"
            },
            "elements": []
           }
@@ -2105,7 +2098,7 @@
    ]
   },
   {
-   "id": "05ec8b3",
+   "id": "643d83f",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -2114,7 +2107,7 @@
    },
    "elements": [
     {
-     "id": "0231c70",
+     "id": "05ec8b3",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -2124,7 +2117,7 @@
      },
      "elements": [
       {
-       "id": "d8d8565",
+       "id": "0231c70",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -2133,7 +2126,7 @@
        },
        "elements": [
         {
-         "id": "13ac48d",
+         "id": "42ca311",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -2161,11 +2154,22 @@
             "editor": "<p>We’ll show you the clinic portal, the patient intake, and a sample signed GFE.</p>"
            },
            "elements": []
+          },
+          {
+           "id": "13ac48d",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p><a class=\"mg-ic mg-ic--mail\" href=\"mailto:info@medicalgfe.com\">info@medicalgfe.com</a><a class=\"mg-ic mg-ic--phone\" href=\"tel:+15104225558\">+1 (510) 422-5558</a></p>",
+            "_css_classes": "mg-contact"
+           },
+           "elements": []
           }
          ]
         },
         {
-         "id": "72ef401",
+         "id": "d8d8565",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -2174,7 +2178,7 @@
          },
          "elements": [
           {
-           "id": "42ca311",
+           "id": "72ef401",
            "elType": "widget",
            "widgetType": "html",
            "isInner": false,
@@ -2192,7 +2196,7 @@
    ]
   },
   {
-   "id": "60dd2d7",
+   "id": "c6b12e1",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -2201,7 +2205,7 @@
    },
    "elements": [
     {
-     "id": "11eb108",
+     "id": "06b2f98",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -2210,7 +2214,7 @@
      },
      "elements": [
       {
-       "id": "af98651",
+       "id": "11eb108",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -2219,40 +2223,50 @@
        },
        "elements": [
         {
-         "id": "4a48fe5",
+         "id": "7a4ef9f",
          "elType": "container",
          "isInner": true,
          "settings": {
           "content_width": "full",
-          "css_classes": "mg-fcol"
+          "css_classes": "mg-fcol mg-fcol--brand"
          },
          "elements": [
           {
-           "id": "643d83f",
+           "id": "43bce26",
            "elType": "widget",
-           "widgetType": "heading",
+           "widgetType": "html",
            "isInner": false,
            "settings": {
-            "title": "MedicalGFE",
-            "header_size": "div",
-            "_css_classes": "mg-logo"
+            "html": "<a class=\"mg-brand mg-brand--light\" href=\"/\" aria-label=\"MedicalGFE home\"><svg class=\"mg-mark\" viewBox=\"0 0 100 117\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14 0H86Q100 0 100 14V55C100 85 78 105 50 117C22 105 0 85 0 55V14Q0 0 14 0Z\" fill=\"#18223F\"/><clipPath id=\"mg-shield-clip\"><path d=\"M14 0H86Q100 0 100 14V55C100 85 78 105 50 117C22 105 0 85 0 55V14Q0 0 14 0Z\"/></clipPath><path d=\"M0 85L100 93V117H0Z\" fill=\"#0BB6D6\" clip-path=\"url(#mg-shield-clip)\"/><path d=\"M39 13H61V34H80.5V53H61V74H39V53H19.5V34H39Z\" fill=\"#fff\"/></svg><span class=\"mg-wordmark\">Medical<b>GFE</b></span></a>",
+            "_css_classes": "mg-logo-w"
            },
            "elements": []
           },
           {
-           "id": "43bce26",
+           "id": "4a48fe5",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
            "settings": {
-            "editor": "<p>Virtual Good Faith Exams for California clinics.</p>"
+            "editor": "<p>Good Faith Exams, cleared. Virtual GFEs for California med spas and wellness clinics.</p>"
+           },
+           "elements": []
+          },
+          {
+           "id": "c2db1a0",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "isInner": false,
+           "settings": {
+            "editor": "<p><a class=\"mg-ic mg-ic--mail\" href=\"mailto:info@medicalgfe.com\">info@medicalgfe.com</a></p><p><a class=\"mg-ic mg-ic--phone\" href=\"tel:+15104225558\">+1 (510) 422-5558</a></p>",
+            "_css_classes": "mg-contact mg-contact--stack"
            },
            "elements": []
           }
          ]
         },
         {
-         "id": "6f71e74",
+         "id": "00696e1",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -2261,7 +2275,7 @@
          },
          "elements": [
           {
-           "id": "c2db1a0",
+           "id": "6f71e74",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -2272,7 +2286,7 @@
            "elements": []
           },
           {
-           "id": "7a4ef9f",
+           "id": "dd05f9e",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -2285,7 +2299,7 @@
          ]
         },
         {
-         "id": "aaada5d",
+         "id": "4910b0f",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -2294,7 +2308,7 @@
          },
          "elements": [
           {
-           "id": "dd05f9e",
+           "id": "aaada5d",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -2305,7 +2319,7 @@
            "elements": []
           },
           {
-           "id": "00696e1",
+           "id": "411297b",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -2318,7 +2332,7 @@
          ]
         },
         {
-         "id": "a613434",
+         "id": "58550ed",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -2327,7 +2341,7 @@
          },
          "elements": [
           {
-           "id": "411297b",
+           "id": "a613434",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -2338,7 +2352,7 @@
            "elements": []
           },
           {
-           "id": "4910b0f",
+           "id": "9ce94c5",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -2351,7 +2365,7 @@
          ]
         },
         {
-         "id": "f01b052",
+         "id": "c149357",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -2360,7 +2374,7 @@
          },
          "elements": [
           {
-           "id": "9ce94c5",
+           "id": "f01b052",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -2371,7 +2385,7 @@
            "elements": []
           },
           {
-           "id": "58550ed",
+           "id": "af98651",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -2386,7 +2400,7 @@
        ]
       },
       {
-       "id": "c149357",
+       "id": "60dd2d7",
        "elType": "widget",
        "widgetType": "text-editor",
        "isInner": false,
